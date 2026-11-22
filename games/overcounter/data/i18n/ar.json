@@ -85,7 +85,6 @@
   "q_baixa": "منخفضة",
   "q_media": "متوسطة",
   "q_alta": "عالية",
-  "q_auto": "تلقائية",
   "q_ultra": "فائقة",
   "clima": "الطقس",
   "clima_sorteado": "عشوائي",
@@ -405,6 +404,5 @@
   "obj_municao": "ذخيرة",
   "fase_contato": "اشتباك: العدو يعلم أنك هنا",
   "fase_esquadroes": "فرق العدو تتحرك",
-  "fase_caca_final": "المطاردة الأخيرة: إنهم يطوقون المنطقة",
-  "aplicando_qualidade": "جارٍ تطبيق الجودة..."
+  "fase_caca_final": "المطاردة الأخيرة: إنهم يطوقون المنطقة"
 }

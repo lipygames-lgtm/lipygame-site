@@ -85,7 +85,6 @@
   "q_baixa": "Baixa",
   "q_media": "Média",
   "q_alta": "Alta",
-  "q_auto": "Automática",
   "q_ultra": "Ultra",
   "clima": "Clima",
   "clima_sorteado": "Sorteado",
@@ -405,6 +404,5 @@
   "obj_municao": "MUNIÇÃO",
   "fase_contato": "CONTATO: O INIMIGO SABE QUE VOCÊ ESTÁ AQUI",
   "fase_esquadroes": "ESQUADRÕES INIMIGOS EM AÇÃO",
-  "fase_caca_final": "CAÇA FINAL: ESTÃO CERCANDO A ÁREA",
-  "aplicando_qualidade": "APLICANDO QUALIDADE..."
+  "fase_caca_final": "CAÇA FINAL: ESTÃO CERCANDO A ÁREA"
 }

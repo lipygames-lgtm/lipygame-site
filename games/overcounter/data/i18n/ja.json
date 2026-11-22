@@ -85,7 +85,6 @@
   "q_baixa": "低",
   "q_media": "中",
   "q_alta": "高",
-  "q_auto": "自動",
   "q_ultra": "ウルトラ",
   "clima": "天候",
   "clima_sorteado": "ランダム",
@@ -405,6 +404,5 @@
   "obj_municao": "弾薬",
   "fase_contato": "接触:敵はあなたの存在に気づいた",
   "fase_esquadroes": "敵の分隊が行動開始",
-  "fase_caca_final": "最終狩り:包囲網が迫っている",
-  "aplicando_qualidade": "画質を適用中..."
+  "fase_caca_final": "最終狩り:包囲網が迫っている"
 }

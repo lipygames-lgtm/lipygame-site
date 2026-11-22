@@ -85,7 +85,6 @@
   "q_baixa": "Low",
   "q_media": "Medium",
   "q_alta": "High",
-  "q_auto": "Auto",
   "q_ultra": "Ultra",
   "clima": "Weather",
   "clima_sorteado": "Random",
@@ -405,6 +404,5 @@
   "obj_municao": "AMMO",
   "fase_contato": "CONTACT: THE ENEMY KNOWS YOU ARE HERE",
   "fase_esquadroes": "ENEMY SQUADS ON THE MOVE",
-  "fase_caca_final": "FINAL HUNT: THEY ARE CLOSING IN",
-  "aplicando_qualidade": "APPLYING QUALITY..."
+  "fase_caca_final": "FINAL HUNT: THEY ARE CLOSING IN"
 }
