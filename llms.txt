@@ -1,6 +1,6 @@
 # Lipy Hub
 
-> Lipy Hub (https://lipygame.com/hub/) is a free site by the indie studio Lipy Games with checked game codes, free browser games, scam alerts and guides. Every code list shows when it was checked and where each code came from. Available in 7 languages: Portuguese, English, Spanish, Hindi, Japanese, Arabic and Indonesian.
+> Lipy Hub (https://lipygame.com/hub/) is a free site by the indie studio Lipy Games with checked game codes, free browser games, scam alerts and guides. Every code list shows when it was checked and where each code came from. Available in 8 languages: Portuguese, English, Spanish, Hindi, Japanese, Arabic, Indonesian and Simplified Chinese (https://lipygame.com/zh/hub/).
 
 ## How the codes are checked
 - Official sources first (the game's own page, official channels, official redeem sites), then 6 to 8 independent sites with their dates. A code is listed as active only if it is official or confirmed by at least two independent sources and none says it expired.

@@ -69,12 +69,12 @@
   var LANG = (html.getAttribute('lang') || 'pt-BR').split('-')[0];
   var DIC = (W.LIPY_TEXTOS || {})[LANG] || {};
   var tr = function (s, v) { var r = DIC[s] || s; if (v) r = r.replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; }); return r; };
-  var LOCALE = { pt: 'pt-BR', en: 'en-US', es: 'es-419', hi: 'hi-IN', ja: 'ja-JP', ar: 'ar-u-nu-latn' }[LANG] || 'pt-BR';
+  var LOCALE = { pt: 'pt-BR', en: 'en-US', es: 'es-419', hi: 'hi-IN', ja: 'ja-JP', ar: 'ar-u-nu-latn', zh: 'zh-CN' }[LANG] || 'pt-BR';
   var numero = function (n) { try { return Math.round(n).toLocaleString(LOCALE); } catch (e) { return String(Math.round(n)); } };
   // caminho até a raiz do site: '' no inglês (raiz), '../' nas pastas de idioma. Todo caminho de arquivo montado no JS começa por ele.
   var BASE = html.getAttribute('data-base') || '';
   // japonês não separa palavras com espaço: o SplitText recebe as palavras marcadas pelo Intl.Segmenter
-  var SEG = LANG === 'ja' && W.Intl && Intl.Segmenter ? new Intl.Segmenter('ja', { granularity: 'word' }) : null;
+  var SEG = (LANG === 'ja' || LANG === 'zh') && W.Intl && Intl.Segmenter ? new Intl.Segmenter(LANG, { granularity: 'word' }) : null;
   // árabe: cada palavra vira um bloco e os blocos seguem da direita para a esquerda — um nome latino de várias
   // palavras ("This Level Hates You") sairia invertido. Ligando o trecho latino com espaço inseparável, ele vira um bloco só.
   var RTL = html.getAttribute('dir') === 'rtl';
@@ -897,10 +897,10 @@
   }
 
   /* ---------------- idiomas: seletor com bandeiras + aviso de idioma ----------------
-     O inglês mora na raiz; os outros em /pt/ /es/ /hi/ /ja/ /ar/. O assets/js/idioma.js (no <head>) já leva
+     O inglês mora na raiz; os outros em /pt/ /es/ /hi/ /ja/ /ar/ /zh/. O assets/js/idioma.js (no <head>) já leva
      quem chega pela raiz para o idioma do país. Aqui: o seletor, e um aviso para quem abriu um link
      compartilhado num idioma que não é o seu. */
-  var BANDEIRA = { en: 'us', pt: 'br', es: 'mx', hi: 'in', ja: 'jp', ar: 'eg' };
+  var BANDEIRA = { en: 'us', pt: 'br', es: 'mx', hi: 'in', ja: 'jp', ar: 'eg', zh: 'cn' };
   // escrita no idioma SUGERIDO (quem ainda não entende o idioma da página precisa ler o convite)
   var SUGESTAO = {
     pt: ['Este site também está em português.', 'Ver em português', 'Fechar'],
@@ -908,7 +908,8 @@
     es: ['Este sitio también está en español.', 'Ver en español', 'Cerrar'],
     hi: ['यह साइट हिन्दी में भी उपलब्ध है।', 'हिन्दी में देखें', 'बंद करें'],
     ja: ['このサイトは日本語でもご覧いただけます。', '日本語で見る', '閉じる'],
-    ar: ['هذا الموقع متاح أيضًا باللغة العربية.', 'عرض بالعربية', 'إغلاق']
+    ar: ['هذا الموقع متاح أيضًا باللغة العربية.', 'عرض بالعربية', 'إغلاق'],
+    zh: ['本网站也提供简体中文版。', '查看中文版', '关闭']
   };
   function idiomas() {
     // "/quiver" e "/quiver.html" são a mesma página no GitHub Pages

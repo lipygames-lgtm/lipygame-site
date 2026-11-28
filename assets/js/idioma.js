@@ -24,9 +24,10 @@
     es: 'ES MX AR CO CL PE VE EC GT CU BO DO HN PY SV NI CR PA UY PR GQ',
     hi: 'IN',
     ja: 'JP',
+    zh: 'CN',
     ar: 'SA EG AE KW QA BH OM JO LB SY IQ YE PS LY TN DZ MA SD MR DJ KM SO'
   };
-  var SUPORTADOS = ['en', 'pt', 'es', 'hi', 'ja', 'ar'];
+  var SUPORTADOS = ['en', 'pt', 'es', 'hi', 'ja', 'ar', 'zh'];
   var DO_PAIS = {};
   Object.keys(PAISES).forEach(function (l) { PAISES[l].split(' ').forEach(function (p) { DO_PAIS[p] = l; }); });
 

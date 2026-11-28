@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="zh-Hans" class="no-js" data-base="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script src="../assets/js/idioma.js?v=fc73e207"></script>
+  <title>Nitrovenant 2：汽车大战僵尸 — Lipy Games</title>
+  <meta name="description" content="Nitrovenant 2是Lipy Games推出的动作手游：在三条车道上冲破僵尸尸潮，升级12辆车，击倒巨型首领，放出氮气。共120个关卡。">
+  <meta name="theme-color" content="#0d0503">
+  <link rel="canonical" href="https://lipygame.com/zh/nitrovenant.html">
+  <link rel="alternate" hreflang="en" href="https://lipygame.com/nitrovenant.html">
+  <link rel="alternate" hreflang="pt" href="https://lipygame.com/pt/nitrovenant.html">
+  <link rel="alternate" hreflang="es" href="https://lipygame.com/es/nitrovenant.html">
+  <link rel="alternate" hreflang="hi" href="https://lipygame.com/hi/nitrovenant.html">
+  <link rel="alternate" hreflang="ja" href="https://lipygame.com/ja/nitrovenant.html">
+  <link rel="alternate" hreflang="ar" href="https://lipygame.com/ar/nitrovenant.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lipygame.com/zh/nitrovenant.html">
+  <link rel="alternate" hreflang="x-default" href="https://lipygame.com/nitrovenant.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lipy Games">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Nitrovenant 2 — 路到头了，尸潮没有。">
+  <meta property="og:description" content="碾过尸潮，放出氮气，击倒首领。12辆车，120个关卡。浏览器免费玩。">
+  <meta property="og:url" content="https://lipygame.com/zh/nitrovenant.html">
+  <meta property="og:image" content="https://lipygame.com/og-nitro.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400..600&family=Geist:wght@300..700&family=Unbounded:wght@300..800&family=Noto+Sans+SC:wght@400..700&display=swap">
+  <link rel="expect" href="#vt-alvo" blocking="render">
+  <link rel="stylesheet" href="../assets/css/lipy.css?v=c2430f99">
+  <link rel="stylesheet" href="../assets/css/jogo.css?v=3cb486e0">
+  <link rel="stylesheet" href="../assets/css/nitro.css?v=bde4e475">
+  <script>
+    (function (h) {
+      h.className = h.className.replace('no-js', 'js');
+      try {
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) { h.classList.add('rm'); return; }
+        var s = sessionStorage, v = s.getItem('lipy:veil');
+        if (v) { var o = JSON.parse(v); h.classList.add('is-entering'); h.style.setProperty('--vc1', o.c1); h.style.setProperty('--vc2', o.c2); }
+        addEventListener('pagereveal', function (e) {
+          if (!e.viewTransition) return;
+          var g = s.getItem('lipy:vt'); s.removeItem('lipy:vt');
+          var el = g && document.querySelector('[data-vt="' + g + '"]');
+          if (!el) return;
+          el.style.viewTransitionName = 'game-icon';
+          e.viewTransition.finished.finally(function () { el.style.viewTransitionName = ''; });
+        });
+      } catch (e) {}
+      setTimeout(function () { if (!window.Lipy || !window.Lipy.isReady) h.classList.remove('is-loading', 'is-entering'); }, 9000);
+    })(document.documentElement);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Nitrovenant 2: Carro vs Zumbis",
+    "description": "动作游戏：在三条车道上冲破僵尸尸潮，升级拥有12辆车的车库，迎战巨型首领，放出氮气。共120个关卡。",
+    "genre": ["Ação", "Corrida"],
+    "gamePlatform": "Web browser",
+    "applicationCategory": "Game",
+    "image": "https://lipygame.com/assets/media/nitro/icone.webp",
+    "author": { "@type": "Organization", "name": "Lipy Games", "url": "https://lipygame.com/" },
+    "publisher": { "@type": "Organization", "name": "Lipy Serviços Digitais LTDA" }
+  }
+  </script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="deac8e0b-6aac-49d6-945f-0a0c851fbf8a" data-domains="lipygame.com" data-do-not-track="true" data-exclude-search="true"></script>
+</head>
+<body class="jogo jogo--nitro" style="--c1:#ffb13b;--c2:#ff3d1a;--c3:#0d0503;--c4:#2ad8ff">
+  <!--#topo-->
+  <a class="skip" href="#conteudo">跳到正文</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-baixo" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cima" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play-store" viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FBBC04" d="m17.2 8.6-3.4 3.4 3.4 3.4 3.9-2.2c.8-.5.8-1.8 0-2.3l-3.9-2.3Z"/><path fill="#4285F4" d="M3.6 22.2 13.8 12l3.4 3.4L5 22.3c-.5.3-1 .2-1.4-.1Z"/><path fill="#EA4335" d="M3.6 1.8c.4-.3.9-.4 1.4-.1l12.2 6.9-3.4 3.4L3.6 1.8Z"/></symbol>
+    <symbol id="i-copia" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  </svg>
+
+  <div class="atmos" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- véu das transições entre páginas -->
+  <div class="veil" aria-hidden="true"><div class="veil__fill"></div><div class="veil__icon"><img alt=""></div></div>
+
+  <!-- navegação -->
+  <header class="nav" data-nav>
+    <div class="nav__bar glass">
+      <a class="nav__brand" href="index.html" aria-label="Lipy Games — 首页"><img src="../assets/media/marca/logo-sm.webp" width="420" height="211" alt="Lipy Games"></a>
+      <nav class="nav__links" aria-label="主导航">
+        <span class="nav__blob" aria-hidden="true"></span>
+        <button type="button" data-mega aria-expanded="false" aria-controls="mega">游戏 <svg aria-hidden="true"><use href="#i-baixo"/></svg></button>
+        <a href="hub/">Lipy Hub</a>
+        <a href="index.html#estudio">工作室</a>
+        <a href="index.html#como-criamos">创作过程</a>
+        <a href="index.html#contato">联系我们</a>
+      </nav>
+      <div class="nav__end">
+        <div class="idioma" data-idioma>
+          <button class="idioma__bt" type="button" aria-expanded="false" aria-controls="idiomas" aria-label="语言"><img class="idioma__flag" data-idioma-flag src="../assets/media/bandeiras/br.webp" width="64" height="64" alt=""><span class="idioma__atual" translate="no" data-idioma-atual>PT</span><svg class="idioma__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="idioma__lista glass" id="idiomas" translate="no">
+            <li><a href="../nitrovenant.html" hreflang="en" lang="en" data-lang="en"><img src="../assets/media/bandeiras/us.webp" width="64" height="64" alt=""><span>English</span><b>EN</b></a></li>
+            <li><a href="../pt/nitrovenant.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt"><img src="../assets/media/bandeiras/br.webp" width="64" height="64" alt=""><span>Português</span><b>PT</b></a></li>
+            <li><a href="../es/nitrovenant.html" hreflang="es" lang="es" data-lang="es"><img src="../assets/media/bandeiras/mx.webp" width="64" height="64" alt=""><span>Español</span><b>ES</b></a></li>
+            <li><a href="../hi/nitrovenant.html" hreflang="hi" lang="hi" data-lang="hi"><img src="../assets/media/bandeiras/in.webp" width="64" height="64" alt=""><span>हिन्दी</span><b>HI</b></a></li>
+            <li><a href="../ja/nitrovenant.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../assets/media/bandeiras/jp.webp" width="64" height="64" alt=""><span>日本語</span><b>JA</b></a></li>
+            <li><a href="../zh/nitrovenant.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../assets/media/bandeiras/cn.webp" width="64" height="64" alt=""><span>简体中文</span><b>ZH</b></a></li>
+            <li><a href="../ar/nitrovenant.html" hreflang="ar" lang="ar" dir="rtl" data-lang="ar"><img src="../assets/media/bandeiras/eg.webp" width="64" height="64" alt=""><span>العربية</span><b>AR</b></a></li>
+          </ul>
+        </div>
+        <a class="btn btn--warm btn--sm nav__cta" href="index.html#lista" data-magnetic="0.2">抢先体验 <span class="btn__ic"><svg aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+        <button class="nav__burger glass glass--thin" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
+      <div class="nav__progress" aria-hidden="true"><i></i></div>
+    </div>
+    <div class="mega glass" id="mega">
+      <a class="mega__item" href="quiver.html" data-game="quiver" style="--c:#ff9a1a">
+        <img src="../assets/media/quiver/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Quiver: Arrow Puzzle</b><small>箭头解谜</small></span>
+      </a>
+      <a class="mega__item" href="this-level-hates-you.html" data-game="tlhy" style="--c:#2a6bff">
+        <img src="../assets/media/tlhy/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>This Level Hates You</b><small>整蛊平台跳跃</small></span>
+      </a>
+      <a class="mega__item" href="nitrovenant.html" data-game="nitro" style="--c:#ff3d1a">
+        <img src="../assets/media/nitro/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Nitrovenant 2</b><small>飞车动作</small></span>
+      </a>
+      <a class="mega__item" href="swarmoria.html" data-game="swarm" style="--c:#2a7bff">
+        <img src="../assets/media/swarm/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>SWARMORIA</b><small>进化虫群</small></span>
+      </a>
+      <a class="mega__item" href="legiontide.html" data-game="legion" style="--c:#ffc21a">
+        <img src="../assets/media/legion/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>LEGIONTIDE</b><small>浏览器里的军团</small></span>
+      </a>
+      <a class="mega__item" href="hoparade.html" data-game="hopa" style="--c:#ff9a3c">
+        <img src="../assets/media/hopa/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Hoparade</b><small>营救小宠物</small></span>
+      </a>
+      <a class="mega__item" href="villadash.html" data-game="villa" style="--c:#ffb43a">
+        <img src="../assets/media/villa/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Villadash</b><small>村庄营救</small></span>
+      </a>
+      <a class="mega__item" href="kingmoon.html" data-game="king" style="--c:#ff9a5a">
+        <img src="../assets/media/king/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Kingmoon</b><small>行星间自由飞行</small></span>
+      </a>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="菜单">
+      <a href="index.html#universos">游戏</a>
+      <a href="hub/">Lipy Hub</a>
+      <a href="index.html#estudio">工作室</a>
+      <a href="index.html#como-criamos">创作过程</a>
+      <a href="index.html#lista">抢先体验</a>
+      <a href="index.html#contato">联系我们</a>
+    </nav>
+    <div class="menu__games">
+      <a href="quiver.html" data-game="quiver"><img src="../assets/media/quiver/icone-sm.webp" width="160" height="160" alt="">Quiver</a>
+      <a href="this-level-hates-you.html" data-game="tlhy"><img src="../assets/media/tlhy/icone-sm.webp" width="160" height="160" alt="">This Level</a>
+      <a href="nitrovenant.html" data-game="nitro"><img src="../assets/media/nitro/icone-sm.webp" width="160" height="160" alt="">Nitrovenant 2</a>
+      <a href="swarmoria.html" data-game="swarm"><img src="../assets/media/swarm/icone-sm.webp" width="160" height="160" alt="">SWARMORIA</a>
+      <a href="legiontide.html" data-game="legion"><img src="../assets/media/legion/icone-sm.webp" width="160" height="160" alt="">LEGIONTIDE</a>
+      <a href="hoparade.html" data-game="hopa"><img src="../assets/media/hopa/icone-sm.webp" width="160" height="160" alt="">Hoparade</a>
+      <a href="villadash.html" data-game="villa"><img src="../assets/media/villa/icone-sm.webp" width="160" height="160" alt="">Villadash</a>
+      <a href="kingmoon.html" data-game="king"><img src="../assets/media/king/icone-sm.webp" width="160" height="160" alt="">Kingmoon</a>
+    </div>
+    <ul class="menu__idiomas" translate="no" aria-label="Idioma">
+      <li><a href="../nitrovenant.html" hreflang="en" lang="en" data-lang="en"><img src="../assets/media/bandeiras/us.webp" width="64" height="64" alt="">EN</a></li>
+      <li><a href="../pt/nitrovenant.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt"><img src="../assets/media/bandeiras/br.webp" width="64" height="64" alt="">PT</a></li>
+      <li><a href="../es/nitrovenant.html" hreflang="es" lang="es" data-lang="es"><img src="../assets/media/bandeiras/mx.webp" width="64" height="64" alt="">ES</a></li>
+      <li><a href="../hi/nitrovenant.html" hreflang="hi" lang="hi" data-lang="hi"><img src="../assets/media/bandeiras/in.webp" width="64" height="64" alt="">हिन्दी</a></li>
+      <li><a href="../ja/nitrovenant.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../assets/media/bandeiras/jp.webp" width="64" height="64" alt="">日本語</a></li>
+      <li><a href="../zh/nitrovenant.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../assets/media/bandeiras/cn.webp" width="64" height="64" alt="">中文</a></li>
+      <li><a href="../ar/nitrovenant.html" hreflang="ar" lang="ar" dir="rtl" data-lang="ar"><img src="../assets/media/bandeiras/eg.webp" width="64" height="64" alt="">العربية</a></li>
+    </ul>
+    <p class="menu__legal">Lipy Serviços Digitais LTDA · CNPJ 65.260.227/0001-11</p>
+  </div>
+
+<!--/topo-->
+
+  <main id="conteudo">
+    <!-- ============ HERÓI ============ -->
+    <section class="gh n-hero" aria-labelledby="gh-t">
+      <div class="gh__bg" aria-hidden="true"><img src="../assets/media/nitro/arte.webp" width="1080" height="1080" alt="" fetchpriority="high"></div>
+      <canvas class="n-vel" data-vel aria-hidden="true"></canvas>
+      <div class="wrap gh__grid">
+        <div class="gh__text">
+          <nav class="gh__crumb" aria-label="你当前的位置"><a href="index.html">Lipy Games</a><i>/</i><a href="index.html#universos">宇宙</a><i>/</i><span aria-current="page">Nitrovenant 2</span></nav>
+          <div class="gh__id">
+            <img class="gh__icon" id="vt-alvo" data-vt="nitro" src="../assets/media/nitro/icone.webp" width="512" height="512" alt="Nitrovenant 2图标">
+            <img class="gh__logo n-logo" src="../assets/media/nitro/logo.webp" width="900" height="167" alt="Nitrovenant 2">
+          </div>
+          <h1 class="gh__title" id="gh-t"><span class="l">路到头了。</span><span class="l"><em class="txt-game">尸潮没有。</em></span></h1>
+          <p class="lead gh__lead">你来开车，车会自动开火。剩下的，就是决定往哪走——以及什么时候把氮气全开。</p>
+          <div class="gh__meta">
+            <span class="chip glass glass--thin glass--pill">动作</span> <span class="chip chip--line">僵尸</span> <span class="chip chip--line">浏览器</span> <span class="chip chip--line">无需注册</span>
+          </div>
+          <div class="gh__ctas">
+            <a class="btn btn--game" href="#garagem" data-magnetic>进入车库 <span class="btn__ic"><svg aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+            <a class="btn btn--glass" href="hub/free-games/nitrovenant/" data-jogar-hub>在浏览器中免费玩 <span class="btn__ic"><svg aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+            <a class="store" data-store="nitro" aria-disabled="true"><svg aria-hidden="true"><use href="#i-play-store"/></svg><span><small>即将登陆</small><b>Google Play</b></span></a>
+          </div>
+        </div>
+        <div class="gh__visual" data-float>
+          <div class="phone gh__phone n-phone" data-depth="0.15"><div class="phone__screen"><video src="../assets/media/nitro/gameplay.mp4" poster="../assets/media/nitro/gameplay-poster.webp" muted loop playsinline preload="metadata" data-autoplay aria-label="Nitrovenant 2游戏画面：汽车开着氮气冲穿僵尸潮，在沙漠里飞跃坡道，并迎战首领"></video><i class="phone__glare"></i></div><i class="phone__island"></i></div>
+          <button class="fl n-nitro glass" type="button" data-nitro data-depth="0.6" data-cursor="长按" aria-label="长按以启动氮气">
+            <svg class="n-nitro__ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="n-nitro__fill" cx="60" cy="60" r="52" pathLength="100"/></svg>
+            <span class="n-nitro__t">NITRO</span><span class="n-nitro__p" data-nitro-p>长按</span>
+          </button>
+          <span class="fl n-boost" data-boost aria-hidden="true">BOOST!</span>
+        </div>
+      </div>
+      <div class="wrap gh__foot"><span>宇宙03 / 08</span><span>按住氮气 · 然后下滑</span></div>
+    </section>
+
+    <!-- ============ SENSAÇÃO ============ -->
+    <section class="gi section">
+      <div class="wrap">
+        <p class="eyebrow">那种感觉</p>
+        <p class="gi__txt" data-scrub-words>总有这么一刻：屏幕被僵尸填满，蓝色能量罐蓄满，你<em>按下氮气</em>。这一刻，就是这款游戏。</p>
+      </div>
+    </section>
+
+    <!-- ============ COMO SE JOGA ============ -->
+    <section class="gp section" data-gp aria-labelledby="gp-t">
+      <div class="wrap">
+        <p class="eyebrow">玩法</p>
+        <h2 class="h1" id="gp-t" style="margin-top:20px">一根手指。<br><span class="txt-game">三条车道。毫不停歇。</span></h2>
+      </div>
+      <div class="wrap gp__grid">
+        <div class="gp__steps">
+          <article class="gp__step">
+            <span class="gp__n">01</span>
+            <h3>滑动切换车道。</h3>
+            <p>左右滑动，躲开危险，选定火线。向上滑动，跃过坑洞、路障和滚动的轮胎。遇到坡道，在空中旋转，笔直落地，就能充满氮气。</p>
+            <span class="chip chip--line gp__gesture">← 滑动 → · ↑ 跳跃</span>
+            <div class="gp__shot"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-2.webp" width="540" height="960" alt="越过僵尸群的坡道跳跃" loading="lazy"></div><i class="phone__island"></i></div></div>
+          </article>
+          <article class="gp__step">
+            <span class="gp__n">02</span>
+            <h3>按住，让机枪说话。</h3>
+            <p>车顶发射器会自动开火。按住机枪按钮，火力就会扫过你的车道。把连击保持在 ×5，狂怒就会触发：伤害更高，射速更快。</p>
+            <span class="chip chip--line gp__gesture">按住 = 机枪</span>
+            <div class="gp__shot"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-3.webp" width="540" height="960" alt="对抗尸潮的狂怒模式" loading="lazy"></div><i class="phone__island"></i></div></div>
+          </article>
+          <article class="gp__step">
+            <span class="gp__n">03</span>
+            <h3>放出NITRO。</h3>
+            <p>无敌状态下，汽车一路冲向前方，碾过一切。机枪和氮气共用同一个能量罐——什么时候花掉，由你决定。</p>
+            <span class="chip chip--line gp__gesture">蓝色能量罐 · 共用</span>
+            <div class="gp__shot"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-1.webp" width="540" height="960" alt="开着氮气加速的汽车碾过尸潮" loading="lazy"></div><i class="phone__island"></i></div></div>
+          </article>
+        </div>
+        <div class="gp__side">
+          <div class="gp__sticky">
+            <div class="gp__glow" aria-hidden="true"></div>
+            <div class="phone gp__phone">
+              <div class="phone__screen">
+                <img data-step="0" src="../assets/media/nitro/tela-2.webp" width="540" height="960" alt="越过僵尸群的坡道跳跃" loading="lazy">
+                <img data-step="1" src="../assets/media/nitro/tela-3.webp" width="540" height="960" alt="对抗尸潮的狂怒模式" loading="lazy">
+                <img data-step="2" src="../assets/media/nitro/tela-1.webp" width="540" height="960" alt="开着氮气加速的汽车碾过尸潮" loading="lazy">
+                <i class="phone__glare"></i>
+              </div>
+              <i class="phone__island"></i>
+            </div>
+            <div class="gp__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GARAGEM 3D ============ -->
+    <section class="gar" id="garagem" aria-labelledby="gar-t" tabindex="-1">
+      <div class="gar__bg" aria-hidden="true"><img src="../assets/media/nitro/tela-neve.webp" width="540" height="960" alt="" loading="lazy"></div>
+      <div class="wrap gar__head">
+        <div>
+          <p class="eyebrow">车库 · 12辆车</p>
+          <h2 class="h1" id="gar-t">挑选你的<span class="txt-game">座驾。</span></h2>
+        </div>
+        <p class="lead">从小巧的Rook到Golden，用你在赛道上攒下的信用点来购买。每辆车都带来更多生命、更高伤害和更快的氮气。拖动可旋转。</p>
+      </div>
+      <div class="wrap gar__stage">
+        <div class="gar__info">
+          <span class="gar__n mono" data-car-n>编号08 / 12</span>
+          <h3 class="gar__nome" data-car-nome>Velocity</h3>
+          <span class="gar__classe mono" data-car-classe>电动</span>
+          <p class="gar__preco" data-car-preco>155,000信用点</p>
+          <p class="gar__desc" data-car-desc>安静、飞快，发射器永远处于装填状态。</p>
+        </div>
+        <div class="gar__view" data-garagem data-cursor="旋转">
+          <img class="gar__fallback" src="../assets/media/nitro/tela-4.webp" width="540" height="960" alt="Nitrovenant 2的车库" loading="lazy">
+          <div class="gar__load" data-car-load hidden><i></i><span class="mono">正在点火……</span></div>
+        </div>
+        <div class="gar__lista" role="radiogroup" aria-label="车辆">
+          <button type="button" role="radio" data-carro="rook" aria-checked="false"><b>Rook</b><span>紧凑型</span></button>
+          <button type="button" role="radio" data-carro="nomad" aria-checked="false"><b>Nomad</b><span>越野</span></button>
+          <button type="button" role="radio" data-carro="fury" aria-checked="false"><b>Fury</b><span>肌肉车</span></button>
+          <button type="button" role="radio" data-carro="velocity" aria-checked="true"><b>Velocity</b><span>电动</span></button>
+          <button type="button" role="radio" data-carro="vortex" aria-checked="false"><b>Vortex</b><span>超跑</span></button>
+          <button type="button" role="radio" data-carro="overlord" aria-checked="false"><b>Overlord</b><span>卡车</span></button>
+          <button type="button" role="radio" data-carro="golden" aria-checked="false"><b>Golden</b><span>终极</span></button>
+        </div>
+      </div>
+      <p class="wrap gar__nota mono">武器、护甲和牵引力最高可升到8级，对所有车辆通用 · 涂装与配件：侧边锯刀、铆钉轮胎和火焰排气管</p>
+    </section>
+
+    <!-- ============ CHEFES ============ -->
+    <section class="chefes section" aria-labelledby="chefes-t">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>四大首领</p>
+        <h2 class="h1" id="chefes-t" data-split>它们不会<br><span class="txt-game">等尸潮过去。</span></h2>
+        <p class="lead chefes__lead" data-reveal>它们在尸潮中途杀出，每个都有招牌招式。红色车道会提示攻击落点：赶紧离开。冲锋之后，首领会眩晕，受到双倍伤害。从第10关起，赛道中段还会出现一个中型首领。</p>
+        <div class="chefes__grid">
+          <article class="chefe" data-reveal>
+            <div class="phone chefe__phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-deserto.webp" width="540" height="960" alt="沙漠中，守卫置身尸潮中央" loading="lazy"></div><i class="phone__island"></i></div>
+            <span class="mono">首领 · 01</span><h3>守卫</h3><p>在一条车道上筑起路障，等你撞上去。</p>
+          </article>
+          <article class="chefe" data-reveal>
+            <div class="phone chefe__phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-cidade.webp" width="540" height="960" alt="在死城中飞驰" loading="lazy"></div><i class="phone__island"></i></div>
+            <span class="mono">首领 · 02</span><h3>维修站首领</h3><p>沿着你的车道滚下轮胎。跳起来，或者换道。</p>
+          </article>
+          <article class="chefe" data-reveal>
+            <div class="phone chefe__phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-chuva.webp" width="540" height="960" alt="雨夜飞驰" loading="lazy"></div><i class="phone__island"></i></div>
+            <span class="mono">首领 · 03</span><h3>车手</h3><p>连续冲锋两次。躲过第一次，还得再躲第二次。</p>
+          </article>
+          <article class="chefe" data-reveal>
+            <div class="phone chefe__phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-chefe.webp" width="540" height="960" alt="机械师长掷出巨型扳手" loading="lazy"></div><i class="phone__island"></i></div>
+            <span class="mono">首领 · 04</span><h3>机械师长</h3><p>扔出一把巨型扳手，封住两条车道。找到空着的那条。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CURVA DE DIFICULDADE ============ -->
+    <section class="curva section" aria-labelledby="curva-t">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>120个关卡</p>
+        <h2 class="h1" id="curva-t" data-split>不留情面的<br><span class="txt-game">关卡。</span></h2>
+        <div class="curva__box glass" data-curva>
+          <svg class="curva__svg" viewBox="0 0 1200 420" preserveAspectRatio="none" role="img" aria-labelledby="curva-desc">
+            <desc id="curva-desc">A dificuldade sobe ao longo das 120 fases: na fase 40 a vida de todos dobra, na 45 começa o Inferno, na 50 os kamikazes dobram, na 80 o golpe do chefe triplica e na 100 o chefe dobra de vida outra vez.</desc>
+            <defs>
+              <linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#ffb13b"/><stop offset=".6" stop-color="#ff3d1a"/><stop offset="1" stop-color="#ff0a54"/></linearGradient>
+              <linearGradient id="cf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff3d1a" stop-opacity=".35"/><stop offset="1" stop-color="#ff3d1a" stop-opacity="0"/></linearGradient>
+            </defs>
+            <g class="curva__grade"><line x1="0" y1="105" x2="1200" y2="105"/><line x1="0" y1="210" x2="1200" y2="210"/><line x1="0" y1="315" x2="1200" y2="315"/></g>
+            <path class="curva__area" d="M0 400 C150 395 280 380 400 330 L400 300 C430 296 450 290 500 262 C600 240 700 222 800 170 L800 120 C900 104 950 96 1000 70 L1000 34 C1080 26 1150 20 1200 14 L1200 420 L0 420Z" fill="url(#cf)"/>
+            <path class="curva__linha" d="M0 400 C150 395 280 380 400 330 L400 300 C430 296 450 290 500 262 C600 240 700 222 800 170 L800 120 C900 104 950 96 1000 70 L1000 34 C1080 26 1150 20 1200 14" fill="none" stroke="url(#cg)" stroke-width="5" stroke-linecap="round" pathLength="1"/>
+          </svg>
+          <ol class="curva__marcos">
+            <li class="is-baixo" style="--x:33.3%;--y:73%;--dy:26px"><span class="m"><b>40</b><span>所有人的生命值翻倍</span></span></li>
+            <li class="is-hell" style="--x:37.5%;--y:68%;--dy:118px"><span class="m"><b>45</b><span>死亡会把你送入炼狱</span></span></li>
+            <li style="--x:41.6%;--y:62%;--dy:26px"><span class="m"><b>50</b><span>自爆僵尸翻倍</span></span></li>
+            <li style="--x:66.6%;--y:34%;--dy:26px"><span class="m"><b>80</b><span>首领的招式伤害变成三倍</span></span></li>
+            <li style="--x:83.3%;--y:12%;--dy:26px"><span class="m"><b>100</b><span>首领生命值再翻一倍</span></span></li>
+          </ol>
+          <div class="curva__eixo mono" aria-hidden="true"><span>第1关</span><span>30</span><span>60</span><span>90</span><span>120</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INFERNO ============ -->
+    <section class="inferno" aria-labelledby="inf-t">
+      <div class="inferno__bg" aria-hidden="true"><img src="../assets/media/nitro/tela-inferno.webp" width="540" height="960" alt="" loading="lazy"></div>
+      <div class="inferno__brasas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="wrap inferno__grid">
+        <div>
+          <p class="eyebrow">输了？还没完</p>
+          <h2 class="inferno__t" id="inf-t" data-split>欢迎来到<br><span class="txt-game">炼狱。</span></h2>
+          <p class="lead">从第45关起，死亡不再是终点：你会坠入地狱。击败那里的首领，就能带着你拥有的一切，回到刚才中断的地方。从第50关起，可以坠落两次——第二次是狂怒地狱，僵尸数量翻倍。</p>
+        </div>
+        <div class="inferno__cards">
+          <img class="inferno__c1" src="../assets/media/nitro/tela-inferno.webp" width="540" height="960" alt="炼狱赛道，路面布满熔岩裂缝" loading="lazy" data-parallax="10">
+          <img class="inferno__c2" src="../assets/media/nitro/tela-vitoria.webp" width="540" height="960" alt="通关：赛车冲过终点线" loading="lazy" data-parallax="-8">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="gg section" id="telas" data-gg aria-labelledby="gg-t">
+      <div class="wrap gg__head">
+        <div>
+          <p class="eyebrow">截图</p>
+          <h2 class="h1" id="gg-t">从车库<span class="txt-game">到柏油路。</span></h2>
+        </div>
+        <div class="tabs glass" role="tablist" aria-label="筛选截图" data-filtros>
+          <span class="tabs__blob" aria-hidden="true"></span>
+          <button role="tab" aria-selected="true" data-cat="todas" aria-controls="gg-lista">全部</button>
+          <button role="tab" aria-selected="false" data-cat="jogo" aria-controls="gg-lista">游戏内</button>
+          <button role="tab" aria-selected="false" data-cat="loja" aria-controls="gg-lista">商店配图</button>
+        </div>
+      </div>
+      <div class="gg__rail">
+        <div class="gg__track" id="gg-lista" data-gallery data-cursor="拖动">
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-campo.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-campo.webp" width="540" height="960" alt="阳光原野中的尸潮" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>阳光原野</figcaption></figure>
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-chuva.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-chuva.webp" width="540" height="960" alt="雨林中的夜间飞驰" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>雨林</figcaption></figure>
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-deserto.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-deserto.webp" width="540" height="960" alt="灼热沙漠中的守卫" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>灼热沙漠</figcaption></figure>
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-neve.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-neve.webp" width="540" height="960" alt="在冰封隘口，汽车变身坦克" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>冰封隘口</figcaption></figure>
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-cidade.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-cidade.webp" width="540" height="960" alt="在死城中飞驰" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>死城</figcaption></figure>
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-inferno.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-inferno.webp" width="540" height="960" alt="炼狱赛道" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>炼狱</figcaption></figure>
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-chefe.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-chefe.webp" width="540" height="960" alt="机械师长与巨型扳手" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>机械师长</figcaption></figure>
+          <figure class="gg__item" data-cat="jogo"><a href="../assets/media/nitro/tela-vitoria.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-vitoria.webp" width="540" height="960" alt="通关" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>道路畅通</figcaption></figure>
+          <figure class="gg__item" data-cat="loja"><a href="../assets/media/nitro/tela-1.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-1.webp" width="540" height="960" alt="碾过尸潮" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>碾过尸潮</figcaption></figure>
+          <figure class="gg__item" data-cat="loja"><a href="../assets/media/nitro/tela-2.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-2.webp" width="540" height="960" alt="从坡道一跃，飞越敌群" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>坡道</figcaption></figure>
+          <figure class="gg__item" data-cat="loja"><a href="../assets/media/nitro/tela-3.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-3.webp" width="540" height="960" alt="狂怒模式：火力更猛" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>狂怒模式</figcaption></figure>
+          <figure class="gg__item" data-cat="loja"><a href="../assets/media/nitro/tela-4.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-4.webp" width="540" height="960" alt="升级你的装甲车" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>车库</figcaption></figure>
+          <figure class="gg__item" data-cat="loja"><a href="../assets/media/nitro/tela-5.webp"><div class="phone"><div class="phone__screen"><img src="../assets/media/nitro/tela-5.webp" width="540" height="960" alt="打出超大连击" loading="lazy"></div><i class="phone__island"></i></div></a><figcaption>连击</figcaption></figure>
+        </div>
+      </div>
+      <div class="wrap gg__foot">
+        <div class="gg__progress"><i></i></div>
+        <div class="gg__nav"><button class="glass" type="button" data-gg-dir="-1" aria-label="上一组截图"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="glass" type="button" data-gg-dir="1" aria-label="下一组截图"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+    </section>
+
+    <!-- ============ TRILHA ============ -->
+    <section class="gm section" aria-labelledby="gm-t">
+      <div class="wrap gm__grid">
+        <div>
+          <p class="eyebrow" data-reveal>游戏原声</p>
+          <h2 class="h1" id="gm-t" data-split>专为<span class="txt-game">全速狂飙</span>而生的吉他riff。</h2>
+          <p class="lead" data-reveal>上路有重型吉他，一切失控时有地狱合唱。点下播放（建议戴耳机）。</p>
+        </div>
+        <div class="player glass" data-player data-reveal>
+          <div class="player__art"><img src="../assets/media/nitro/icone.webp" width="512" height="512" alt="" loading="lazy"></div>
+          <div>
+            <p class="player__now">正在播放 · Nitrovenant 2</p>
+            <p class="player__title">开场</p>
+            <div class="player__row">
+              <button class="player__btn" type="button" aria-label="播放"><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10.4-6.5a1 1 0 0 0 0-1.8L9.5 4.6A1 1 0 0 0 8 5.5Z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg></button>
+              <div class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="player__time">0:00 / 1:00</span>
+            </div>
+            <div class="player__prog" role="presentation"><i></i></div>
+          </div>
+          <div class="player__list">
+            <button type="button" data-src="../assets/media/nitro/trilha-abertura.mp3"><span class="n">01</span><span class="t">开场</span><span class="d">试听</span></button>
+            <button type="button" data-src="../assets/media/nitro/trilha-speed-riff.mp3"><span class="n">02</span><span class="t">Speed Riff</span><span class="d">试听</span></button>
+            <button type="button" data-src="../assets/media/nitro/trilha-n-speed-riff.mp3"><span class="n">03</span><span class="t">N Speed Riff</span><span class="d">试听</span></button>
+            <button type="button" data-src="../assets/media/nitro/trilha-riff-of-dread.mp3"><span class="n">04</span><span class="t">Riff of Dread</span><span class="d">试听</span></button>
+            <button type="button" data-src="../assets/media/nitro/trilha-inferno.mp3"><span class="n">05</span><span class="t">炼狱</span><span class="d">试听</span></button>
+            <button type="button" data-src="../assets/media/nitro/trilha-loop-forever.mp3"><span class="n">06</span><span class="t">Loop Forever</span><span class="d">试听</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FICHA TÉCNICA ============ -->
+    <section class="section section--tight" aria-labelledby="ficha-t">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>游戏档案</p>
+        <h2 class="h2" id="ficha-t" data-split>Nitrovenant 2数据一览。</h2>
+        <dl class="ficha glass" data-reveal>
+          <div><dt>类型</dt><dd>轮上动作<small>三条车道，自动射击</small></dd></div>
+          <div><dt>关卡</dt><dd>120<small>6个场景，外加地狱</small></dd></div>
+          <div><dt>车库</dt><dd>12辆车<small>从紧凑型Rook到Golden</small></dd></div>
+          <div><dt>首领</dt><dd>4<small>各有招牌招式</small></dd></div>
+          <div><dt>语言</dt><dd>6<small>葡萄牙语 · 英语 · 西班牙语 · 印地语 · 日语 · 阿拉伯语</small></dd></div>
+          <div><dt>模式</dt><dd>3个额外模式<small>每日挑战 · 每周首领 · 无尽模式</small></dd></div>
+          <div><dt>注册</dt><dd>无需注册<small>进度保存在你的设备上</small></dd></div>
+          <div><dt>价格</dt><dd>免费<small>无内购</small></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!--#onde-->
+    <!-- ============ ONDE JOGAR ============ -->
+    <section class="onde section section--tight" id="onde-jogar" aria-labelledby="onde-t">
+      <div class="wrap">
+        <div class="onde__head">
+          <div>
+            <p class="eyebrow" data-reveal>在哪玩</p>
+            <h2 class="h2" id="onde-t" data-split>随时随地，<span class="txt-game">想玩就玩。</span></h2>
+          </div>
+          <p class="lead" data-reveal>现在就能在浏览器里免费玩，无需安装。喜欢吗？用Google Play把Nitrovenant 2装进手机。</p>
+        </div>
+        <div class="onde__grupos onde__grupos--web">
+          <div class="onde__grupo" data-reveal>
+            <p class="onde__rot mono"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>浏览器 · 免安装</p>
+            <div class="onde__lista">
+          <a class="plat glass plat--hub is-live" href="hub/free-games/nitrovenant/" aria-label="在Lipy Hub的浏览器中免费玩Nitrovenant 2">
+            <span class="plat__logo"><svg class="plat__gp" aria-hidden="true"><use href="#i-seta"/></svg><b>Lipy Hub</b></span> <span class="plat__st">免费玩</span>
+          </a>
+            </div>
+          </div>
+          <div class="onde__grupo" data-reveal>
+            <p class="onde__rot mono"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>手机 · Android</p>
+            <div class="onde__lista">
+          <a class="plat glass" data-store="nitro:play" aria-disabled="true" aria-label="Nitrovenant 2登陆Google Play：即将上线">
+            <span class="plat__logo"><svg class="plat__gp" aria-hidden="true"><use href="#i-play-store"/></svg><b>Google Play</b></span> <span class="plat__st" data-status>即将上线</span>
+          </a>
+            </div>
+          </div>
+        </div>
+        <p class="onde__legal">Google Play是Google LLC的商标。</p>
+      </div>
+    </section>
+<!--/onde-->
+
+    <!-- ============ LISTA DO JOGO ============ -->
+    <section class="glista section" id="lista" aria-labelledby="lista-t" tabindex="-1">
+      <div class="wrap">
+        <div class="glista__card glass" data-lens="aro:34,escala:64,blur:10">
+          <div>
+            <p class="eyebrow">抢先体验</p>
+            <h2 class="h2" id="lista-t">抢在所有人之前，<span class="txt-game">上路开跑。</span></h2>
+            <p class="lead">加入Lista Lipy：获得测试版邀请、Nitrovenant 2登陆Google Play当天的提醒，以及新车和新关卡的抢先体验。</p>
+            <form class="signup" method="post" data-signup data-origem="nitro" novalidate style="margin-top:30px">
+              <fieldset>
+                <legend>我想收到</legend>
+                <div class="tog-list">
+                  <label class="tog"><input type="checkbox" name="i" value="beta" checked><span class="tog__ui glass"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 9.5l3 3 6-7"/></svg>测试邀请</span></label>
+                  <label class="tog"><input type="checkbox" name="i" value="lancamentos" checked><span class="tog__ui glass"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 9.5l3 3 6-7"/></svg>新游发布</span></label>
+                  <label class="tog"><input type="checkbox" name="i" value="atualizacoes" checked><span class="tog__ui glass"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 9.5l3 3 6-7"/></svg>更新</span></label>
+                </div>
+              </fieldset>
+              <input type="checkbox" name="j" value="nitro" checked hidden>
+              <div class="signup__field glass">
+                <label class="sr-only" for="email-nitro">你的邮箱</label>
+                <input id="email-nitro" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required>
+                <input class="signup__hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <button class="btn btn--game" type="submit">我要测试版 <span class="btn__ic"><svg class="i-seta" aria-hidden="true"><use href="#i-seta"/></svg><i class="i-load" aria-hidden="true"></i></span></button>
+              </div>
+              <p class="signup__msg" role="status" aria-live="polite"></p>
+              <p class="signup__legal">加入即表示你同意接收Lipy Games发送的关于测试、上线和新动态的邮件，可随时退订。查看<a href="privacidade.html">隐私政策</a>。</p>
+              <div class="signup__ok" hidden tabindex="-1">
+                <svg class="signup__check draw" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" pathLength="1"/><path d="M20 33l8 8 16-18" pathLength="1"/></svg>
+                <b>引擎已点燃。你已加入名单！</b>
+                <p>测试版邀请和上线提醒将发送至 <span data-ok-email></span>。</p>
+                <button type="button" data-signup-outro>登记另一个邮箱</button>
+              </div>
+            </form>
+          </div>
+          <div class="glista__art">
+            <div class="pass glass" data-tilt="9" role="img" aria-label="Nitrovenant 2的Lipy Pass">
+              <div class="pass__foil" aria-hidden="true"></div>
+              <div class="pass__top"><img src="../assets/media/marca/emblema-sm.webp" width="320" height="278" alt=""><span class="mono">LIPY PASS</span><span class="pass__tag">BETA</span></div>
+              <p class="pass__title">Nitrovenant 2<br>测试版</p>
+              <div class="pass__games"><img src="../assets/media/nitro/icone.webp" width="512" height="512" alt="" loading="lazy"></div>
+              <div class="pass__row"><div><small>车手</small><b data-pass-nome>是你？</b></div><div><small>氮气</small><b>100%</b></div></div>
+              <div class="pass__cut" aria-hidden="true"></div>
+              <div class="pass__bottom"><svg class="pass__bar" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"></svg><span class="mono">NITRO<br>BETA</span></div>
+              <div class="pass__stamp" aria-hidden="true">已激活</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO UNIVERSO ============ -->
+    <a class="gn" href="swarmoria.html" data-game="swarm" data-vt-scope data-cursor="下一个">
+      <div class="gn__bg" aria-hidden="true"><img src="../assets/media/swarm/fundo-abertura.webp" width="941" height="1672" alt="" loading="lazy"></div>
+      <div class="wrap gn__in">
+        <span class="gn__k">下一个宇宙 · 04 / 08</span> <span class="gn__name"><img data-vt="swarm" src="../assets/media/swarm/icone.webp" width="512" height="512" alt="" loading="lazy">SWARMORIA</span> <span class="gn__go">进入宇宙 <i><svg aria-hidden="true"><use href="#i-seta"/></svg></i></span>
+      </div>
+    </a>
+  </main>
+
+  <!--#rodape-->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__top">
+        <div class="foot__brand">
+          <img src="../assets/media/marca/logo.webp" width="1200" height="603" alt="Lipy Games" loading="lazy">
+          <p>巴西手游工作室。为那些会变成故事的几分钟而生。</p>
+        </div>
+        <div class="foot__col">
+          <h4>宇宙</h4>
+          <ul>
+            <li><a href="quiver.html" data-game="quiver">Quiver: Arrow Puzzle</a></li>
+            <li><a href="this-level-hates-you.html" data-game="tlhy">This Level Hates You</a></li>
+            <li><a href="nitrovenant.html" data-game="nitro">Nitrovenant 2</a></li>
+            <li><a href="swarmoria.html" data-game="swarm">SWARMORIA</a></li>
+            <li><a href="legiontide.html" data-game="legion">LEGIONTIDE</a></li>
+            <li><a href="hoparade.html" data-game="hopa">Hoparade</a></li>
+            <li><a href="villadash.html" data-game="villa">Villadash</a></li>
+            <li><a href="kingmoon.html" data-game="king">Kingmoon</a></li>
+          </ul>
+        </div>
+        <div class="foot__col">
+          <h4>工作室</h4>
+          <ul>
+            <li><a href="index.html#estudio">关于Lipy</a></li>
+            <li><a href="/downloads/">下载游戏</a></li>
+            <li><a href="index.html#como-criamos">创作过程</a></li>
+            <li><a href="hub/">Lipy Hub</a></li>
+            <li><a href="index.html#lista">Lista Lipy（抢先体验）</a></li>
+            <li><a href="index.html#contato">联系我们</a></li>
+          </ul>
+        </div>
+        <div class="foot__col">
+          <h4>隐私</h4>
+          <ul>
+            <li><a href="privacidade.html">网站与Lista Lipy</a></li>
+            <li><a href="https://lipygames-lgtm.github.io/nitrovenant-site/quiver/" target="_blank" rel="noopener">Quiver</a></li>
+            <li><a href="https://lipygames-lgtm.github.io/nitrovenant-site/" target="_blank" rel="noopener">Nitrovenant</a></li>
+            <li><a href="https://lipygames-lgtm.github.io/nitrovenant-site/quiver/excluir-conta.html" target="_blank" rel="noopener">删除Quiver账号</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot__word" aria-hidden="true"><span>LIPY GAMES</span><span>LIPY GAMES</span></p>
+      <div class="foot__legal">
+        <p>© <span data-year>2026</span> <strong>Lipy Games</strong> — <strong>Lipy Serviços Digitais LTDA</strong> 旗下品牌 · CNPJ 65.260.227/0001-11</p>
+        <p>巴西制造 · Google Play是Google LLC的商标。</p>
+        <button class="foot__up glass" type="button" data-top aria-label="回到顶部"><svg aria-hidden="true"><use href="#i-cima"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="grain" aria-hidden="true"></div>
+<!--/rodape-->
+
+  <script src="../assets/vendor/gsap.min.js"></script>
+  <script src="../assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="../assets/vendor/SplitText.min.js"></script>
+  <script src="../assets/vendor/CustomEase.min.js"></script>
+  <script src="../assets/vendor/lenis.min.js"></script>
+  <script src="../assets/js/textos/zh.js?v=38227f8a"></script>
+  <script src="../assets/js/lipy.js?v=02c4c5b9"></script>
+  <script src="../assets/js/jogo.js?v=ff53c4ce"></script>
+  <script src="../assets/js/nitro.js?v=3c837d0a"></script>
+</body>
+</html>
