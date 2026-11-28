@@ -1,0 +1,36 @@
+# Lipy Hub
+
+> Lipy Hub (https://lipygame.com/hub/) is a free site by the indie studio Lipy Games with checked game codes, free browser games, scam alerts and guides. Every code list shows when it was checked and where each code came from. Available in 7 languages: Portuguese, English, Spanish, Hindi, Japanese, Arabic and Indonesian.
+
+## How the codes are checked
+- Official sources first (the game's own page, official channels, official redeem sites), then 6 to 8 independent sites with their dates. A code is listed as active only if it is official or confirmed by at least two independent sources and none says it expired.
+- Codes the sources disagree about go to a separate "may have expired" list. Expired codes are kept out of the active list.
+- Single-use personal codes, invented lists and codes for other games are not listed.
+- Details: https://lipygame.com/hub/como-conferimos/
+
+## Game codes (updated every few days, with the date and time of each check)
+- Blox Fruits: https://lipygame.com/hub/blox-fruits/codes/
+- RIVALS: https://lipygame.com/hub/rivals/codes/
+- Slayers 2: https://lipygame.com/hub/slayers-2/codes/
+- Blue Lock: Rivals: https://lipygame.com/hub/blue-lock-rivals/codes/
+- Anime Dice: https://lipygame.com/hub/anime-dice/codes/
+- 99 Nights in the Forest: https://lipygame.com/hub/99-nights/codes/
+- FC Mobile: https://lipygame.com/hub/fc-mobile/codes/
+- Mobile Legends: https://lipygame.com/hub/mobile-legends/codes/
+- PUBG Mobile: https://lipygame.com/hub/pubg-mobile/codes/
+- Free Fire (Brazil, Portuguese): https://lipygame.com/pt/hub/free-fire/codiguin/
+- All code pages: https://lipygame.com/hub/codes/
+
+## Guides
+- All guides: https://lipygame.com/hub/guides/
+- How to redeem Roblox codes: https://lipygame.com/hub/resgatar-codigos-roblox/
+- Scam alerts (fake code generators, "free diamonds" and similar): https://lipygame.com/hub/golpes/
+
+## Free games you can play in the browser (made by Lipy Games, no download, no sign-up)
+- All games: https://lipygame.com/hub/free-games/
+- Examples: Spadorable, This Level Hates You, Fidgetlume, Kingmoon, OverCounter, Villadash, Quiver: Arrow Puzzle, Nitrovenant 2, Dropaloo, SWARMORIA
+
+## About
+- Studio: https://lipygame.com/hub/studio/ · Contact: https://lipygame.com/hub/contato/
+- Privacy policy: https://lipygame.com/privacidade.html (the account is optional and uses Google sign-in)
+- Sitemaps: https://lipygame.com/sitemap.xml and https://lipygame.com/sitemap-hub.xml
