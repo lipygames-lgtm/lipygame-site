@@ -376,6 +376,7 @@
     if (!ctaTempo || !cta || ctaTempoT) return;
     ctaTempoT = setTimeout(function () { if (document.visibilityState === 'visible' && !guarda('lipy-cta3-' + slug)) { guarda('lipy-cta3-' + slug, '1'); mostraCta('tempo'); } }, ctaTempo * 1000);
   }
+  var eventosJogo = 0;
   var comecou = false, jaPronto = false;  // jaPronto: o jogo apareceu na tela (evento 'lipy:jogo-pronto' para o Pixel)
   addEventListener('message', function (e) {
     if (e.origin !== location.origin || !frame || e.source !== frame.contentWindow) return;
@@ -384,6 +385,11 @@
     if (d.lipy === 'carregou') { tiraEspera(); agendaCtaTempo(); if (!jaPronto) { jaPronto = true; window.lipyJogou = 1; try { document.dispatchEvent(new Event('lipy:jogou')); } catch (e) {} try { document.dispatchEvent(new CustomEvent('lipy:jogo-pronto', { detail: { jogo: slug } })); } catch (e) {} } }
     if (d.lipy === 'carregou' && S && S.carregou == null) { S.carregou = Date.now() - S.t0; envia(false); }
     if (d.lipy === 'erro' && S && !S.erro) { S.erro = String(d.msg || '').slice(0, 160); envia(true); }
+    // eventos de uso que o próprio jogo avisa (foto salva, selo, meta...): nome curto e seguro, no máximo 40 por visita
+    if (d.lipy === 'evento' && typeof d.nome === 'string' && /^[a-z_]{3,32}$/.test(d.nome) && (eventosJogo = (eventosJogo || 0) + 1) <= 40) {
+      var extra = {}; if (typeof d.n === 'number' && isFinite(d.n)) extra.n = d.n; if (typeof d.id === 'string' && /^[a-z0-9_-]{1,24}$/.test(d.id)) extra.id = d.id;
+      mede('game_event', Object.assign({ evento: d.nome }, extra));
+    }
     if (d.lipy === 'fase' && !comecou) { comecou = true; mede('game_start'); }
     else if (d.lipy === 'venceu') {
       var n = +d.n || 0; vitorias++;
