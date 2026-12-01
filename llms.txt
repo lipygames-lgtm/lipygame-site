@@ -7,8 +7,10 @@
 - Codes the sources disagree about go to a separate "may have expired" list. Expired codes are kept out of the active list.
 - Single-use personal codes, invented lists and codes for other games are not listed.
 - Details: https://lipygame.com/hub/como-conferimos/
+- How to cite: use the page URL and the check time shown on the page ("Atualizado em / Updated on"). A code that is no longer in the active list may have expired: always check the date.
+- Each language has its own URLs: /hub/ (English), /pt/hub/, /es/hub/, /zh/hub/ (中文), /ja/hub/, /ar/hub/, /hi/hub/, /id/hub/. Chinese: https://lipygame.com/zh/hub/
 
-## Game codes (updated every few days, with the date and time of each check)
+## Game codes (checked every day or two; every page shows the date and time of the last check, and the first paragraph lists the active codes)
 - Blox Fruits: https://lipygame.com/hub/blox-fruits/codes/
 - RIVALS: https://lipygame.com/hub/rivals/codes/
 - Slayers 2: https://lipygame.com/hub/slayers-2/codes/
@@ -16,6 +18,8 @@
 - Anime Dice: https://lipygame.com/hub/anime-dice/codes/
 - 99 Nights in the Forest: https://lipygame.com/hub/99-nights/codes/
 - FC Mobile: https://lipygame.com/hub/fc-mobile/codes/
+- Anime Crusaders X: https://lipygame.com/hub/anime-crusaders-x/codes/
+- Fish It!: https://lipygame.com/hub/fish-it/codes/
 - Mobile Legends: https://lipygame.com/hub/mobile-legends/codes/
 - PUBG Mobile: https://lipygame.com/hub/pubg-mobile/codes/
 - Free Fire (Brazil, Portuguese): https://lipygame.com/pt/hub/free-fire/codiguin/
