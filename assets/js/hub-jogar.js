@@ -296,8 +296,10 @@
     envia(false);
     [3000, 8000, 15000].forEach(function (ms) { setTimeout(function () { envia(true); }, ms); });
   }
+  // aparelho marcado como do dono no painel (lipygame.com/painel/): não entra nas contas
+  function interno() { try { return localStorage.getItem('lipy-interno') === '1'; } catch (e) { return false; } }
   function envia(saindo) {
-    if (!S || !API || !CHAVE) return;
+    if (!S || !API || !CHAVE || interno()) return;
     var corpo = JSON.stringify({ p_id: S.id, p_jogador: S.jogador, p_jogo: slug, p_idioma: html.getAttribute('data-lang'), p_aparelho: celular ? 'celular' : 'computador',
       p_origem: S.origem, p_campanha: S.campanha, p_criativo: S.criativo, p_carregou_ms: S.carregou, p_segundos: S.seg, p_fase_max: S.fase, p_vitorias: S.vit, p_convites: S.conv, p_cliques: S.cliq,
       p_vida_ms: Date.now() - S.t0, p_erro: S.erro, p_navegador: NAVEGADOR });
@@ -479,5 +481,77 @@
     if (!robo && (qs.get('jogar') === '1' || /^(paid|pago|cpc)$/i.test(qs.get('utm_medium') || ''))) { mede('campanha_entrada', { criativo: qs.get('utm_content') || '' }); abrir(); }
     // botão "Jogar" do banner da vitrine (…/<jogo>/#jogar): a pessoa já pediu para jogar, o jogo abre no palco
     else if (!robo && location.hash === '#jogar') { mede('vitrine_jogar'); abrir(); }
+  } catch (e) {}
+})();
+
+/* ---------- pré-visualização dos jogos na vitrine ----------
+   Computador (mouse): passar o mouse no cartão ou no slide toca o vídeo do jogo (data-prev), sem som e em laço; sem vídeo, as fotos reais passam.
+   Celular (toque, sem "passar o mouse"): só as FOTOS reais (data-fotos, miniaturas leves) passam sozinhas, uma vez por vez, no cartão que
+   parar no centro da tela. Vídeo no celular gastaria 1 a 2 MB por cartão: fica só no computador.
+   Nada toca com "economia de dados", rede 2G ou "reduzir movimento". É enfeite: o cartão continua um link normal. */
+(function () {
+  try {
+    var con = navigator.connection || {};
+    if (con.saveData || /(^|-)2g$/.test(con.effectiveType || '')) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var mouse = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
+    var cartoes = document.querySelectorAll('.lj-cap[data-fotos], .lj-cap[data-prev], .lj-slide__arte[data-fotos], .lj-slide__arte[data-prev]');
+    if (!cartoes.length) return;
+    var vistos = {}, ativo = null;
+    function conta(el, tipo) {
+      var j = (el.closest('[data-slug]') || el).getAttribute('data-slug') || (el.getAttribute('href') || '').split('/').filter(Boolean).pop() || '';
+      if (vistos[j + tipo]) return; vistos[j + tipo] = 1;
+      try { if (window.umami) umami.track('game_preview', { jogo: j, tipo: tipo, aparelho: mouse ? 'mouse' : 'toque' }); } catch (e) {}
+    }
+    function para() {
+      if (!ativo) return;
+      clearTimeout(ativo.t); clearInterval(ativo.iv);
+      if (ativo.v) { try { ativo.v.pause(); } catch (e) {} ativo.v.remove(); }
+      (ativo.fs || []).forEach(function (f) { f.remove(); });
+      ativo.arte.classList.remove('previa-on'); ativo = null;
+    }
+    function fotos(el, arte) {
+      var lista = []; try { lista = JSON.parse(el.getAttribute('data-fotos') || '[]'); } catch (e) {}
+      if (lista.length < 2) return false;
+      var imgs = lista.map(function (src, i) { var im = new Image(); im.className = 'lj-previa-f'; im.alt = ''; im.decoding = 'async'; im.setAttribute('aria-hidden', 'true'); im.src = src; arte.appendChild(im); return im; });
+      var i = 0; imgs[0].classList.add('on'); arte.classList.add('previa-on');
+      ativo.fs = imgs;
+      ativo.iv = setInterval(function () { imgs[i].classList.remove('on'); i = (i + 1) % imgs.length; imgs[i].classList.add('on'); }, 1100);
+      conta(el, 'fotos'); return true;
+    }
+    function inicia(el) {
+      if (ativo && ativo.el === el) return;
+      para();
+      var arte = el.querySelector('.lj-cap__arte') || el;
+      ativo = { el: el, arte: arte };
+      var src = mouse ? el.getAttribute('data-prev') : null;
+      if (src) {
+        var v = document.createElement('video');
+        v.className = 'lj-previa-v' + (el.hasAttribute('data-prev-ret') ? ' lj-previa-v--ret' : '');
+        v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.setAttribute('aria-hidden', 'true'); v.tabIndex = -1;
+        v.addEventListener('playing', function () { if (ativo && ativo.v === v) { arte.classList.add('previa-on'); conta(el, 'video'); } });
+        v.addEventListener('error', function () { if (ativo && ativo.v === v) { v.remove(); ativo.v = null; fotos(el, arte); } });
+        v.src = src; ativo.v = v; arte.appendChild(v);
+        var p = v.play(); if (p && p.catch) p.catch(function () { if (ativo && ativo.v === v) { v.remove(); ativo.v = null; fotos(el, arte); } });
+      } else if (!fotos(el, arte)) { ativo = null; }
+    }
+    if (mouse) {
+      cartoes.forEach(function (el) {
+        var t = null;
+        el.addEventListener('mouseenter', function () { clearTimeout(t); t = setTimeout(function () { inicia(el); }, 280); });
+        el.addEventListener('mouseleave', function () { clearTimeout(t); if (ativo && ativo.el === el) para(); });
+      });
+    } else if ('IntersectionObserver' in window) {
+      // celular: o cartão que fica quase inteiro na parte do meio da tela, parado por 0,7 s
+      var cand = null, tempo = null;
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { cand = e.target; clearTimeout(tempo); tempo = setTimeout(function () { if (cand && !document.hidden) inicia(cand); }, 700); }
+          else { if (cand === e.target) { cand = null; clearTimeout(tempo); } if (ativo && ativo.el === e.target) para(); }
+        });
+      }, { rootMargin: '-30% 0px -30% 0px', threshold: 0.6 });
+      cartoes.forEach(function (el) { io.observe(el); });
+    }
+    document.addEventListener('visibilitychange', function () { if (document.hidden) para(); });
   } catch (e) {}
 })();

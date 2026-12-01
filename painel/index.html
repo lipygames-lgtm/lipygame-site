@@ -56,6 +56,10 @@ body { --a1: #2ad8ff; --a2: #8a5cff; }
 .jc { --r: 22px; padding: 18px; display: grid; gap: 14px; }
 .jc__topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .jc__topo img { height: 40px; width: auto; max-width: 60%; object-fit: contain; object-position: left; }
+.mk { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.mk b { font-family: var(--f-display); font-size: 1rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.ag__jogo .mk img, .jc__topo .mk img { height: 40px; width: 40px; max-width: none; flex: none; border-radius: 11px; object-fit: cover; filter: none; }
+.jc__topo .mk { max-width: 64%; }
 .jc__topo span { font-family: var(--f-mono); font-size: 12px; color: var(--txt-3); }
 .jc__nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 8px; }
 .jc__nums div { display: grid; gap: 1px; }
@@ -118,8 +122,10 @@ th:first-child, td:first-child, th.esq, td.esq { text-align: left; font-family: 
       <button type="button" data-dias="1" aria-pressed="false">24 h</button>
       <button type="button" data-dias="7" aria-pressed="true">7 dias</button>
       <button type="button" data-dias="30" aria-pressed="false">30 dias</button>
+      <button type="button" id="btn-interno" aria-pressed="false" title="Este aparelho deixa de entrar nas contas (passado e futuro). Abra o painel em cada aparelho seu e ative.">Não contar este aparelho</button>
     </div>
   </header>
+  <p class="aj" id="interno-nota" hidden style="margin:-8px 6px 0">Este aparelho está marcado como seu: as partidas dele (as de antes e as de agora) não entram nos números e nem no Umami. O banco não guarda IP; o painel reconhece o aparelho. Para testar em outro celular ou navegador, abra o painel nele e ative o botão.</p>
 
   <section aria-labelledby="t-agora">
     <h2 class="pn__rotulo" id="t-agora">Jogando agora</h2>
@@ -168,15 +174,15 @@ th:first-child, td:first-child, th.esq, td.esq { text-align: left; font-family: 
 (function () {
   var API = 'https://ldpccejvvzqaocyhioju.supabase.co', ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxkcGNjZWp2dnpxYW9jeWhpb2p1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAyNjc2ODIsImV4cCI6MjEwNTg0MzY4Mn0.Usf-hgs3rAxIiFCQx7MKW41NZUufOqIsxtFcpbussDo';
   var G = {
-    legiontide: { n: 'LEGIONTIDE', k: 'legion', c: '#ffc21a' }, nitrovenant: { n: 'Nitrovenant', k: 'nitro', c: '#ff7a1a' },
-    quiver: { n: 'Quiver', k: 'quiver', c: '#3ef08a' }, 'this-level-hates-you': { n: 'This Level Hates You', k: 'tlhy', c: '#ff4d5e' }, swarmoria: { n: 'SWARMORIA', k: 'swarm', c: '#2ad8ff' }
+    legiontide: { n: 'LEGIONTIDE', l: '/assets/media/legion/logo.webp', c: '#ffc21a' }, nitrovenant: { n: 'Nitrovenant', l: '/assets/media/nitro/logo.webp', c: '#ff7a1a' },
+    quiver: { n: 'Quiver', l: '/assets/media/quiver/logo.webp', c: '#3ef08a' }, 'this-level-hates-you': { n: 'This Level Hates You', l: '/assets/media/tlhy/logo.webp', c: '#ff4d5e' }, swarmoria: { n: 'SWARMORIA', l: '/assets/media/swarm/logo.webp', c: '#2ad8ff' }
   };
   var PAIS = { BR: '🇧🇷 Brasil', MX: '🇲🇽 México', IN: '🇮🇳 Índia', EG: '🇪🇬 Egito', ID: '🇮🇩 Indonésia', US: '🇺🇸 EUA', AR: '🇦🇷 Argentina', PT: '🇵🇹 Portugal', ES: '🇪🇸 Espanha', JP: '🇯🇵 Japão', SA: '🇸🇦 Arábia Saudita', CO: '🇨🇴 Colômbia', PE: '🇵🇪 Peru', CL: '🇨🇱 Chile', NP: '🇳🇵 Nepal', PK: '🇵🇰 Paquistão', BD: '🇧🇩 Bangladesh', PH: '🇵🇭 Filipinas' };
   var $ = function (id) { return document.getElementById(id); };
   var n = function (x) { return (x || 0).toLocaleString('pt-BR'); };
   var pct = function (a, b) { return b ? Math.round(100 * a / b) + '%' : '—'; };
-  var cor = function (j) { return (G[j] || {}).c || '#8d99ba'; }, nome = function (j) { return (G[j] || {}).n || j; };
-  var logo = function (j) { return G[j] ? '/assets/media/' + G[j].k + '/logo.webp' : '/assets/media/marca/logo-sm.webp'; };
+  var cor = function (j) { return (G[j] || {}).c || '#8d99ba'; }, nome = function (j) { return (G[j] || {}).n || (j ? String(j).charAt(0).toUpperCase() + String(j).slice(1) : '?'); };
+  var marca = function (j) { var g = G[j] || {}; if (g.l) return '<img src="' + g.l + '" alt="' + esc(nome(j)) + '">'; return '<span class="mk"><img src="' + (g.i || '/assets/media/marca/logo-sm.webp') + '" alt=""><b>' + esc(nome(j)) + '</b></span>'; };
   var pais = function (p) { return PAIS[p] || p; };
   function tempo(s) { s = s || 0; if (s < 60) return s + ' s'; if (s < 3600) return Math.round(s / 60) + ' min'; return (s / 3600).toFixed(1).replace('.', ',') + ' h'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -198,6 +204,20 @@ th:first-child, td:first-child, th.esq, td.esq { text-align: left; font-family: 
     b.addEventListener('click', function () { dias = +b.getAttribute('data-dias'); document.querySelectorAll('[data-dias]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); atualiza(); });
   });
 
+  /* "não contar este aparelho": o banco não guarda IP, então o painel exclui o CÓDIGO deste aparelho (do passado e do futuro) */
+  function jogadorLocal() { var j = null; try { j = localStorage.getItem('lipy-jogador'); } catch (e) {} if (!/^[0-9a-f]{16}$/.test(j || '')) { j = Array.prototype.map.call(crypto.getRandomValues(new Uint8Array(8)), function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); try { localStorage.setItem('lipy-jogador', j); } catch (e) {} } return j; }
+  function internoLiga() { try { return localStorage.getItem('lipy-interno') === '1'; } catch (e) { return false; } }
+  function pintaInterno() { var on = internoLiga(); $('btn-interno').setAttribute('aria-pressed', String(on)); $('btn-interno').textContent = on ? 'Este aparelho NÃO é contado' : 'Não contar este aparelho'; $('interno-nota').hidden = !on; }
+  $('btn-interno').addEventListener('click', function () {
+    var on = !internoLiga();
+    try { if (on) { localStorage.setItem('lipy-interno', '1'); localStorage.setItem('umami.disabled', '1'); } else { localStorage.removeItem('lipy-interno'); localStorage.removeItem('umami.disabled'); } } catch (e) {}
+    pintaInterno();
+    if (!chave) return;
+    fetch(API + '/rest/v1/rpc/painel_interno', { method: 'POST', headers: { apikey: ANON, Authorization: 'Bearer ' + ANON, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_chave: chave, p_jogador: jogadorLocal(), p_marcar: on }) })
+      .then(function (r) { return r.json(); }).then(function () { atualiza(); }).catch(function () {});
+  });
+  pintaInterno();
+
   function atualiza() {
     if (!chave) return trava(false);
     pede().then(function (D) {
@@ -217,9 +237,9 @@ th:first-child, td:first-child, th.esq, td.esq { text-align: left; font-family: 
     var total = D.agora.reduce(function (s, a) { return s + a.jogando; }, 0);
     $('ag-n').textContent = total;
     $('ag-carregando').textContent = D.agora_carregando ? '+ ' + D.agora_carregando + ' esperando o jogo carregar' : 'ninguém esperando carregar';
-    $('ag-jogos').innerHTML = Object.keys(G).map(function (j) {
+    $('ag-jogos').innerHTML = Object.keys((function () { var v = {}; Object.keys(G).slice(0, 5).forEach(function (k) { v[k] = 1; }); D.agora.forEach(function (a) { v[a.jogo] = 1; }); (D.por_jogo || []).forEach(function (p) { v[p.jogo] = 1; }); return v; })()).sort(function (x, y) { return ((ag[y] || {}).jogando || 0) - ((ag[x] || {}).jogando || 0); }).map(function (j) {
       var a = ag[j] || { jogando: 0, lista_paises: [] };
-      return '<div class="ag__jogo' + (a.jogando ? '' : ' zero') + '" style="--cor:' + cor(j) + '"><img src="' + logo(j) + '" alt="' + esc(nome(j)) + '"><b>' + a.jogando + '<small>' + (a.jogando === 1 ? 'jogando' : 'jogando') + '</small></b><span class="ag__paises">' + (a.lista_paises || []).map(function (p) { return esc(pais(p)); }).join(' · ') + '</span></div>';
+      return '<div class="ag__jogo' + (a.jogando ? '' : ' zero') + '" style="--cor:' + cor(j) + '">' + marca(j) + '<b>' + a.jogando + '<small>' + (a.jogando === 1 ? 'jogando' : 'jogando') + '</small></b><span class="ag__paises">' + (a.lista_paises || []).map(function (p) { return esc(pais(p)); }).join(' · ') + '</span></div>';
     }).join('');
 
     /* números */
@@ -243,7 +263,7 @@ th:first-child, td:first-child, th.esq, td.esq { text-align: left; font-family: 
     $('jogos').innerHTML = J.map(function (j) {
       var r = ret[j.jogo] || {}, carga = j.carga_mediana_ms ? (j.carga_mediana_ms / 1000).toFixed(1).replace('.', ',') + ' s' : '—';
       var E = [['Abriu', j.aberturas], ['Carregou', j.carregaram], ['Jogou 30 s+', j.jogaram], ['Venceu 3 fases', j.venceram3], ['Viu o convite', j.convites], ['Clicou na Play', j.cliques], ['Instalou o app', (INS[j.jogo] || {}).instalaram || 0]];
-      return '<article class="jc glass" style="--cor:' + cor(j.jogo) + '"><div class="jc__topo"><img src="' + logo(j.jogo) + '" alt="' + esc(nome(j.jogo)) + '"><span>' + n(j.jogadores) + (j.jogadores === 1 ? ' jogador' : ' jogadores') + '</span></div>' +
+      return '<article class="jc glass" style="--cor:' + cor(j.jogo) + '"><div class="jc__topo">' + marca(j.jogo) + '<span>' + n(j.jogadores) + (j.jogadores === 1 ? ' jogador' : ' jogadores') + '</span></div>' +
         '<div class="jc__nums"><div><b>' + tempo(j.segundos_total) + '</b><span>tempo total</span></div><div><b>' + tempo(j.media_sessao) + '</b><span>média/sessão</span></div><div><b>' + tempo(j.mediana_sessao) + '</b><span>mediana</span></div>' +
         '<div><b>' + nota(Math.round(100 * j.carregaram / (j.aberturas || 1)), 70, 40) + '</b><span>carregou</span></div><div><b>' + carga + '</b><span>tempo de carga</span></div><div><b>' + pct(r.voltaram, r.jogadores) + '</b><span>voltou outro dia</span></div><div><b>' + n((INS[j.jogo] || {}).instalaram || 0) + '</b><span>instalaram o app</span></div><div><b>' + n((INS[j.jogo] || {}).ultimas24h || 0) + '</b><span>instalações em 24 h</span></div><div><b>' + (function (m) { var k = Object.keys(m || {}).sort(function (a, b) { return m[b] - m[a]; })[0]; return k ? esc(k) : '—'; })((INS[j.jogo] || {}).por_momento) + '</b><span>momento que mais converte</span></div></div>' +
         '<div class="funil">' + E.map(function (e) { return '<div class="et"><span>' + e[0] + '</span><span class="bar"><i style="width:' + (j.aberturas ? Math.max(e[1] ? 1 : 0, 100 * e[1] / j.aberturas) : 0) + '%"></i></span><b>' + n(e[1]) + ' · ' + pct(e[1], j.aberturas) + '</b></div>'; }).join('') + '</div></article>';
@@ -295,7 +315,7 @@ th:first-child, td:first-child, th.esq, td.esq { text-align: left; font-family: 
     $('aparelhos').innerHTML = D.aparelhos.map(function (a) { return '<div><span>' + esc(a.aparelho) + '</span><span>' + n(a.aberturas) + ' sessões · carregou ' + pct(a.carregaram, a.aberturas) + ' · ' + tempo(a.segundos) + '</span></div>'; }).join('') || '<p class="aj">Sem dados.</p>';
   }
 
-  atualiza();
+  fetch('/painel/jogos.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (c) { Object.keys(c).forEach(function (k) { G[k] = Object.assign({}, G[k], c[k]); }); atualiza(); });
 })();
 </script>
 </body>

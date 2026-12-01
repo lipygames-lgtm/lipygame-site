@@ -317,3 +317,11 @@ a.lj-gal__item:hover img { opacity: .82; }
   .lj-simil { padding: 0; border-radius: 0; background: none; box-shadow: none; }
   .lj-texto p, .lj-texto li { font-size: 15px; }
 }
+
+/* pré-visualização ao passar o mouse / rolar (hub-jogar.js): vídeo no computador, fotos reais no celular */
+.lj-cap__arte, .lj-slide__arte { isolation: isolate; }
+.lj-previa-v, .lj-previa-f { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s ease; pointer-events: none; z-index: 1; }
+.lj-previa-v--ret { object-fit: contain; background: linear-gradient(145deg, var(--c1), var(--c2)); }
+.previa-on > .lj-previa-v, .lj-previa-f.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .lj-previa-v, .lj-previa-f { transition: none; } }
+.lj-cap__etq { z-index: 2; }
