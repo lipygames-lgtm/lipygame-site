@@ -305,7 +305,7 @@
   }
   // aparelho marcado como do dono no painel (lipygame.com/painel/): não entra nas contas
   function interno() { try { return localStorage.getItem('lipy-interno') === '1'; } catch (e) { return false; } }
-  function envia(saindo) {
+  function envia(saindo, fim) {
     // navegador automatizado (testes, robôs simples) não conta; o servidor ainda marca robô pelo cabeçalho
     if (!S || !API || !CHAVE || interno() || navigator.webdriver) return;
     // aba escondida: só o envio de saída (antes mandava a cada 30 s mesmo escondida)
@@ -319,12 +319,23 @@
     if (chave === enviado && !saindo) return;
     enviado = chave;
     dados.p_vida_ms = Date.now() - S.t0;
+    if (fim) return enviaFim(JSON.stringify(dados), fim);
     try { fetch(API + '/rest/v1/rpc/jogo_sessao', { method: 'POST', keepalive: !!saindo, headers: { apikey: CHAVE, Authorization: 'Bearer ' + CHAVE, 'Content-Type': 'application/json' }, body: JSON.stringify(dados) }).catch(function () {}); } catch (e) {}
+  }
+  // ENVIO DE SAÍDA (04/12/2026): pedido "simples" (texto puro, chave na URL, sem cabeçalhos), que dispensa a
+  // pré-checagem CORS. O pedido normal precisa dela e o Chrome o DESCARTA com a página fechando: o último trecho
+  // jogado (até 30 s) nunca chegava (medido no teste ao vivo). Servidor: jogo_sessao_saida, que só repassa para
+  // jogo_sessao (mesmas regras). Um meio em cada evento: sendBeacon ao sair da página (o mais garantido fechando) e
+  // fetch keepalive ao esconder a aba (bloqueador que barra beacon não barra fetch). Repetição o servidor ignora.
+  function enviaFim(corpo, fim) {
+    var url = API + '/rest/v1/rpc/jogo_sessao_saida?apikey=' + encodeURIComponent(CHAVE);
+    try { if (fim === 'pagehide' && navigator.sendBeacon && navigator.sendBeacon(url, corpo)) return; } catch (e) {}
+    try { fetch(url, { method: 'POST', keepalive: true, body: corpo }).catch(function () {}); } catch (e) {}
   }
   setInterval(function () { if (S && S.carregou != null && document.visibilityState === 'visible') S.seg++; }, 1000);
   setInterval(function () { envia(false); }, 30000);
-  addEventListener('pagehide', function () { envia(true); });
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') envia(true); });
+  addEventListener('pagehide', function () { envia(true, 'pagehide'); });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') envia(true, 'escondeu'); });
 
   /* ---------- nota do jogo (gostei / não gostei): um voto por aparelho, dá para trocar ou tirar tocando de novo ---------- */
   var lg = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
