@@ -325,3 +325,15 @@ a.lj-gal__item:hover img { opacity: .82; }
 .previa-on > .lj-previa-v, .lj-previa-f.on { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .lj-previa-v, .lj-previa-f { transition: none; } }
 .lj-cap__etq { z-index: 2; }
+
+/* perguntas frequentes (mesmas regras do hub-jogar.css): a raiz e a home do Hub carregam só este arquivo de loja,
+   sem o hub-jogar.css (04/12/2026: 22 KB a menos bloqueando a primeira pintura no celular) */
+.arc__seo-caixa { padding: clamp(22px, 3.5vw, 40px); display: grid; gap: 14px; max-width: 900px; }
+.arc__seo-caixa h2 { font-family: var(--f-display); font-size: clamp(1.4rem, 2.6vw, 2rem); letter-spacing: -.03em; line-height: 1.1; }
+.arc__seo-caixa p { color: var(--txt-2); }
+.faq { border-radius: 14px; background: rgba(255, 255, 255, .035); box-shadow: inset 0 0 0 1px var(--line); }
+.faq summary { cursor: pointer; list-style: none; padding: 14px 18px; font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; float: inline-end; color: var(--a1); font-weight: 400; }
+.faq[open] summary::after { content: "–"; }
+.faq p { padding: 0 18px 16px; color: var(--txt-2); }
