@@ -23,6 +23,27 @@
     return s.slice(0, 40);
   };
 
+  /* ---------------- origem da VISITA (04/12/2026) ----------------
+     Na 1ª página da visita guarda (sessionStorage, some ao fechar a aba) de onde a pessoa veio (utm_source ou o site
+     que mandou) e por qual página entrou. Quem entra por uma página de códigos vinda do Google e depois abre um
+     jogo continua "google" (antes virava "organico", porque o jogo via o próprio site como origem). O hub-jogar.js
+     lê isto e manda junto com a sessão do jogo. Nada pessoal: só o tipo de página e o nome curto do site de origem. */
+  try {
+    if (!sessionStorage.getItem('lipy-visita')) {
+      var qsV = new URLSearchParams(location.search), rfV = '';
+      try { rfV = d.referrer ? new URL(d.referrer).hostname.replace(/^www\./, '') : ''; } catch (e) {}
+      var deFora = rfV && !/(^|\.)lipygame\.com$/.test(rfV);
+      var p = location.pathname.replace(/^\/(pt|es|ar|hi|id|ja|zh)\//, '/'), m;
+      var entrada = p === '/' ? 'raiz' : p === '/hub/' ? 'hub'
+        : (m = p.match(/^\/hub\/(free-games|jogos-gratis|juegos-gratis|game-gratis)\/([\w-]+)\/?/)) ? 'jogo:' + m[2]
+        : /^\/hub\/(free-games|jogos-gratis|juegos-gratis|game-gratis)\/?$/.test(p) ? 'catalogo'
+        : (m = p.match(/^\/hub\/([\w-]+)\/[\w-]+\/?$/)) ? 'codigos:' + m[1]
+        : (m = p.match(/^\/hub\/([\w-]+)\/?$/)) ? 'pagina:' + m[1] : 'outra';
+      sessionStorage.setItem('lipy-visita', JSON.stringify({
+        origem: qsV.get('utm_source') || (deFora ? rfV.split('.')[0] : 'organico'), entrada: entrada.slice(0, 60) }));
+    }
+  } catch (e) { /* sem armazenamento: o jogo usa a regra antiga */ }
+
   /* ---------------- menu do celular ---------------- */
   var hh = $('.hh'), menu = $('.hh__menu');
   if (hh && menu) {

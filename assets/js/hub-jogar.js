@@ -289,23 +289,37 @@
   var NAVEGADOR = /Instagram/i.test(ua) ? 'instagram' : /FBAN|FBAV|FB_IAB/i.test(ua) ? 'facebook' : /musical_ly|TikTok|BytedanceWebview/i.test(ua) ? 'tiktok'
     : /SamsungBrowser/i.test(ua) ? 'samsung' : /CriOS|Chrome/i.test(ua) ? 'chrome' : /Safari/i.test(ua) ? 'safari' : /Firefox|FxiOS/i.test(ua) ? 'firefox' : 'outro';
   function iniciaSessao() {
-    var qs = new URLSearchParams(location.search), ref = '';
-    try { ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '').split('.')[0] : ''; } catch (e) {}
+    var qs = new URLSearchParams(location.search), ref = '', daqui = false, visita = null;
+    try {
+      var rh = document.referrer ? new URL(document.referrer).hostname : '';
+      daqui = !!rh && rh === location.hostname;   // veio de outra página do próprio site (vale também no servidor local)
+      ref = rh.replace(/^www\./, '').split('.')[0];
+    } catch (e) {}
+    // origem da VISITA guardada pelo hub.js na 1ª página (quem veio do Google pelos códigos continua "google")
+    try { visita = JSON.parse(sessionStorage.getItem('lipy-visita') || 'null'); } catch (e) {}
     S = { id: uuid(), jogador: jogadorId(), t0: Date.now(), carregou: null, seg: 0, fase: 0, vit: 0, conv: 0, cliq: 0,
-      origem: qs.get('utm_source') || (ref && ref !== 'lipygame' ? ref : 'organico'), campanha: qs.get('utm_campaign'), criativo: qs.get('utm_content'), erro: null };
+      origem: qs.get('utm_source') || (ref && !daqui ? ref : (visita && visita.origem) || 'organico'),
+      entrada: visita && visita.entrada, campanha: qs.get('utm_campaign'), criativo: qs.get('utm_content'), erro: null };
     envia(false);
     [3000, 8000, 15000].forEach(function (ms) { setTimeout(function () { envia(true); }, ms); });
   }
   // aparelho marcado como do dono no painel (lipygame.com/painel/): não entra nas contas
   function interno() { try { return localStorage.getItem('lipy-interno') === '1'; } catch (e) { return false; } }
   function envia(saindo) {
-    if (!S || !API || !CHAVE || interno()) return;
-    var corpo = JSON.stringify({ p_id: S.id, p_jogador: S.jogador, p_jogo: slug, p_idioma: html.getAttribute('data-lang'), p_aparelho: celular ? 'celular' : 'computador',
+    // navegador automatizado (testes, robôs simples) não conta; o servidor ainda marca robô pelo cabeçalho
+    if (!S || !API || !CHAVE || interno() || navigator.webdriver) return;
+    // aba escondida: só o envio de saída (antes mandava a cada 30 s mesmo escondida)
+    if (!saindo && document.visibilityState !== 'visible') return;
+    var dados = { p_id: S.id, p_jogador: S.jogador, p_jogo: slug, p_idioma: html.getAttribute('data-lang'), p_aparelho: celular ? 'celular' : 'computador',
       p_origem: S.origem, p_campanha: S.campanha, p_criativo: S.criativo, p_carregou_ms: S.carregou, p_segundos: S.seg, p_fase_max: S.fase, p_vitorias: S.vit, p_convites: S.conv, p_cliques: S.cliq,
-      p_vida_ms: Date.now() - S.t0, p_erro: S.erro, p_navegador: NAVEGADOR });
-    if (corpo === enviado && !saindo) return;
-    enviado = corpo;
-    try { fetch(API + '/rest/v1/rpc/jogo_sessao', { method: 'POST', keepalive: !!saindo, headers: { apikey: CHAVE, Authorization: 'Bearer ' + CHAVE, 'Content-Type': 'application/json' }, body: corpo }).catch(function () {}); } catch (e) {}
+      p_erro: S.erro, p_navegador: NAVEGADOR, p_entrada: S.entrada || null };
+    // nada mudou desde o último envio: não manda (o "tempo de página aberta" ficava de fora da comparação de propósito;
+    // antes ele entrava, mudava sempre, e o filtro nunca funcionava)
+    var chave = JSON.stringify(dados);
+    if (chave === enviado && !saindo) return;
+    enviado = chave;
+    dados.p_vida_ms = Date.now() - S.t0;
+    try { fetch(API + '/rest/v1/rpc/jogo_sessao', { method: 'POST', keepalive: !!saindo, headers: { apikey: CHAVE, Authorization: 'Bearer ' + CHAVE, 'Content-Type': 'application/json' }, body: JSON.stringify(dados) }).catch(function () {}); } catch (e) {}
   }
   setInterval(function () { if (S && S.carregou != null && document.visibilityState === 'visible') S.seg++; }, 1000);
   setInterval(function () { envia(false); }, 30000);
@@ -336,6 +350,13 @@
       bs[0].setAttribute('aria-pressed', String(meu === 'sim')); bs[1].setAttribute('aria-pressed', String(meu === 'nao'));
     };
     pinta(0, 0);
+    // 04/12/2026: só vota quem jogou (o servidor exige 60 s de sessão real). Os botões aparecem depois de 60 s jogados
+    // nesta visita — ou já de cara para quem votou antes neste aparelho (pode trocar ou tirar). visibility, não display:
+    // o espaço fica reservado e a barra não pula.
+    if (!lg('lipy-nota-' + slug)) {
+      nota.style.visibility = 'hidden';
+      var revela = setInterval(function () { if (S && S.seg >= 60) { nota.style.visibility = ''; clearInterval(revela); } }, 1000);
+    }
     addEventListener('load', function () {
       rpcNota('jogo_notas', {}).then(function (lista) {
         var x = (lista || []).filter(function (n) { return n.slug === slug; })[0];
@@ -346,7 +367,7 @@
       var b = e.target.closest && e.target.closest('[data-voto]');
       if (!b) return;
       var v = b.getAttribute('data-voto'), novo = (lg('lipy-nota-' + slug) === v) ? '' : v;
-      rpcNota('jogo_votar', { p_slug: slug, p_voto: novo, p_dispositivo: aparelhoNota() }).then(function (r) {
+      rpcNota('jogo_votar', { p_slug: slug, p_voto: novo, p_dispositivo: aparelhoNota(), p_jogador: jogadorId() }).then(function (r) {
         if (!r || !r.ok) return;
         lg('lipy-nota-' + slug, novo);
         pinta(r.sim, r.nao);
