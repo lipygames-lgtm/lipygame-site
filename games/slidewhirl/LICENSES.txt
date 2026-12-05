@@ -1,0 +1,23 @@
+SLIDEWHIRL - (c) 2026 Lipy Games. All rights reserved.
+
+Third-party content used in this game:
+
+3D models (vehicles, track tiles, finish arch, trees, tents, floating platforms, clouds, coin, flag),
+smoke sprite and sound effects (skid, impact, coin, fall, jump, land):
+  Kenney - Starter Kit Racing and Starter Kit 3D Platformer (kenney.nl / github.com/KenneyNL)
+  License: Creative Commons Zero (CC0 1.0) - https://creativecommons.org/publicdomain/zero/1.0/
+  The skid sound in Starter Kit Racing was made by Landeplage, also CC0.
+
+Music (CC0 1.0, OpenGameArt.org):
+  "Sewer Nightclub" by section31
+  "Brute Force" (loop) by vitalezzz
+  "The Rush" by tebruno99
+
+Fonts (SIL Open Font License 1.1 - https://openfontlicense.org):
+  Lilita One - Copyright (c) 2011 Juan Montoreano, Reserved Font Name "Lilita"
+  Fredoka - Copyright 2016 The Fredoka Project Authors
+  Nunito - Copyright 2014 The Nunito Project Authors
+  Noto Sans JP, Noto Sans Devanagari, Noto Sans Arabic - Copyright The Noto Project Authors
+  (subsets of the fonts are embedded as WOFF2)
+
+Engine: three.js - Copyright 2010-2024 three.js authors - MIT License

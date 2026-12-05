@@ -1,0 +1,24 @@
+CRANKLEAP - (c) 2026 Lipy Games. All rights reserved.
+
+Third-party content used in this game:
+
+3D models - Kenney (kenney.nl), Creative Commons Zero (CC0 1.0):
+  Toy Car Kit (vehicles, wheels, cargo box, coin, gates)
+  Furniture Kit (desk, shelves, kitchen, garden and living room props, cardboard box, fan)
+
+Sound effects (CC0 1.0):
+  Kenney Impact Sounds (kenney.nl)
+  Freesound.org CC0: sqeeeek, Khrinx, qubodup, benjaminpotter, SignatureSoundsOrg, LaurenPonder,
+  BenParamoreAudio, Agentjoshh
+
+Music (CC0 1.0, Freesound.org):
+  "Upbeat loop" by nicorico_120, "BirdFish Happy Loop" by pinkinblue, "120 BPM Pop song loop" by trader_one,
+  "AlmostSummer" by Seth_Makes_Sounds, "Disco funk loops 001" by josefpres, "Upbeat Game Loop - Aurora Ride" by Venus17
+
+Fonts (SIL Open Font License 1.1 - https://openfontlicense.org):
+  Lilita One - Copyright (c) 2011 Juan Montoreano, Reserved Font Name "Lilita"
+  Noto Sans JP, Noto Sans Devanagari, Noto Sans Arabic - Copyright The Noto Project Authors
+  (subsets embedded as WOFF2)
+
+Engines: three.js (MIT License, Copyright 2010-2024 three.js authors)
+         planck.js (MIT License, Copyright Erin Catto, Ali Shakiba)

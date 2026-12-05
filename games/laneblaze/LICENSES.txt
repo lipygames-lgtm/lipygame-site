@@ -1,0 +1,31 @@
+LANEBLAZE - (c) 2026 Lipy Games. All rights reserved.
+
+Third-party assets used in this game (all CC0 / public domain unless noted):
+
+3D models
+- Quaternius (quaternius.com, via poly.pizza) - CC0 1.0: runners (Ultimate Modular Characters), cart, market stand, crates, barrels, boats, raft, docks, flags, banner, clouds, bird, palm, flowers, coins, star, heart, spring, houses, buildings.
+- Kay Lousberg / KayKit (kaylousberg.com) - CC0 1.0: City Builder Bits (buildings, streetlight, bench, bush, trash bin, fire hydrant), lanterns.
+- Kenney (kenney.nl, via poly.pizza) - CC0 1.0: large buildings.
+- CreativeTrio (via poly.pizza) - CC0 1.0: present box, umbrella, potted plant.
+- Isa Lousberg (via poly.pizza) - CC0 1.0: boots.
+- BlenderVoyage (via poly.pizza) - CC0 1.0: fruit crate.
+- MiniPoly (via poly.pizza) - CC0 1.0: festival flags.
+
+Textures
+- ambientCG (ambientcg.com) - CC0 1.0: PavingStones070, PavingStones130, Planks012.
+
+Sounds and music (freesound.org) - CC0 1.0
+- "Disco funk loops 001 remix 1 long loop 120 bpm" by josefpres (music)
+- sqeeeek_bell_ting1 by sqeeeek; Thin bell ding 3 by Khrinx; Swipe Whoosh by qubodup;
+  Human Jumping by Jummit; Jacket/Cloth Rustle 9 by brandondelehoy; Run & Fall - Wooden surface by Vrymaa;
+  Wood Crash by benjaminpotter; wind 8 by ZIP.Creates; Starry_UI_Click_65 by SignatureSoundsOrg;
+  Achievment Chimes by LaurenPonder; Warp! by clif_creates; Bubble_4 by BenParamoreAudio;
+  100 STUDENTS CHEERING by Robo9418; Footsteps_sneakers on tile_running by speedygonzo;
+  Paper Fluttering by bbrocer; Boing-spring by Agentjoshh; Opening an umbrella 2 by randbsoundbites;
+  Coin Pickup Loot Sound by Assetsmith.
+
+Fonts - SIL Open Font License 1.1
+- Baloo 2 and Baloo Bhaijaan 2 (Ek Type)
+- M PLUS Rounded 1c (M+ Fonts Project)
+- Titan One (Rodrigo Fuenzalida)
+- three.js (MIT License), meshoptimizer decoder (MIT License).

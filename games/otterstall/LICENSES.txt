@@ -1,0 +1,4 @@
+OTTERSTALL - (c) 2026 Lipy Games. Todos os direitos reservados.
+Sons: Kenney (Interface Sounds, Impact Sounds, Music Jingles) - CC0. Freesound CC0: sqeeeek, Khrinx, qubodup, LaurenPonder, Robo9418, BenParamoreAudio, randbsoundbites, Assetsmith, pinkinblue, Seth_Makes_Sounds, Venus17, trader_one, nicorico_120, josefpres.
+Fontes: Lilita One, Baloo 2, Noto Sans (SIL Open Font License 1.1) - ver fontes/OFL-*.txt.
+Arte: propria da Lipy Games.

@@ -1,0 +1,8 @@
+Gulpopolis (c) 2026 Lipy Games. All rights reserved.
+
+Third-party assets (all CC0 / public domain unless noted):
+- KayKit City Builder Bits, Restaurant Bits, Prototype Bits - Kay Lousberg (CC0)
+- Kenney Furniture Kit, Toy Car Kit - Kenney (CC0)
+- Poly Pizza models (houses, trees, flowers, residents, boats, stalls) - Quaternius and others (CC0)
+- Sounds and music loops from freesound.org (CC0) and Kenney audio packs (CC0)
+Fonts: Lilita One, Baloo 2, Noto Sans JP, Noto Sans Arabic - SIL Open Font License 1.1

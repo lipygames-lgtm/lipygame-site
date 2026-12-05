@@ -7,6 +7,13 @@
 - Catalog with filters and categories: https://lipygame.com/hub/free-games/
 - Examples: Ourcraft, Tessaglow (crystal block puzzle: https://lipygame.com/hub/free-games/tessaglow/), Spadorable, This Level Hates You, Fidgetlume, Kingmoon, OverCounter, Villadash, Quiver: Arrow Puzzle, Nitrovenant 2, Dropaloo, SWARMORIA
 
+## New free games (December 2026; all free in the browser, phone held upright or sideways and computer, no download, no sign-up, 7 in-game languages)
+- Crankleap (car physics game, 3D): drive a scrap-built toy car through a giant house and carry a box without dropping it, over rulers, books, seesaws, springs and fans. 132 levels in 6 rooms, 3 stars per level, Grandpa challenges, a Daily Track and a garage. Controls: on-screen buttons or arrow keys / A and D. https://lipygame.com/hub/free-games/crankleap/
+- Otterstall (shop management game, no game over): help an otter family grow a riverside stall into six floating markets; grab fish, stock the stands, charge at the register, buy helpers and decorations just by walking. 180 goals, 24-customer album, 36 achievements, Daily Order. Controls: drag with one finger, mouse or WASD. https://lipygame.com/hub/free-games/otterstall/
+- Gulpopolis (swallow-everything / grow-bigger game): a magic whirlwind cleans the mess after a city festival and grows as it swallows; only mess is swallowed, never people. 6 cities with 20 districts each, a 2-minute Clean-up Party mode and a City of the Day. Controls: drag, mouse or WASD. https://lipygame.com/hub/free-games/gulpopolis/
+- Slidewhirl (one-tap drift game, 3D, rhythm): hold to turn and release to straighten on roads between floating islands; curves land on the beat and perfect drifts fill the turbo. 24 Journey tracks in 4 worlds, Endless mode, Daily Track, 20 cars. Controls: hold the screen, Space, an arrow key or the mouse. https://lipygame.com/hub/free-games/slidewhirl/
+- Laneblaze (3-lane endless runner, 3D): deliver kites at a festival while a mischievous gale chases you; switch lanes, jump, roll, pick prizes at gates every 750 m, fly a kite, and hit rhythm sections on the beat. Daily Run, 11 runners, 12 kites. Controls: swipe or arrow keys / WASD. https://lipygame.com/hub/free-games/laneblaze/
+
 ## How the codes are checked
 - Official sources first (the game's own page, official channels, official redeem sites), then 6 to 8 independent sites with their dates. A code is listed as active only if it is official or confirmed by at least two independent sources and none says it expired.
 - Codes the sources disagree about go to a separate "may have expired" list. Expired codes are kept out of the active list.

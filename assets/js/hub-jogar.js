@@ -582,8 +582,8 @@
 
 /* ---------- pré-visualização dos jogos na vitrine ----------
    Computador (mouse): passar o mouse no cartão ou no slide toca o vídeo do jogo (data-prev), sem som e em laço; sem vídeo, as fotos reais passam.
-   Celular (toque, sem "passar o mouse"): só as FOTOS reais (data-fotos, miniaturas leves) passam sozinhas, uma vez por vez, no cartão que
-   parar no centro da tela. Vídeo no celular gastaria 1 a 2 MB por cartão: fica só no computador.
+   Celular (toque, sem "passar o mouse"): o cartão que PARAR no centro da tela toca o vídeo (pedido do dono, 05/12/2026), um por vez;
+   em rede que não é 4G (ou sem vídeo) passam só as FOTOS reais (data-fotos, miniaturas leves).
    Nada toca com "economia de dados", rede 2G ou "reduzir movimento". É enfeite: o cartão continua um link normal. */
 (function () {
   try {
@@ -620,7 +620,7 @@
       para();
       var arte = el.querySelector('.lj-cap__arte') || el;
       ativo = { el: el, arte: arte };
-      var src = mouse ? el.getAttribute('data-prev') : null;
+      var src = (mouse || !con.effectiveType || con.effectiveType === '4g') ? el.getAttribute('data-prev') : null;
       if (src) {
         var v = document.createElement('video');
         v.className = 'lj-previa-v' + (el.hasAttribute('data-prev-ret') ? ' lj-previa-v--ret' : '');
