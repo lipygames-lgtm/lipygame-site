@@ -1,0 +1,5 @@
+STYLORA - (c) 2026 Lipy Games. All rights reserved.
+
+Art: original, made for Lipy Games.
+Fonts: Lilita One, Baloo 2, Noto Sans Devanagari / JP / Arabic - SIL Open Font License 1.1 (see fontes/OFL-*.txt).
+Sounds and music: public domain (CC0 1.0). Sources listed in som/ORIGEM.tsv.

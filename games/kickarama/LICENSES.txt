@@ -1,0 +1,6 @@
+KICKARAMA - (c) 2026 Lipy Games. Todos os direitos reservados.
+Arte, personagens, logo, interface, codigo e conteudo: propria da Lipy Games.
+Sons (efeitos): Freesound, licenca CC0 (dominio publico): 21100495, JelloApocalypse, Luisa_Sanchez, PostProdDog, Qvantor, SEF7, SpliceSound, Ultra-Edward, colorsCrimsonTears, itmightgetloud, kyles, loganzsound, miuziqa, shakaharu, speakwithanimals.
+Musicas e sons de interface: biblioteca CC0 da Lipy Games (Freesound CC0: Seth_Makes_Sounds, pinkinblue, josefpres, trader_one, nicorico_120, Venus17, SignatureSoundsOrg, LaurenPonder, BenParamoreAudio, qubodup, sqeeeek, Khrinx, Assetsmith; OpenGameArt CC0).
+Fontes: Lilita One, Baloo 2, Noto Sans (SIL Open Font License 1.1) - ver fontes/OFL-*.txt.
+Nenhum clube, liga, jogador, marca ou escudo real. Todos os nomes de times e jogadores sao inventados.

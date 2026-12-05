@@ -1,0 +1,8 @@
+Lianafly (c) 2026 Lipy Games. All rights reserved.
+
+Third-party assets used in this game:
+- Kenney (www.kenney.nl): Animal Pack, Foliage Pack, Background Elements, Jumper Pack, Particle Pack,
+  Interface Sounds, Impact Sounds, Music Jingles. License: Creative Commons Zero (CC0 1.0).
+- Music: "GuitarDandCWithLONGERFade" by kvgarlic (freesound.org/people/kvgarlic/sounds/209334). License: CC0 1.0.
+- Fonts: Lilita One, Baloo 2 (Ek Type), Noto Sans Devanagari / Noto Sans JP / Noto Sans Arabic (Google).
+  License: SIL Open Font License 1.1 (see fontes/OFL-*.txt).

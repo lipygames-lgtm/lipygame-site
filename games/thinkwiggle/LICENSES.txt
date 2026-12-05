@@ -1,0 +1,6 @@
+THINKWIGGLE - (c) 2026 Lipy Games. All rights reserved.
+
+Sounds: Kenney (Interface Sounds, Impact Sounds, Music Jingles) - CC0 1.0.
+Freesound CC0 1.0: Seth_Makes_Sounds, pinkinblue, Khrinx, qubodup, LaurenPonder, clif_creates, BenParamoreAudio, Robo9418, Agentjoshh, SignatureSoundsOrg, trader_one, nicorico_120, josefpres, Venus17, kvgarlic.
+Fonts: Lilita One, Baloo 2, Noto Sans Devanagari / JP / Arabic - SIL Open Font License 1.1 (see fontes/OFL-*.txt).
+Art and characters: Lipy Games.
