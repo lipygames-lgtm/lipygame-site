@@ -413,7 +413,7 @@
   var eventosJogo = 0;
   var comecou = false, jaPronto = false;  // jaPronto: o jogo apareceu na tela (evento 'lipy:jogo-pronto' para o Pixel)
   addEventListener('message', function (e) {
-    if (e.origin !== location.origin || !frame || e.source !== frame.contentWindow) return;
+    if ((e.origin !== location.origin && e.origin !== ORIGEM_JOGOS) || !frame || e.source !== frame.contentWindow) return;
     var d = e.data || {};
     if (d.lipy === 'fase' || d.lipy === 'venceu' || d.lipy === 'perdeu') eventoPartida(d.lipy);   // conta do Hub (só com login)
     if (d.lipy === 'carregou') { tiraEspera(); agendaCtaTempo(); if (!jaPronto) { jaPronto = true; window.lipyJogou = 1; try { document.dispatchEvent(new Event('lipy:jogou')); } catch (e) {} try { document.dispatchEvent(new CustomEvent('lipy:jogo-pronto', { detail: { jogo: slug } })); } catch (e) {} } }
@@ -434,6 +434,70 @@
       else if (guarda('lipy-cta3-' + slug) && vitorias % 4 === 0) setTimeout(function () { mostraCta('vitoria'); }, 1800);
     }
   });
+
+  /* ---------- P0.4 (04/12/2026): jogo ISOLADO em jogos.lipygame.com ----------
+     Lá o jogo não alcança o login, o painel nem nada do Hub (origem própria). O save do jogo, porém, mora aqui: na 1ª
+     vez de cada aparelho, esta página copia os saves (tudo, menos as chaves do Hub) pela PONTE da origem nova, confere
+     cada um pelo sha256 e só então abre o jogo por lá. Falhou (sem armazenamento, sem rede, demorou): abre pela origem
+     antiga — nada se perde — e tenta de novo na próxima visita. Jogo desligado depois de ligado (data-jogo-volta): o
+     aparelho que já copiou traz de volta o progresso feito lá antes de abrir pela antiga; se não der, continua lá. */
+  var NOVO = tela.getAttribute('data-jogo-novo'), PONTE = tela.getAttribute('data-ponte'), ORIGEM_JOGOS = tela.getAttribute('data-jogos-origem');
+  var ANTIGO = tela.getAttribute('data-jogo'), VOLTA = tela.hasAttribute('data-jogo-volta'), ISOLA = !!(NOVO && PONTE && ORIGEM_JOGOS);
+  var DO_HUB = /^(lipy|umami|sb-)/i;   // login, painel, aparelho, notas…: nunca saem desta origem (a ponte também recusa)
+  var MARCA = 'lipy-isolados';         // { slug: 1 } = jogos cujos saves este aparelho já copiou e conferiu
+  function isolados() { try { return JSON.parse(localStorage.getItem(MARCA) || '{}') || {}; } catch (e) { return {}; } }
+  function marcaIsolado(on) { var m = isolados(); if (on) m[slug] = 1; else delete m[slug]; try { localStorage.setItem(MARCA, JSON.stringify(m)); } catch (e) {} }
+  function sha(txt) {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt)).then(function (b) { return Array.prototype.map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); });
+  }
+  // abre a ponte num iframe invisível, faz 1 pedido e espera a resposta dela (só dela: origem + janela + código do pedido)
+  function ponte(cmd, itens) {
+    return new Promise(function (ok, falha) {
+      var f = document.createElement('iframe'), id = uuid(), t = 0;
+      function fim(r, erro) { removeEventListener('message', ouve); clearTimeout(t); f.remove(); if (erro) falha(erro); else ok(r); }
+      function ouve(e) { if (e.origin !== ORIGEM_JOGOS || e.source !== f.contentWindow) return; var d = e.data || {}; if (d.ponte !== 1 || d.id !== id) return; if (d.erro) fim(null, d.erro); else fim(d); }
+      t = setTimeout(function () { fim(null, 'tempo'); }, 12000);
+      addEventListener('message', ouve);
+      f.hidden = true; f.tabIndex = -1; f.setAttribute('aria-hidden', 'true'); f.title = 'ponte';
+      f.onload = function () { try { f.contentWindow.postMessage({ ponte: 1, id: id, cmd: cmd, itens: itens || null }, ORIGEM_JOGOS); } catch (x) { fim(null, 'post'); } };
+      f.src = PONTE;
+      document.body.appendChild(f);
+    });
+  }
+  function copiaSaves() {
+    var itens = [];
+    try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k && !DO_HUB.test(k)) itens.push([k, localStorage.getItem(k)]); } } catch (e) { return Promise.reject('armazenamento'); }
+    return ponte('importar', itens).then(function (r) {
+      var mantidos = r.mantidos || [], conf = r.conferencia || {};
+      return Promise.all(itens.map(function (it) { return mantidos.indexOf(it[0]) >= 0 ? true : sha(it[1]).then(function (h) { return conf[it[0]] === h; }); }));
+    }).then(function (oks) { if (!oks.every(Boolean)) throw 'conferencia'; });
+  }
+  function devolveSaves() {
+    return ponte('exportar').then(function (r) {
+      (r.itens || []).forEach(function (it) { if (it && typeof it[0] === 'string' && typeof it[1] === 'string' && !DO_HUB.test(it[0])) localStorage.setItem(it[0], it[1]); });
+    });
+  }
+  var origemPronta = null, desistiu = false;
+  function preparaOrigem() {
+    if (origemPronta) return origemPronta;
+    var jaCopiou = !!isolados()[slug];
+    if (VOLTA) origemPronta = !jaCopiou ? Promise.resolve(ANTIGO)
+      : devolveSaves().then(function () { if (desistiu) return NOVO; marcaIsolado(false); return ANTIGO; }, function () { return NOVO; });
+    else origemPronta = jaCopiou ? Promise.resolve(NOVO)
+      : copiaSaves().then(function () { if (desistiu) return ANTIGO; marcaIsolado(true); return NOVO; }, function () { return ANTIGO; });
+    return origemPronta;
+  }
+  // no clique: espera a cópia no máximo 6 s; passou disso, joga pela origem antiga NESTA visita e não marca o aparelho
+  // (senão o progresso feito agora ficaria para trás na próxima)
+  function origemDoJogo(cb) {
+    var feito = false;
+    var t = setTimeout(function () { if (feito) return; feito = true; desistiu = true; cb(VOLTA && isolados()[slug] ? NOVO : ANTIGO); }, 6000);
+    preparaOrigem().then(function (src) { if (feito) return; feito = true; clearTimeout(t); cb(src); });
+  }
+  if (ISOLA) {   // copia cedo, em segundo plano: no clique já está pronto
+    var cedo = function () { setTimeout(preparaOrigem, 300); };
+    if (document.readyState === 'complete') cedo(); else addEventListener('load', cedo);
+  }
 
   /* ---------- abrir o jogo, tela cheia ---------- */
   function cheia(liga) {
@@ -460,7 +524,7 @@
     if (soPc) return;
     if (!frame) {
       frame = document.createElement('iframe');
-      frame.src = tela.getAttribute('data-jogo');
+      if (ISOLA) origemDoJogo(function (src) { frame.src = src; }); else frame.src = ANTIGO;
       frame.title = tela.getAttribute('data-nome') || 'Jogo';
       frame.allow = 'fullscreen; autoplay; gamepad';
       frame.setAttribute('allowfullscreen', '');
