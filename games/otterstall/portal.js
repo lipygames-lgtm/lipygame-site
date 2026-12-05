@@ -7,6 +7,10 @@
 (function () {
   var q = {};
   try { q = Object.fromEntries(new URLSearchParams(location.search)); } catch (e) {}
+  // O Otterstall compara o ?lang= inteiro ("pt-BR" não casa e caía em inglês): reescreve para as 2 letras antes do jogo ler.
+  if (q.lang && q.lang.length > 2) {
+    try { var u = new URL(location.href); u.searchParams.set('lang', q.lang.slice(0, 2).toLowerCase()); history.replaceState(history.state, '', u); q.lang = q.lang.slice(0, 2).toLowerCase(); } catch (e) {}
+  }
   if (q.lang) {
     try { Object.defineProperty(navigator, 'language', { get: function () { return q.lang; }, configurable: true }); } catch (e) {}
     try { Object.defineProperty(navigator, 'languages', { get: function () { return [q.lang]; }, configurable: true }); } catch (e) {}
