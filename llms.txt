@@ -5,7 +5,7 @@
 ## Free games you can play in the browser (made by Lipy Games, no download, no sign-up)
 - Home with all games: https://lipygame.com/ (each language has its own home: /pt/, /es/, /zh/, /ja/, /ar/, /hi/, /id/)
 - Catalog with filters and categories: https://lipygame.com/hub/free-games/
-- Examples: Ourcraft, Spadorable, This Level Hates You, Fidgetlume, Kingmoon, OverCounter, Villadash, Quiver: Arrow Puzzle, Nitrovenant 2, Dropaloo, SWARMORIA
+- Examples: Ourcraft, Tessaglow (crystal block puzzle: https://lipygame.com/hub/free-games/tessaglow/), Spadorable, This Level Hates You, Fidgetlume, Kingmoon, OverCounter, Villadash, Quiver: Arrow Puzzle, Nitrovenant 2, Dropaloo, SWARMORIA
 
 ## How the codes are checked
 - Official sources first (the game's own page, official channels, official redeem sites), then 6 to 8 independent sites with their dates. A code is listed as active only if it is official or confirmed by at least two independent sources and none says it expired.

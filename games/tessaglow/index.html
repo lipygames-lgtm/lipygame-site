@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<script src="toque.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#e9e2ff">
+<title>Tessaglow</title>
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="a/atlas.webp" as="image">
+<link rel="preload" href="a/baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+html,body{margin:0;height:100%;background:#efe9fb;overflow:hidden}
+#boot{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:#efe9fb url(a/bg-tiny.webp) center/cover;transition:opacity .45s}
+#boot.out{opacity:0;pointer-events:none}
+#boot i{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#5fe3ff,#9b7bff 55%,#ffb347);animation:bt 1s ease-in-out infinite;box-shadow:0 0 30px #fff}
+@keyframes bt{50%{transform:rotate(45deg) scale(.8)}}
+</style>
+  <script src="portal.js"></script>
+<script type="module" crossorigin src="./a/g-BrWR73eK.js"></script>
+  <link rel="stylesheet" crossorigin href="./a/s-w-SyDNtw.css">
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="cv"></canvas>
+<div id="app"></div>
+<div id="boot"><i></i></div>
+</body>
+</html>

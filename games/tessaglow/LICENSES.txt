@@ -1,0 +1,8 @@
+Tessaglow - (c) 2026 Lipy Games. All rights reserved.
+
+Third-party assets (all free licenses):
+- Graphics: Puzzle Pack 2, Particle Pack - Kenney (kenney.nl) - CC0 1.0
+- Sounds: Interface Sounds, UI Audio, Music Jingles - Kenney (kenney.nl) - CC0 1.0
+- Music: "Kodama" - HoliznaCC0 (freemusicarchive.org) - CC0 1.0
+- Fonts: Lilita One (Juan Montoreano), Baloo 2 (Ek Type), Noto Sans JP, Noto Sans Arabic (Google) - SIL Open Font License 1.1 (https://openfontlicense.org)
+- Logo, menu background, panels, buttons and icons: original art made for Tessaglow by Lipy Games (AI-assisted).
