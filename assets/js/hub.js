@@ -60,10 +60,30 @@
   var idm = $('[data-idioma]');
   if (idm) {
     $$('.hh__idiomas a', idm).forEach(function (a) {
-      a.addEventListener('click', function () { var para = (a.getAttribute('hreflang') || '').slice(0, 2); if (para && para !== LANG) mede('language_switch', { from_lang: LANG, to_lang: para, method: 'menu' }); });
+      a.addEventListener('click', function () {
+        var para = (a.getAttribute('hreflang') || '').slice(0, 2);
+        if (para && para !== LANG) {
+          mede('language_switch', { from_lang: LANG, to_lang: para, method: 'menu' });
+          // trocou à mão: a faixa de idioma não aparece mais nesta visita (script do começo do <body>, tools/hub.mjs)
+          try { sessionStorage.setItem('lipy-idioma-manual', '1'); } catch (e) {}
+        }
+      });
     });
     d.addEventListener('click', function (e) { if (idm.open && !idm.contains(e.target)) idm.open = false; });
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && idm.open) { idm.open = false; $('summary', idm).focus(); } });
+  }
+
+  /* ---------------- faixa "esta página existe em …" (05/12/2026) ----------------
+     Quem decide e monta é o <script> do começo do <body> (tools/hub.mjs, FAIXA_IDIOMA), antes da 1ª pintura.
+     Aqui: medir que apareceu, e o fechar (some e não volta para esse idioma: localStorage lipy-faixa-idioma).
+     O "aceito" vai pelo data-umami-event do próprio link (o Umami envia antes de trocar de página). */
+  var faixa = $('[data-faixa-idioma]');
+  if (faixa) {
+    var paraF = faixa.getAttribute('data-faixa-idioma');
+    var vistaF = function () { mede('idioma_sugerido', { from_lang: LANG, to_lang: paraF, pair: LANG + '→' + paraF }); };
+    if (W.umami) vistaF(); else W.addEventListener('load', vistaF, { once: true });
+    var fechaF = $('button', faixa);
+    if (fechaF) fechaF.addEventListener('click', function () { guarda.set('lipy-faixa-idioma', paraF); faixa.remove(); });
   }
 
   /* ---------------- "há X min": a data exata vem no HTML; aqui vira tempo relativo ---------------- */

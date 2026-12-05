@@ -27,7 +27,7 @@
     if (!qr) return false;
     var ios1 = qr.querySelector('[data-ios]'); if (ios1) ios1.hidden = !ios;
     if (document.fullscreenElement && document.exitFullscreen) try { document.exitFullscreen(); } catch (e) {}
-    if (tela) tela.classList.remove('is-cheia');
+    if (tela) (tela.classList.remove('is-cheia'), document.documentElement.classList.remove('jg-cheia'));
     if (qr.showModal) qr.showModal(); else qr.setAttribute('open', '');
     mede('qr_open');
     return true;
@@ -522,10 +522,10 @@
   function cheia(liga) {
     if (liga) {
       var f = tela.requestFullscreen || tela.webkitRequestFullscreen;
-      if (f) { try { var p = f.call(tela); if (p && p.catch) p.catch(function () { tela.classList.add('is-cheia'); }); return; } catch (e) {} }
-      tela.classList.add('is-cheia');
+      if (f) { try { var p = f.call(tela); if (p && p.catch) p.catch(function () { (tela.classList.add('is-cheia'), document.documentElement.classList.add('jg-cheia')); }); return; } catch (e) {} }
+      (tela.classList.add('is-cheia'), document.documentElement.classList.add('jg-cheia'));
     } else {
-      tela.classList.remove('is-cheia');
+      (tela.classList.remove('is-cheia'), document.documentElement.classList.remove('jg-cheia'));
       var sai = document.exitFullscreen || document.webkitExitFullscreen;
       if ((document.fullscreenElement || document.webkitFullscreenElement) && sai) try { sai.call(document); } catch (e) {}
     }
@@ -584,7 +584,7 @@
   });
   var bt = document.querySelector('[data-tela-cheia]');
   if (bt) bt.addEventListener('click', function () { if (!frame) abrir(); cheia(true); });
-  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement) tela.classList.remove('is-cheia'); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement) (tela.classList.remove('is-cheia'), document.documentElement.classList.remove('jg-cheia')); });
   // link de campanha (?jogar=1): quem clicou no anúncio do jogo já cai jogando (no celular, ocupando a tela)
   // o Umami do site ignora o "?…" do endereço (privacidade): a origem da campanha vai num evento próprio
   try {

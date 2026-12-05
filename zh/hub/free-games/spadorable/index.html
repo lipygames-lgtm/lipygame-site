@@ -27,11 +27,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400..600&family=Geist:wght@300..700&family=Unbounded:wght@500..800&family=Noto+Sans+SC:wght@400..700&display=swap">
-<link rel="stylesheet" href="/assets/css/hub.css?v=1fcda4d6">
-<link rel="stylesheet" href="/assets/css/hub-jogar.css?v=8ba72fc2">
+<link rel="stylesheet" href="/assets/css/hub.css?v=fa744325">
+<link rel="stylesheet" href="/assets/css/hub-jogar.css?v=440701bb">
 <link rel="stylesheet" href="/assets/css/hub-loja.css?v=9744e81e">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="deac8e0b-6aac-49d6-945f-0a0c851fbf8a" data-domains="lipygame.com" data-do-not-track="true" data-exclude-search="true"></script>
 <meta name="google-adsense-account" content="ca-pub-8464565309616696">
@@ -44,6 +41,20 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Spadorable免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。你可以免费直接在浏览器里玩。"}},{"@type":"Question","name":"需要下载才能玩吗？","acceptedAnswer":{"@type":"Answer","text":"不用。在这个页面就能玩，不用安装，也不用注册。"}},{"@type":"Question","name":"适合小朋友玩吗？","acceptedAnswer":{"@type":"Answer","text":"适合。顾客都是小动物，弄脏它们的是好玩的东西，比如泥巴、蜂蜜和颜料，没有任何恶心的内容，没有倒计时，也不会输。"}},{"@type":"Question","name":"手机能玩吗？","acceptedAnswer":{"@type":"Answer","text":"可以。竖持手机时用手指玩，在电脑上用鼠标玩。"}},{"@type":"Question","name":"进度会保存吗？","acceptedAnswer":{"@type":"Answer","text":"会，保存在你的设备上。如果你在接待到一半时离开，回来后会回到同一步。"}}]}</script>
 </head>
 <body style="--a1:#7FD8CF;--a2:#FF8F7A">
+<script>(function(d){try{var F={"pt":["Esta página também está em português","Ver","Fechar"],"es":["Esta página también está en español","Ver","Cerrar"],"id":["Tersedia dalam bahasa Indonesia","Lihat","Tutup"],"zh":["本页有中文版","查看","关闭"],"ja":["日本語版があります","表示する","閉じる"],"ar":["هذه الصفحة متوفرة بالعربية","عرض","إغلاق"],"hi":["यह पेज हिन्दी में भी उपलब्ध है","देखें","बंद करें"]},h=d.documentElement,L=h.getAttribute('data-lang'),n=navigator,k=localStorage;
+if(n.webdriver||sessionStorage.getItem('lipy-idioma-manual')||k.getItem('lipy:idioma')===L||d.querySelector('meta[name="robots"][content*="noindex"]'))return;
+var a=null,i,b,ls=n.languages&&n.languages.length?n.languages:[n.language||''];
+for(i=0;i<ls.length;i++){b=String(ls[i]).toLowerCase().split('-')[0];if(b==='en'||F[b]){a=b;break}}
+if(!a||a===L||!F[a]||k.getItem('lipy-faixa-idioma')===a)return;
+var ln=null,al=d.querySelectorAll('link[rel="alternate"][hreflang]');
+for(i=0;i<al.length;i++)if(al[i].hreflang.toLowerCase().split('-')[0]===a){ln=al[i];break}
+if(!ln)return;
+var f=F[a],u=new URL(ln.href),c=d.createElement('div'),p=d.createElement('span'),v=d.createElement('a'),x=d.createElement('button');
+c.className='faixa-idioma';c.setAttribute('data-faixa-idioma',a);c.setAttribute('role','region');c.setAttribute('aria-label',f[0]);c.lang=ln.hreflang;c.dir=a==='ar'?'rtl':'ltr';
+p.textContent=f[0];v.textContent=f[1];v.href=u.pathname+u.search;v.hreflang=ln.hreflang;
+v.setAttribute('data-umami-event','idioma_aceito');v.setAttribute('data-umami-event-from_lang',L);v.setAttribute('data-umami-event-to_lang',a);v.setAttribute('data-umami-event-pair',L+'→'+a);
+x.type='button';x.setAttribute('aria-label',f[2]);x.textContent='×';
+c.appendChild(p);c.appendChild(v);c.appendChild(x);v=d.currentScript;v.parentNode.insertBefore(c,v)}catch(e){}})(document)</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-controle" viewBox="0 0 24 24"><path d="M7.5 7h9a5 5 0 0 1 4.9 6l-.7 3.4a2.4 2.4 0 0 1-4.2 1L14.6 15H9.4l-1.9 2.4a2.4 2.4 0 0 1-4.2-1L2.6 13a5 5 0 0 1 4.9-6Z"/><path d="M8 9.5v3M6.5 11h3"/><circle cx="15.5" cy="10.5" r=".6"/><circle cx="17.2" cy="12.3" r=".6"/></symbol>
 <symbol id="i-baixar" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></symbol>
@@ -270,9 +281,9 @@
 <p class="sr-only" data-aviso aria-live="polite"></p>
 
 <script>window.HUB_TEXTOS = {"Código {c} copiado":"已复制兑换码{c}","Não deu para copiar. Selecione o código e copie à mão.":"复制失败。请选中兑换码后手动复制。","Vários jogadores disseram que este código parou de funcionar (últimas 48 h).":"过去48小时内，有多名玩家反馈这个兑换码已失效。","Por quê?":"为什么？","Expirou":"已过期","Já tinha usado":"已经用过","Deu inválido":"提示无效","Obrigado! Isso ajuda a conferir mais rápido.":"谢谢！这能帮我们更快核对。","Obrigado! Seu voto ajuda outros jogadores.":"谢谢！你的投票能帮到其他玩家。","Voto retirado.":"已撤回投票。","Muitos votos seguidos. Tente de novo mais tarde.":"连续投票次数过多，请稍后再试。","Não deu para registrar o voto agora. Tente de novo em instantes.":"暂时无法记录你的投票，请稍后再试。","Nada encontrado. Tente o nome do jogo.":"没有找到结果。试试输入游戏名称。","Carregando…":"加载中…","Seus amigos estão jogando":"你的好友正在玩","Ver amigos":"查看好友","Jogando {jogo}":"正在玩{jogo}","Começou {quando}":"{quando}开始","Amigos que jogam isto":"玩这款游戏的好友","Jogando agora · começou {quando}":"正在游玩 · {quando}开始","Jogando agora":"正在游玩","Sair":"退出","Primeira partida":"首场对局","10 partidas":"10场对局","100 partidas":"100场对局","Primeira vitória":"首场胜利","25 vitórias":"25场胜利","1 hora de jogo":"游玩1小时","10 horas de jogo":"游玩10小时","5 jogos diferentes":"5款不同的游戏","10 jogos diferentes":"10款不同的游戏","20 jogos diferentes":"20款不同的游戏","Primeiro amigo":"第一位好友","10 amigos":"10位好友","Conquista: {nome}":"获得成就：{nome}","Você chegou ao nível {n}!":"你升到了{n}级！","Este navegador não consegue entrar com segurança. Atualize o navegador e tente de novo.":"此浏览器无法安全登录。请更新浏览器后重试。","Você saiu da sua conta.":"你已退出账号。","Conta suspensa":"账号已被暂停","Criar perfil":"创建个人资料","Nv. {n}":"Lv.{n}","{n} pedido(s) de amizade":"{n}个好友申请"};</script>
-<script src="/assets/js/hub.js?v=d126ce57" defer></script>
+<script src="/assets/js/hub.js?v=40cd10df" defer></script>
 <script src="/assets/js/hub-conta.js?v=5a1058ab" defer></script>
 <script src="/assets/js/hub-vitrine.js?v=a2c3a533" defer data-base="ourcraft,kickarama,thinkwiggle,lianafly,stylora,crankleap,otterstall,gulpopolis,slidewhirl,laneblaze,tessaglow,overcounter,kingmoon,villadash,legiontide,dropaloo,spadorable,trickwink,arrowmigo,fidgetlume,blockamigo,tintapix,snoozegrid,busbloom,ringamigo,snakoodle,loopivana,dunevella,fintriva,pictascade,crumbivana,pictovela,tumbleforge,tugmello,purravista,gemivana,hoparade,nitrovenant,quiver,this-level-hates-you,swarmoria" data-dest="ourcraft,kingmoon,villadash,legiontide,nitrovenant" data-novos="ourcraft:2026-11-30,kickarama:2026-12-05,thinkwiggle:2026-12-05,lianafly:2026-12-05,stylora:2026-12-05,crankleap:2026-12-05,otterstall:2026-12-05,gulpopolis:2026-12-05,slidewhirl:2026-12-05,laneblaze:2026-12-05,tessaglow:2026-12-04" data-desc="1"></script>
-<script src="/assets/js/hub-jogar.js?v=6f9fe455" defer></script>
+<script src="/assets/js/hub-jogar.js?v=241e922a" defer></script>
 </body>
 </html>
