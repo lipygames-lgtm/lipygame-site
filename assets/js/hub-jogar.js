@@ -114,12 +114,14 @@
 
   /* ---------- abas da vitrine (Novos / Em destaque / Google Play) e a prévia ao lado (telas do jogo apontado) ---------- */
   var abas = document.querySelector('[data-abas]'), previa = document.querySelector('[data-previa]');
+  // PC = tela larga e deitada (mesma regra do CSS .so-pc/.so-cel e do hub.mjs MQ_PC): mostra telas e vídeo deitados
+  var ehPc = function () { return !!(window.matchMedia && matchMedia('(min-width: 900px) and (orientation: landscape)').matches); };
   var escH = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var mostraPrevia = function (li) {
     if (!li || !previa) return;
     document.querySelectorAll('.lj-linha.is-ativa').forEach(function (x) { if (x !== li) x.classList.remove('is-ativa'); });
     li.classList.add('is-ativa');
-    var telas = []; try { telas = JSON.parse(li.getAttribute('data-telas') || '[]'); } catch (e) {}
+    var telas = []; try { telas = JSON.parse((ehPc() && li.getAttribute('data-telas-pc')) || li.getAttribute('data-telas') || '[]'); } catch (e) {}
     var nome = li.querySelector('.lj-linha__nome'), gen = li.querySelector('.lj-linha__gen');
     previa.innerHTML = '<b class="lj-previa__nome">' + escH(nome ? nome.textContent : '') + '</b><span class="lj-previa__gen">' + escH(gen ? gen.textContent : '') + '</span><span class="lj-previa__telas">' +
       telas.map(function (t) { var s = escH(t[0]); return '<span class="lj-quadro">' + (t[1] ? '<span class="lj-arte lj-arte--retrato"><img class="lj-arte__fundo" src="' + s + '" alt=""><img src="' + s + '" alt=""></span>' : '<img class="lj-arte" src="' + s + '" alt="">') + '</span>'; }).join('') + '</span>';
@@ -154,7 +156,7 @@
       if (!a) return;
       e.preventDefault();
       var im = zoom.querySelector('img'), mini = a.querySelector('img');
-      im.src = a.getAttribute('href'); im.alt = mini ? mini.alt : '';
+      im.src = (ehPc() && a.getAttribute('data-ampliar-pc')) || a.getAttribute('href'); im.alt = mini ? mini.alt : '';
       zoom.showModal();
     });
     zoom.addEventListener('click', function (e) { if (e.target === zoom || (e.target.closest && e.target.closest('[data-fecha-zoom]'))) zoom.close(); });
@@ -557,7 +559,7 @@
       if (vsrc) {
         espera = document.createElement('div'); espera.className = 'jg__espera';
         espera.innerHTML = '<img alt="" decoding="async"><p><i></i>' + (tela.getAttribute('data-carregando') || '') + '</p>';
-        espera.querySelector('img').src = vsrc.replace(/gameplay\.mp4$/, 'gameplay-poster.webp');
+        espera.querySelector('img').src = (ehPc() && tela.getAttribute('data-poster-pc')) || vsrc.replace(/gameplay\.mp4$/, 'gameplay-poster.webp');
         tela.appendChild(espera);
         setTimeout(tiraEspera, 25000);
       }
@@ -610,6 +612,8 @@
     if (con.saveData || /(^|-)2g$/.test(con.effectiveType || '')) return;
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var mouse = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
+    // tela larga e deitada (PC): vídeo e fotos deitados quando o jogo tem (data-prev-pc / data-fotos-pc)
+    var pc = !!(window.matchMedia && matchMedia('(min-width: 900px) and (orientation: landscape)').matches);
     var cartoes = document.querySelectorAll('.lj-cap[data-fotos], .lj-cap[data-prev], .lj-slide__arte[data-fotos], .lj-slide__arte[data-prev]');
     if (!cartoes.length) return;
     var vistos = {}, ativo = null;
@@ -626,7 +630,7 @@
       ativo.arte.classList.remove('previa-on'); ativo = null;
     }
     function fotos(el, arte) {
-      var lista = []; try { lista = JSON.parse(el.getAttribute('data-fotos') || '[]'); } catch (e) {}
+      var lista = []; try { lista = JSON.parse((pc && el.getAttribute('data-fotos-pc')) || el.getAttribute('data-fotos') || '[]'); } catch (e) {}
       if (lista.length < 2) return false;
       var imgs = lista.map(function (src, i) { var im = new Image(); im.className = 'lj-previa-f'; im.alt = ''; im.decoding = 'async'; im.setAttribute('aria-hidden', 'true'); im.src = src; arte.appendChild(im); return im; });
       var i = 0; imgs[0].classList.add('on'); arte.classList.add('previa-on');
@@ -639,10 +643,11 @@
       para();
       var arte = el.querySelector('.lj-cap__arte') || el;
       ativo = { el: el, arte: arte };
-      var src = (mouse || !con.effectiveType || con.effectiveType === '4g') ? el.getAttribute('data-prev') : null;
+      var vpc = pc && el.getAttribute('data-prev-pc');
+      var src = (mouse || !con.effectiveType || con.effectiveType === '4g') ? (vpc || el.getAttribute('data-prev')) : null;
       if (src) {
         var v = document.createElement('video');
-        v.className = 'lj-previa-v' + (el.hasAttribute('data-prev-ret') ? ' lj-previa-v--ret' : '');
+        v.className = 'lj-previa-v' + (!vpc && el.hasAttribute('data-prev-ret') ? ' lj-previa-v--ret' : '');
         v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.setAttribute('aria-hidden', 'true'); v.tabIndex = -1;
         v.addEventListener('playing', function () { if (ativo && ativo.v === v) { arte.classList.add('previa-on'); conta(el, 'video'); } });
         v.addEventListener('error', function () { if (ativo && ativo.v === v) { v.remove(); ativo.v = null; fotos(el, arte); } });

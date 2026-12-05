@@ -337,3 +337,12 @@ a.lj-gal__item:hover img { opacity: .82; }
 .faq summary::after { content: "+"; float: inline-end; color: var(--a1); font-weight: 400; }
 .faq[open] summary::after { content: "–"; }
 .faq p { padding: 0 18px 16px; color: var(--txt-2); }
+/* PC x celular (05/12/2026): jogos que rodam deitados no PC têm telas/vídeo deitados (.so-pc) além dos em pé (.so-cel).
+   A mesma regra do hub.mjs (MQ_PC) e do hub-jogar.js. A versão escondida é lazy/preload=none: não baixa. */
+@media (min-width: 900px) and (orientation: landscape) {
+  .so-cel { display: none !important; }
+  .lj-gal--pcbaixa .lj-gal__item { height: 200px; }
+}
+@media not all and (min-width: 900px) and (orientation: landscape) {
+  .so-pc { display: none !important; }
+}
