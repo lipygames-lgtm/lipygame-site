@@ -293,12 +293,12 @@
     try {
       var rh = document.referrer ? new URL(document.referrer).hostname : '';
       daqui = !!rh && rh === location.hostname;   // veio de outra página do próprio site (vale também no servidor local)
-      ref = rh.replace(/^www\./, '').split('.')[0];
+      ref = rh.replace(/^www\./, '').slice(0, 40);   // endereço inteiro (05/12): o canal é classificado no banco
     } catch (e) {}
     // origem da VISITA guardada pelo hub.js na 1ª página (quem veio do Google pelos códigos continua "google")
     try { visita = JSON.parse(sessionStorage.getItem('lipy-visita') || 'null'); } catch (e) {}
     S = { id: uuid(), jogador: jogadorId(), t0: Date.now(), carregou: null, seg: 0, fase: 0, vit: 0, conv: 0, cliq: 0,
-      origem: qs.get('utm_source') || (ref && !daqui ? ref : (visita && visita.origem) || 'organico'),
+      origem: qs.get('utm_source') || (ref && !daqui ? ref : (visita && visita.origem) || 'direto'),
       entrada: visita && visita.entrada, campanha: qs.get('utm_campaign'), criativo: qs.get('utm_content'), erro: null };
     envia(false);
     [3000, 8000, 15000].forEach(function (ms) { setTimeout(function () { envia(true); }, ms); });
@@ -312,7 +312,7 @@
     if (!saindo && document.visibilityState !== 'visible') return;
     var dados = { p_id: S.id, p_jogador: S.jogador, p_jogo: slug, p_idioma: html.getAttribute('data-lang'), p_aparelho: celular ? 'celular' : 'computador',
       p_origem: S.origem, p_campanha: S.campanha, p_criativo: S.criativo, p_carregou_ms: S.carregou, p_segundos: S.seg, p_fase_max: S.fase, p_vitorias: S.vit, p_convites: S.conv, p_cliques: S.cliq,
-      p_erro: S.erro, p_navegador: NAVEGADOR, p_entrada: S.entrada || null };
+      p_erro: S.erro, p_navegador: NAVEGADOR, p_entrada: entradaVitrine(S) || S.entrada || null };
     // nada mudou desde o último envio: não manda (o "tempo de página aberta" ficava de fora da comparação de propósito;
     // antes ele entrava, mudava sempre, e o filtro nunca funcionava)
     var chave = JSON.stringify(dados);
@@ -331,6 +331,25 @@
     var url = API + '/rest/v1/rpc/jogo_sessao_saida?apikey=' + encodeURIComponent(CHAVE);
     try { if (fim === 'pagehide' && navigator.sendBeacon && navigator.sendBeacon(url, corpo)) return; } catch (e) {}
     try { fetch(url, { method: 'POST', keepalive: true, body: corpo }).catch(function () {}); } catch (e) {}
+  }
+  /* ---------- LIPY SCORE (Fase 1, 05/12/2026): de qual vaga da vitrine veio esta sessão ----------
+     O hub-vitrine.js guarda na aba o último clique num cartão de jogo ('lipy-vitrine-clique': jogo, lugar, posição
+     exibida, descoberta, hora). Se o jogo aberto é o MESMO do clique e o clique tem menos de 30 min, a sessão vai com
+     a entrada 'vitrine:<lugar>:<pos>[:d]' (no lugar da página de entrada da visita); senão, a entrada de sempre.
+     Decidido 1 vez por sessão; o clique vale para UMA sessão só (é apagado ao ser usado). */
+  var entradasVitrine = {};
+  function entradaVitrine(s) {
+    if (!s) return null;
+    if (s.id in entradasVitrine) return entradasVitrine[s.id];
+    var e = null;
+    try {
+      var c = JSON.parse(sessionStorage.getItem('lipy-vitrine-clique') || 'null');
+      if (c && c.jogo === slug && Date.now() - c.t >= 0 && Date.now() - c.t < 30 * 60000 && /^[a-z-]{2,20}$/.test(c.lugar || '') && c.pos >= 1 && c.pos <= 99) {
+        e = 'vitrine:' + c.lugar + ':' + Math.round(c.pos) + (c.desc ? ':d' : '');
+        sessionStorage.removeItem('lipy-vitrine-clique');
+      }
+    } catch (x) {}
+    return (entradasVitrine[s.id] = e);
   }
   setInterval(function () { if (S && S.carregou != null && document.visibilityState === 'visible') S.seg++; }, 1000);
   setInterval(function () { envia(false); }, 30000);

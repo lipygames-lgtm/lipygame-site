@@ -40,7 +40,9 @@
         : (m = p.match(/^\/hub\/([\w-]+)\/[\w-]+\/?$/)) ? 'codigos:' + m[1]
         : (m = p.match(/^\/hub\/([\w-]+)\/?$/)) ? 'pagina:' + m[1] : 'outra';
       sessionStorage.setItem('lipy-visita', JSON.stringify({
-        origem: qsV.get('utm_source') || (deFora ? rfV.split('.')[0] : 'organico'), entrada: entrada.slice(0, 60) }));
+        // 05/12: endereço inteiro (cn.bing.com, m.baidu.com, l.facebook.com) e "direto" sem referência (direto OU app que
+        // não informa a origem, como Doubao/WeChat); o canal (busca, IA, social…) é classificado no banco (lipy_site.canal)
+        origem: qsV.get('utm_source') || (deFora ? rfV.slice(0, 40) : 'direto'), entrada: entrada.slice(0, 60) }));
     }
   } catch (e) { /* sem armazenamento: o jogo usa a regra antiga */ }
 
