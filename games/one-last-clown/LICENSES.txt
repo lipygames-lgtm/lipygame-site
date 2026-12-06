@@ -1,0 +1,30 @@
+One Last Clown - Developed by Lipy Games. All rights reserved.
+
+Third-party assets used in this game, under their licenses.
+
+3D MODELS - Sketchfab, Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+(textures recompressed; characters re-rigged, recolored and/or modified)
+- "Dark Psychic Kid" by sebasxpm (https://sketchfab.com/sebasxpm) - https://sketchfab.com/3d-models/dark-psychic-kid-c098c598657843ca92ced396a8b22d33 (modified: Davi and the children's silhouettes)
+- "Killer Clown 3D (MIXAMO RIGGED)" by Mizahad31 (https://sketchfab.com/servercinaroglu31) - https://sketchfab.com/3d-models/killer-clown-3d-mixamo-rigged-8971f92afda940b88dea10057d4d8973 (modified: Pipoca)
+- "Zombie Clown Nightmare" by maicollgdalpiaz (https://sketchfab.com/maicollgdalpiaz) - https://sketchfab.com/3d-models/zombie-clown-nightmare-c71b1d7cb61b49f09b3ef2f121ec9690 (modified: The Silent One)
+- "CHAOS JESTER // The Cursed Performer" by Atahan3D (https://sketchfab.com/Atahan3D) - https://sketchfab.com/3d-models/chaos-jester-the-cursed-performer-97e3bda25aae488f9f8ddd51a98128ac (modified: Davi's clown)
+- "doll" by lucq22 (https://sketchfab.com/lucq22) - https://sketchfab.com/3d-models/doll-51b4dafa7fa745c0af8e3772d0ac8a33 (modified: the Little Doll)
+- "School Desk" by barism09 (https://sketchfab.com/barism09) - https://sketchfab.com/3d-models/school-desk-a74180ee97bb4917b24cd48580663b44
+- "Mop & Bucket FREE Low Poly" by LordSamueliSolo / Lady Lion Studios (https://sketchfab.com/LadyLionStudios) - https://sketchfab.com/3d-models/mop-bucket-free-low-poly-0c5dce73a0504e2eb7544d2ec1f260c8
+- "School Bag" by lyricizt (https://sketchfab.com/lyricizt) - https://sketchfab.com/3d-models/school-bag-48a4cf76e3dd41e6834bda88ad360677
+- "Music Box Prop" by Nabbakadnashr (https://sketchfab.com/Nabbakadnashr) - https://sketchfab.com/3d-models/music-box-prop-d93e0f676d9d41c1a7e33930befc366f
+- "Red Balloon 3D Model" by Sufi_Artist (https://sketchfab.com/Sufi_Artist) - https://sketchfab.com/3d-models/red-balloon-3d-model-b6cc382b630b41f7b1573c583aaf4045
+
+FONTS - SIL Open Font License 1.1 (https://openfontlicense.org/) unless noted
+- Cinzel - Natanael Gama - https://fonts.google.com/specimen/Cinzel
+- UnifrakturCook - j. 'mach' wust - https://fonts.google.com/specimen/UnifrakturCook
+- Special Elite - Astigmatic (Brian J. Bonislawsky) - Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0) - https://fonts.google.com/specimen/Special+Elite
+- Noto Naskh Arabic - Google / Noto Project Authors - https://fonts.google.com/noto/specimen/Noto+Naskh+Arabic (subset)
+- Noto Serif Devanagari - Google / Noto Project Authors - https://fonts.google.com/noto/specimen/Noto+Serif+Devanagari (subset)
+- Noto Serif JP - Google / Adobe / Noto Project Authors - https://fonts.google.com/noto/specimen/Noto+Serif+JP (subset)
+
+SOUNDS - Freesound.org (https://freesound.org), Creative Commons 0 (https://creativecommons.org/publicdomain/zero/1.0/); no attribution required. Full list with links in assets/sons/ORIGEM.tsv.
+- includes "Slide projector #1" by guyburns and "Super 8mm Film Camera Rolling and Stop" by bmacphail (CC0)
+
+TEXTURES - Poly Haven (https://polyhaven.com), CC0 (https://creativecommons.org/publicdomain/zero/1.0/).
+CHARACTER ANIMATIONS - Mixamo by Adobe (https://www.mixamo.com), used under the Adobe/Mixamo terms (royalty-free in games).

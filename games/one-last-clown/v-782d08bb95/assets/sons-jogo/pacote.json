@@ -1,0 +1,415 @@
+[
+ {
+  "nome": "buzina-nariz",
+  "src": "buzina-palhaco/588570",
+  "id": "588570",
+  "tipo": "fx",
+  "uso": "nariz do Pipoca (sinal de justiça: a cada passo dele quando caça)"
+ },
+ {
+  "nome": "risada-palhaco-1",
+  "src": "risada-palhaco/808416",
+  "id": "808416",
+  "tipo": "fx",
+  "uso": "risada do Pipoca"
+ },
+ {
+  "nome": "risada-palhaco-2",
+  "src": "risada-palhaco/808417",
+  "id": "808417",
+  "tipo": "fx",
+  "uso": "risada do Pipoca"
+ },
+ {
+  "nome": "risada-palhaco-3",
+  "src": "risada-palhaco/808419",
+  "id": "808419",
+  "tipo": "fx",
+  "uso": "risada do Pipoca"
+ },
+ {
+  "nome": "risada-crianca-1",
+  "src": "risada-crianca/203528",
+  "id": "203528",
+  "tipo": "fx",
+  "uso": "risada distante sem fonte"
+ },
+ {
+  "nome": "risada-crianca-2",
+  "src": "risada-crianca/474847",
+  "id": "474847",
+  "tipo": "fx",
+  "uso": "risada invertida (diretor de sustos)"
+ },
+ {
+  "nome": "risada-eco",
+  "src": "risada-crianca/779213",
+  "id": "779213",
+  "tipo": "fx",
+  "uso": "risada com eco distante"
+ },
+ {
+  "nome": "balao-rangendo",
+  "src": "balao/108535",
+  "id": "108535",
+  "tipo": "fx",
+  "uso": "balão rangendo/rolando (falso susto)"
+ },
+ {
+  "nome": "balao-esfregando",
+  "src": "balao/76802",
+  "id": "76802",
+  "tipo": "fx",
+  "uso": "balão esfregando na parede"
+ },
+ {
+  "nome": "balao-estoura-1",
+  "src": "balao-estourando/747278",
+  "id": "747278",
+  "tipo": "fx",
+  "uso": "balão estourando (sinal)"
+ },
+ {
+  "nome": "balao-estoura-2",
+  "src": "balao-estourando/324538",
+  "id": "324538",
+  "tipo": "fx",
+  "uso": "balão estourando (variação)"
+ },
+ {
+  "nome": "porta-range-1",
+  "src": "porta-rangendo/830452",
+  "id": "830452",
+  "tipo": "fx",
+  "uso": "porta rangendo"
+ },
+ {
+  "nome": "porta-range-2",
+  "src": "porta-rangendo/563136",
+  "id": "563136",
+  "tipo": "fx",
+  "uso": "porta rangendo longa"
+ },
+ {
+  "nome": "porta-range-3",
+  "src": "porta-rangendo/508865",
+  "id": "508865",
+  "tipo": "fx",
+  "uso": "portão rangendo"
+ },
+ {
+  "nome": "porta-bate-1",
+  "src": "porta-batendo/406635",
+  "id": "406635",
+  "tipo": "fx",
+  "uso": "porta batendo"
+ },
+ {
+  "nome": "porta-bate-2",
+  "src": "porta-batendo/406640",
+  "id": "406640",
+  "tipo": "fx",
+  "uso": "porta batendo (abre forte)"
+ },
+ {
+  "nome": "porta-tranca",
+  "src": "porta-trancando/184308",
+  "id": "184308",
+  "tipo": "fx",
+  "uso": "porta trancando atrás"
+ },
+ {
+  "nome": "armario-1",
+  "src": "armario-metal/393658",
+  "id": "393658",
+  "tipo": "fx",
+  "uso": "armário de metal (esconderijo)"
+ },
+ {
+  "nome": "armario-2",
+  "src": "armario-metal/393659",
+  "id": "393659",
+  "tipo": "fx",
+  "uso": "armário de metal (variação)"
+ },
+ {
+  "nome": "passo-madeira-1",
+  "src": "passos-madeira/802573",
+  "id": "802573",
+  "tipo": "fx",
+  "uso": "passo/rangido em madeira"
+ },
+ {
+  "nome": "passo-madeira-2",
+  "src": "passos-madeira/802574",
+  "id": "802574",
+  "tipo": "fx",
+  "uso": "passo/rangido em madeira"
+ },
+ {
+  "nome": "passo-madeira-3",
+  "src": "passos-madeira/802600",
+  "id": "802600",
+  "tipo": "fx",
+  "uso": "passo/rangido em madeira"
+ },
+ {
+  "nome": "passo-1",
+  "src": "passos-correndo/682772",
+  "id": "682772",
+  "tipo": "fx",
+  "uso": "passo (piso duro), andando e correndo"
+ },
+ {
+  "nome": "passo-2",
+  "src": "passos-correndo/682772",
+  "id": "682772",
+  "tipo": "fx",
+  "uso": "passo (piso duro)"
+ },
+ {
+  "nome": "passo-3",
+  "src": "passos-correndo/682772",
+  "id": "682772",
+  "tipo": "fx",
+  "uso": "passo (piso duro)"
+ },
+ {
+  "nome": "passo-4",
+  "src": "passos-correndo/682772",
+  "id": "682772",
+  "tipo": "fx",
+  "uso": "passo (piso duro)"
+ },
+ {
+  "nome": "passo-5",
+  "src": "passos-correndo/682772",
+  "id": "682772",
+  "tipo": "fx",
+  "uso": "passo (piso duro)"
+ },
+ {
+  "nome": "passos-teto",
+  "src": "passos-corredor/254840",
+  "id": "254840",
+  "tipo": "fx",
+  "uso": "passos em cima do teto (com passa-baixa no código)"
+ },
+ {
+  "nome": "correndo-longe",
+  "src": "passos-correndo/389658",
+  "id": "389658",
+  "tipo": "fx",
+  "uso": "alguém correndo longe (sem fonte)"
+ },
+ {
+  "nome": "batida",
+  "src": "batimento/784658",
+  "id": "784658",
+  "tipo": "fx",
+  "uso": "uma batida do coração (o código faz o ritmo)"
+ },
+ {
+  "nome": "respiracao-forte",
+  "src": "respiracao-medo/554307",
+  "id": "554307",
+  "tipo": "loop",
+  "uso": "respiração ofegante (loop)"
+ },
+ {
+  "nome": "respiracao-presa",
+  "src": "respiracao-medo/554906",
+  "id": "554906",
+  "tipo": "loop",
+  "uso": "respiração presa/escondido (loop)"
+ },
+ {
+  "nome": "sussurro-1",
+  "src": "sussurro/234044",
+  "id": "234044",
+  "tipo": "fx",
+  "uso": "sussurro no ouvido"
+ },
+ {
+  "nome": "sussurro-2",
+  "src": "sussurro/193818",
+  "id": "193818",
+  "tipo": "fx",
+  "uso": "sussurros com eco"
+ },
+ {
+  "nome": "choro",
+  "src": "choro-crianca/216051",
+  "id": "216051",
+  "tipo": "fx",
+  "uso": "choro de criança fantasma, distante"
+ },
+ {
+  "nome": "grito-longe-1",
+  "src": "grito-longe/844113",
+  "id": "844113",
+  "tipo": "fx",
+  "uso": "grito abafado distante"
+ },
+ {
+  "nome": "grito-longe-2",
+  "src": "grito-longe/356313",
+  "id": "356313",
+  "tipo": "fx",
+  "uso": "grito distante (variação)"
+ },
+ {
+  "nome": "susto-1",
+  "src": "susto-impacto/867757",
+  "id": "867757",
+  "tipo": "fx",
+  "uso": "stinger de susto"
+ },
+ {
+  "nome": "susto-2",
+  "src": "susto-impacto/814050",
+  "id": "814050",
+  "tipo": "fx",
+  "uso": "stinger jumpscare (pego)"
+ },
+ {
+  "nome": "susto-3",
+  "src": "susto-impacto/814048",
+  "id": "814048",
+  "tipo": "fx",
+  "uso": "stinger surpresa"
+ },
+ {
+  "nome": "caixa-musica-1",
+  "src": "caixa-de-musica/546072",
+  "id": "546072",
+  "tipo": "loop",
+  "uso": "caixa de música que liga sozinha (3D)"
+ },
+ {
+  "nome": "caixa-musica-2",
+  "src": "caixa-de-musica/274379",
+  "id": "274379",
+  "tipo": "loop",
+  "uso": "caixa de música (variação)"
+ },
+ {
+  "nome": "lampada-estoura",
+  "src": "lampada-estoura/558969",
+  "id": "558969",
+  "tipo": "fx",
+  "uso": "lâmpada estourando"
+ },
+ {
+  "nome": "lampada-zumbido",
+  "src": "lampada-zumbido/531063",
+  "id": "531063",
+  "tipo": "loop",
+  "uso": "zumbido de lâmpada (loop 3D)"
+ },
+ {
+  "nome": "chaves-1",
+  "src": "chaves/617439",
+  "id": "617439",
+  "tipo": "fx",
+  "uso": "pegar chave"
+ },
+ {
+  "nome": "chaves-2",
+  "src": "chaves/650513",
+  "id": "650513",
+  "tipo": "fx",
+  "uso": "chaves (variação)"
+ },
+ {
+  "nome": "lanterna-1",
+  "src": "lanterna-clique/648422",
+  "id": "648422",
+  "tipo": "fx",
+  "uso": "clique da lanterna"
+ },
+ {
+  "nome": "lanterna-2",
+  "src": "lanterna-clique/770346",
+  "id": "770346",
+  "tipo": "fx",
+  "uso": "clique da lanterna (variação)"
+ },
+ {
+  "nome": "tv-estatica",
+  "src": "tv-estatica/478760",
+  "id": "478760",
+  "tipo": "loop",
+  "uso": "TV com estática (loop 3D)"
+ },
+ {
+  "nome": "sino",
+  "src": "sino-escola/378394",
+  "id": "378394",
+  "tipo": "fx",
+  "uso": "sino da escola"
+ },
+ {
+  "nome": "gota",
+  "src": "agua-gotejando/249806",
+  "id": "249806",
+  "tipo": "fx",
+  "uso": "gota d'água (banheiro)"
+ },
+ {
+  "nome": "trovao",
+  "src": "chuva-trovao/203830",
+  "id": "203830",
+  "tipo": "fx",
+  "est": 1,
+  "uso": "trovão lá fora"
+ },
+ {
+  "nome": "amb-drone",
+  "src": "drone-terror/631650",
+  "id": "631650",
+  "tipo": "amb",
+  "est": true,
+  "uso": "drone base de tensão"
+ },
+ {
+  "nome": "amb-drone-tenso",
+  "src": "drone-terror/534873",
+  "id": "534873",
+  "tipo": "amb",
+  "est": true,
+  "uso": "camada de drone para tensão alta"
+ },
+ {
+  "nome": "amb-chuva",
+  "src": "chuva-trovao/850798",
+  "id": "850798",
+  "tipo": "amb",
+  "est": true,
+  "uso": "chuva/tempestade lá fora"
+ },
+ {
+  "nome": "amb-vento",
+  "src": "vento/546871",
+  "id": "546871",
+  "tipo": "amb",
+  "est": true,
+  "uso": "vento uivando lá fora"
+ },
+ {
+  "nome": "musica-circo-1",
+  "src": "musica-circo/644832",
+  "id": "644832",
+  "tipo": "mus",
+  "est": true,
+  "uso": "realejo de circo (distante/distorcido no código)"
+ },
+ {
+  "nome": "musica-circo-2",
+  "src": "musica-circo/556321",
+  "id": "556321",
+  "tipo": "mus",
+  "est": true,
+  "uso": "marcha de circo de pesadelo"
+ }
+]

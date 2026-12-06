@@ -1,0 +1,6 @@
+/* One Last Clown: usa a moldura deitada do king.css; aqui só as cores de terror (vermelho do palhaço, dourado velho, quase preto). */
+.olc-hero .gh__bg img { object-position: 50% 30%; filter: blur(2px) saturate(1.05) brightness(.38); }
+.olc-hero::before { background: radial-gradient(50% 50% at 50% 50%, rgba(224, 38, 43, .22), transparent 70%); }
+.olc-logo { filter: drop-shadow(0 0 22px rgba(224, 38, 43, .35)) drop-shadow(0 16px 30px rgba(0, 0, 0, .7)); }
+.jogo--olc .tela { background: linear-gradient(145deg, #3a2a22, #120a08 30%, #070404 70%, #3a2a22); }
+.jogo--olc .tela__screen { background: #0a0505; }

@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="es" class="no-js" data-base="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script src="../assets/js/idioma.js?v=28a2db7b"></script>
+  <title>One Last Clown — Lipy Games</title>
+  <meta name="description" content="One Last Clown es el juego de terror en primera persona de Lipy Games: entra a una escuela abandonada tras tu hermano, huye de los payasos y libera a los niños de 1994. Gratis en el navegador.">
+  <meta name="theme-color" content="#120607">
+  <link rel="canonical" href="https://lipygame.com/es/one-last-clown.html">
+  <link rel="alternate" hreflang="en" href="https://lipygame.com/one-last-clown.html">
+  <link rel="alternate" hreflang="pt" href="https://lipygame.com/pt/one-last-clown.html">
+  <link rel="alternate" hreflang="es" href="https://lipygame.com/es/one-last-clown.html">
+  <link rel="alternate" hreflang="hi" href="https://lipygame.com/hi/one-last-clown.html">
+  <link rel="alternate" hreflang="ja" href="https://lipygame.com/ja/one-last-clown.html">
+  <link rel="alternate" hreflang="ar" href="https://lipygame.com/ar/one-last-clown.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lipygame.com/zh/one-last-clown.html">
+  <link rel="alternate" hreflang="x-default" href="https://lipygame.com/one-last-clown.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lipy Games">
+  <meta property="og:locale" content="es_LA">
+  <meta property="og:title" content="One Last Clown: entra a la escuela, huye de los payasos y trae a Davi de vuelta.">
+  <meta property="og:description" content="Terror en primera persona en una escuela abandonada: escóndete, investiga y libera a los niños de 1994. Un juego gratis de Lipy Games, directo en el navegador.">
+  <meta property="og:url" content="https://lipygame.com/es/one-last-clown.html">
+  <meta property="og:image" content="https://lipygame.com/og-olc.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="expect" href="#vt-alvo" blocking="render">
+  <link rel="stylesheet" href="../assets/css/lipy.css?v=cd87a09e">
+  <link rel="stylesheet" href="../assets/css/jogo.css?v=3cb486e0">
+  <link rel="stylesheet" href="../assets/css/king.css?v=bd36b762">
+  <link rel="stylesheet" href="../assets/css/olc.css?v=9d861cfe">
+  <script>
+    (function (h) {
+      h.className = h.className.replace('no-js', 'js');
+      try {
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) { h.classList.add('rm'); return; }
+        var s = sessionStorage, v = s.getItem('lipy:veil');
+        if (v) { var o = JSON.parse(v); h.classList.add('is-entering'); h.style.setProperty('--vc1', o.c1); h.style.setProperty('--vc2', o.c2); }
+        addEventListener('pagereveal', function (e) {
+          if (!e.viewTransition) return;
+          var g = s.getItem('lipy:vt'); s.removeItem('lipy:vt');
+          var el = g && document.querySelector('[data-vt="' + g + '"]');
+          if (!el) return;
+          el.style.viewTransitionName = 'game-icon';
+          e.viewTransition.finished.finally(function () { el.style.viewTransitionName = ''; });
+        });
+      } catch (e) {}
+      setTimeout(function () { if (!window.Lipy || !window.Lipy.isReady) h.classList.remove('is-loading', 'is-entering'); }, 9000);
+    })(document.documentElement);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "One Last Clown",
+    "description": "Juego de terror en primera persona para el navegador: entra a una escuela abandonada tras tu hermano, escóndete de los payasos, reúne 20 pistas y libera a los niños de 1994. Sin sangre, 6 idiomas.",
+    "genre": ["Terror", "Ação"],
+    "gamePlatform": "Navegador",
+    "applicationCategory": "Game",
+    "image": "https://lipygame.com/assets/media/olc/icone.webp",
+    "author": { "@type": "Organization", "name": "Lipy Games", "url": "https://lipygame.com/" },
+    "publisher": { "@type": "Organization", "name": "Lipy Serviços Digitais LTDA" }
+  }
+  </script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="deac8e0b-6aac-49d6-945f-0a0c851fbf8a" data-domains="lipygame.com" data-do-not-track="true" data-exclude-search="true"></script>
+</head>
+<body class="jogo jogo--olc" style="--c1:#e0262b;--c2:#d9b26f;--c3:#120607;--c4:#f3e2c0">
+  <!--#topo-->
+  <a class="skip" href="#conteudo">Saltar al contenido</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-baixo" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cima" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play-store" viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FBBC04" d="m17.2 8.6-3.4 3.4 3.4 3.4 3.9-2.2c.8-.5.8-1.8 0-2.3l-3.9-2.3Z"/><path fill="#4285F4" d="M3.6 22.2 13.8 12l3.4 3.4L5 22.3c-.5.3-1 .2-1.4-.1Z"/><path fill="#EA4335" d="M3.6 1.8c.4-.3.9-.4 1.4-.1l12.2 6.9-3.4 3.4L3.6 1.8Z"/></symbol>
+    <symbol id="i-copia" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  </svg>
+
+  <div class="atmos" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- véu das transições entre páginas -->
+  <div class="veil" aria-hidden="true"><div class="veil__fill"></div><div class="veil__icon"><img alt=""></div></div>
+
+  <!-- navegação -->
+  <header class="nav" data-nav>
+    <div class="nav__bar glass">
+      <a class="nav__brand" href="index.html" aria-label="Lipy Games — inicio"><img src="../assets/media/marca/logo-sm.webp" width="420" height="211" alt="Lipy Games"></a>
+      <nav class="nav__links" aria-label="Principal">
+        <span class="nav__blob" aria-hidden="true"></span>
+        <button type="button" data-mega aria-expanded="false" aria-controls="mega">Juegos <svg aria-hidden="true"><use href="#i-baixo"/></svg></button>
+        <a href="hub/">Lipy Hub</a>
+        <a href="https://studio.lipygame.com/es/#estudio">Estudio</a>
+        <a href="https://studio.lipygame.com/es/#como-criamos">Cómo creamos</a>
+        <a href="https://studio.lipygame.com/es/#contato">Contacto</a>
+      </nav>
+      <div class="nav__end">
+        <div class="idioma" data-idioma>
+          <button class="idioma__bt" type="button" aria-expanded="false" aria-controls="idiomas" aria-label="Idioma"><img class="idioma__flag" data-idioma-flag src="../assets/media/bandeiras/br.webp" width="64" height="64" alt=""><span class="idioma__atual" translate="no" data-idioma-atual>PT</span><svg class="idioma__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="idioma__lista glass" id="idiomas" translate="no">
+            <li><a href="../one-last-clown.html" hreflang="en" lang="en" data-lang="en"><img src="../assets/media/bandeiras/us.webp" width="64" height="64" alt=""><span>English</span><b>EN</b></a></li>
+            <li><a href="../pt/one-last-clown.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt"><img src="../assets/media/bandeiras/br.webp" width="64" height="64" alt=""><span>Português</span><b>PT</b></a></li>
+            <li><a href="../es/one-last-clown.html" hreflang="es" lang="es" data-lang="es"><img src="../assets/media/bandeiras/mx.webp" width="64" height="64" alt=""><span>Español</span><b>ES</b></a></li>
+            <li><a href="../hi/one-last-clown.html" hreflang="hi" lang="hi" data-lang="hi"><img src="../assets/media/bandeiras/in.webp" width="64" height="64" alt=""><span>हिन्दी</span><b>HI</b></a></li>
+            <li><a href="../ja/one-last-clown.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../assets/media/bandeiras/jp.webp" width="64" height="64" alt=""><span>日本語</span><b>JA</b></a></li>
+            <li><a href="../zh/one-last-clown.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../assets/media/bandeiras/cn.webp" width="64" height="64" alt=""><span>简体中文</span><b>ZH</b></a></li>
+            <li><a href="../ar/one-last-clown.html" hreflang="ar" lang="ar" dir="rtl" data-lang="ar"><img src="../assets/media/bandeiras/eg.webp" width="64" height="64" alt=""><span>العربية</span><b>AR</b></a></li>
+          </ul>
+        </div>
+        <a class="btn btn--warm btn--sm nav__cta" href="https://studio.lipygame.com/es/#lista" data-magnetic="0.2">Acceso anticipado <span class="btn__ic"><svg aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+        <button class="nav__burger glass glass--thin" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
+      <div class="nav__progress" aria-hidden="true"><i></i></div>
+    </div>
+    <div class="mega glass" id="mega">
+      <a class="mega__item" href="quiver.html" data-game="quiver" style="--c:#ff9a1a">
+        <img src="../assets/media/quiver/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Quiver: Arrow Puzzle</b><small>Puzzle de flechas</small></span>
+      </a>
+      <a class="mega__item" href="this-level-hates-you.html" data-game="tlhy" style="--c:#2a6bff">
+        <img src="../assets/media/tlhy/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>This Level Hates You</b><small>Plataformas troll</small></span>
+      </a>
+      <a class="mega__item" href="nitrovenant.html" data-game="nitro" style="--c:#ff3d1a">
+        <img src="../assets/media/nitro/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Nitrovenant 2</b><small>Acción sobre ruedas</small></span>
+      </a>
+      <a class="mega__item" href="swarmoria.html" data-game="swarm" style="--c:#2a7bff">
+        <img src="../assets/media/swarm/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>SWARMORIA</b><small>Enjambre que evoluciona</small></span>
+      </a>
+      <a class="mega__item" href="legiontide.html" data-game="legion" style="--c:#ffc21a">
+        <img src="../assets/media/legion/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>LEGIONTIDE</b><small>Legión en el navegador</small></span>
+      </a>
+      <a class="mega__item" href="hoparade.html" data-game="hopa" style="--c:#ff9a3c">
+        <img src="../assets/media/hopa/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Hoparade</b><small>Rescate de mascotas</small></span>
+      </a>
+      <a class="mega__item" href="villadash.html" data-game="villa" style="--c:#ffb43a">
+        <img src="../assets/media/villa/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Villadash</b><small>Rescate en la aldea</small></span>
+      </a>
+      <a class="mega__item" href="kingmoon.html" data-game="king" style="--c:#ff9a5a">
+        <img src="../assets/media/king/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>Kingmoon</b><small>Vuelo libre entre planetas</small></span>
+      </a>
+      <a class="mega__item" href="one-last-clown.html" data-game="olc" style="--c:#e0262b">
+        <img src="../assets/media/olc/icone-sm.webp" width="160" height="160" alt="">
+        <span><b>One Last Clown</b><small>Terror en una escuela abandonada</small></span>
+      </a>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Menú">
+      <a href="https://studio.lipygame.com/es/#universos">Juegos</a>
+      <a href="hub/">Lipy Hub</a>
+      <a href="https://studio.lipygame.com/es/#estudio">Estudio</a>
+      <a href="https://studio.lipygame.com/es/#como-criamos">Cómo creamos</a>
+      <a href="https://studio.lipygame.com/es/#lista">Acceso anticipado</a>
+      <a href="https://studio.lipygame.com/es/#contato">Contacto</a>
+    </nav>
+    <div class="menu__games">
+      <a href="quiver.html" data-game="quiver"><img src="../assets/media/quiver/icone-sm.webp" width="160" height="160" alt="">Quiver</a>
+      <a href="this-level-hates-you.html" data-game="tlhy"><img src="../assets/media/tlhy/icone-sm.webp" width="160" height="160" alt="">This Level</a>
+      <a href="nitrovenant.html" data-game="nitro"><img src="../assets/media/nitro/icone-sm.webp" width="160" height="160" alt="">Nitrovenant 2</a>
+      <a href="swarmoria.html" data-game="swarm"><img src="../assets/media/swarm/icone-sm.webp" width="160" height="160" alt="">SWARMORIA</a>
+      <a href="legiontide.html" data-game="legion"><img src="../assets/media/legion/icone-sm.webp" width="160" height="160" alt="">LEGIONTIDE</a>
+      <a href="hoparade.html" data-game="hopa"><img src="../assets/media/hopa/icone-sm.webp" width="160" height="160" alt="">Hoparade</a>
+      <a href="villadash.html" data-game="villa"><img src="../assets/media/villa/icone-sm.webp" width="160" height="160" alt="">Villadash</a>
+      <a href="kingmoon.html" data-game="king"><img src="../assets/media/king/icone-sm.webp" width="160" height="160" alt="">Kingmoon</a>
+      <a href="one-last-clown.html" data-game="olc"><img src="../assets/media/olc/icone-sm.webp" width="160" height="160" alt="">One Last Clown</a>
+    </div>
+    <ul class="menu__idiomas" translate="no" aria-label="Idioma">
+      <li><a href="../one-last-clown.html" hreflang="en" lang="en" data-lang="en"><img src="../assets/media/bandeiras/us.webp" width="64" height="64" alt="">EN</a></li>
+      <li><a href="../pt/one-last-clown.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt"><img src="../assets/media/bandeiras/br.webp" width="64" height="64" alt="">PT</a></li>
+      <li><a href="../es/one-last-clown.html" hreflang="es" lang="es" data-lang="es"><img src="../assets/media/bandeiras/mx.webp" width="64" height="64" alt="">ES</a></li>
+      <li><a href="../hi/one-last-clown.html" hreflang="hi" lang="hi" data-lang="hi"><img src="../assets/media/bandeiras/in.webp" width="64" height="64" alt="">हिन्दी</a></li>
+      <li><a href="../ja/one-last-clown.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../assets/media/bandeiras/jp.webp" width="64" height="64" alt="">日本語</a></li>
+      <li><a href="../zh/one-last-clown.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../assets/media/bandeiras/cn.webp" width="64" height="64" alt="">中文</a></li>
+      <li><a href="../ar/one-last-clown.html" hreflang="ar" lang="ar" dir="rtl" data-lang="ar"><img src="../assets/media/bandeiras/eg.webp" width="64" height="64" alt="">العربية</a></li>
+    </ul>
+    <p class="menu__legal">Lipy Serviços Digitais LTDA · CNPJ 65.260.227/0001-11</p>
+  </div>
+
+<!--/topo-->
+
+  <main id="conteudo">
+    <!-- ============ HERÓI ============ -->
+    <section class="gh km-hero olc-hero" aria-labelledby="gh-t">
+      <div class="gh__bg" aria-hidden="true"><img src="../assets/media/olc/capa-fundo.webp" width="1200" height="675" alt="" fetchpriority="high"></div>
+      <div class="wrap gh__grid">
+        <div class="gh__text">
+          <nav class="gh__crumb" aria-label="Estás en"><a href="index.html">Lipy Games</a><i>/</i><a href="https://studio.lipygame.com/es/#universos">Universos</a><i>/</i><span aria-current="page">One Last Clown</span></nav>
+          <div class="gh__id">
+            <img class="gh__icon" id="vt-alvo" data-vt="olc" src="../assets/media/olc/icone.webp" width="512" height="512" alt="Ícono de One Last Clown">
+            <img class="gh__logo km-logo olc-logo" src="../assets/media/olc/logo.webp" width="900" height="404" alt="One Last Clown">
+          </div>
+          <h1 class="gh__title" id="gh-t"><span class="l">Entra a la escuela.</span><span class="l"><em class="txt-game">Trae a Davi de vuelta.</em></span></h1>
+          <p class="lead gh__lead">23:47. Tu hermano de 9 años saltó el muro de una escuela abandonada detrás de un globo rojo. Adentro, los payasos son los niños que nunca salieron de ahí en 1994.</p>
+          <div class="gh__meta">
+            <span class="chip glass glass--thin glass--pill">Terror en primera persona</span> <span class="chip chip--line">Navegador</span> <span class="chip chip--line">Computadora y celular</span> <span class="chip chip--line">Sin sangre · 12+</span>
+          </div>
+          <div class="gh__ctas">
+            <a class="btn btn--game" href="#como-se-joga" data-magnetic>Ver cómo se juega <span class="btn__ic"><svg aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+            <a class="btn btn--glass" href="hub/juegos-gratis/one-last-clown/" data-jogar-hub>Jugar gratis en el navegador <span class="btn__ic"><svg aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+          </div>
+        </div>
+        <div class="gh__visual km-visual" data-float>
+          <div class="tela km-visual__tela" data-depth="0.15">
+            <div class="tela__screen">
+              <img src="../assets/media/olc/tela-pipoca-pc.webp" width="1280" height="720" alt="El payaso Pipoca corre por el pasillo de la escuela, bajo la luz de la linterna" fetchpriority="high">
+              <i class="phone__glare"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrap gh__foot"><span>Universo 09 / 09</span><span>Usa audífonos · luego desliza</span></div>
+    </section>
+
+    <!-- ============ SENSAÇÃO ============ -->
+    <section class="gi section">
+      <div class="wrap">
+        <p class="eyebrow">La sensación</p>
+        <p class="gi__txt" data-scrub-words>Estás dentro del casillero, conteniendo la respiración. Los pasos se detienen <em>justo frente a la puerta</em>. La nariz de goma chilla. Y no puedes soltar el aire. Ese momento es el juego.</p>
+      </div>
+    </section>
+
+    <!-- ============ COMO SE JOGA ============ -->
+    <section class="gp section km-gp" id="como-se-joga" data-gp aria-labelledby="gp-t" tabindex="-1">
+      <div class="wrap">
+        <p class="eyebrow">Cómo se juega</p>
+        <h2 class="h1" id="gp-t" style="margin-top:20px">Escóndete. Descubre.<br><span class="txt-game">Libera.</span></h2>
+      </div>
+      <div class="wrap gp__grid">
+        <div class="gp__steps">
+          <article class="gp__step">
+            <span class="gp__n">01</span>
+            <h3>Escucha antes de ver.</h3>
+            <p>Pipoca lo ve y lo oye todo. Cuando la nariz de goma chilla, te vio: rompe su línea de visión, dobla una esquina y solo entonces escóndete.</p>
+            <span class="chip chip--line gp__gesture">W A S D caminar · Shift correr · F linterna</span>
+            <div class="gp__shot"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-pipoca-pc.webp" width="1280" height="720" alt="Pipoca corre hacia ti por el pasillo" loading="lazy"></div></div></div>
+          </article>
+          <article class="gp__step">
+            <span class="gp__n">02</span>
+            <h3>Escóndete y aguanta la respiración.</h3>
+            <p>Métete en un casillero y aguanta la respiración cuando los pasos se detengan en la puerta. Lanza latas para llamar la atención hacia otro lado. Pero no todo casillero te acepta.</p>
+            <span class="chip chip--line gp__gesture">E esconderse · mantén Espacio</span>
+            <div class="gp__shot"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-armario-pc.webp" width="1280" height="720" alt="Dentro del casillero, entre las rendijas de la puerta, con la barra de aire en pantalla" loading="lazy"></div></div></div>
+          </article>
+          <article class="gp__step">
+            <span class="gp__n">03</span>
+            <h3>Descubre la regla de cada payaso.</h3>
+            <p>La Muñequita solo se mueve cuando nadie la mira. El Silencioso no ve, solo escucha. Lee las notas de los niños y anótalo todo en el cuaderno.</p>
+            <span class="chip chip--line gp__gesture">Tab abre el cuaderno</span>
+            <div class="gp__shot"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-boneca-pc.webp" width="1280" height="720" alt="La Muñequita sentada en el piso de un salón de clases, bajo la luz de la linterna" loading="lazy"></div></div></div>
+          </article>
+          <article class="gp__step">
+            <span class="gp__n">04</span>
+            <h3>Libera a los niños y escapa.</h3>
+            <p>Lleva el objeto de cada niño al círculo de tiza y mantén el sello hasta el final. Cada niño liberado deja una llave. Con las tres llaves, la puerta principal se abre.</p>
+            <span class="chip chip--line gp__gesture">mantén E para sellar</span>
+            <div class="gp__shot"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-corredor-pc.webp" width="1280" height="720" alt="El pasillo de la escuela adornado con banderines, iluminado por la linterna" loading="lazy"></div></div></div>
+          </article>
+        </div>
+        <div class="gp__side">
+          <div class="gp__sticky">
+            <div class="gp__glow" aria-hidden="true"></div>
+            <div class="tela gp__phone">
+              <div class="tela__screen">
+                <img data-step="0" src="../assets/media/olc/tela-pipoca-pc.webp" width="1280" height="720" alt="Pipoca corre hacia ti por el pasillo" loading="lazy">
+                <img data-step="1" src="../assets/media/olc/tela-armario-pc.webp" width="1280" height="720" alt="Dentro del casillero, entre las rendijas de la puerta, con la barra de aire en pantalla" loading="lazy">
+                <img data-step="2" src="../assets/media/olc/tela-boneca-pc.webp" width="1280" height="720" alt="La Muñequita sentada en el piso de un salón de clases, bajo la luz de la linterna" loading="lazy">
+                <img data-step="3" src="../assets/media/olc/tela-corredor-pc.webp" width="1280" height="720" alt="El pasillo de la escuela adornado con banderines, iluminado por la linterna" loading="lazy">
+                <i class="phone__glare"></i>
+              </div>
+            </div>
+            <div class="gp__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="gg section km-gg" id="telas" data-gg aria-labelledby="gg-t">
+      <div class="wrap gg__head">
+        <div>
+          <p class="eyebrow">Capturas</p>
+          <h2 class="h1" id="gg-t">Una escuela <span class="txt-game">que no duerme.</span></h2>
+        </div>
+      </div>
+      <div class="gg__rail">
+        <div class="gg__track" id="gg-lista" data-gallery data-cursor="Arrastra">
+          <figure class="gg__item"><a href="../assets/media/olc/tela-pipoca-pc.webp"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-pipoca-pc.webp" width="1280" height="720" alt="Pipoca, el payaso de la fiesta de 1994, cazando en el pasillo" loading="lazy"></div></div></a></figure>
+          <figure class="gg__item"><a href="../assets/media/olc/tela-boneca-pc.webp"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-boneca-pc.webp" width="1280" height="720" alt="La Muñequita, que solo se mueve cuando nadie la mira" loading="lazy"></div></div></a></figure>
+          <figure class="gg__item"><a href="../assets/media/olc/tela-corredor-pc.webp"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-corredor-pc.webp" width="1280" height="720" alt="El pasillo de los casilleros, con los banderines de la fiesta de junio" loading="lazy"></div></div></a></figure>
+          <figure class="gg__item"><a href="../assets/media/olc/tela-rosto-pc.webp"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-rosto-pc.webp" width="1280" height="720" alt="Alguien se asoma por la puerta de un salón" loading="lazy"></div></div></a></figure>
+          <figure class="gg__item"><a href="../assets/media/olc/tela-armario-pc.webp"><div class="tela"><div class="tela__screen"><img src="../assets/media/olc/tela-armario-pc.webp" width="1280" height="720" alt="Escondido en el casillero, conteniendo la respiración" loading="lazy"></div></div></a></figure>
+        </div>
+      </div>
+      <div class="wrap gg__foot">
+        <div class="gg__progress"><i></i></div>
+        <div class="gg__nav"><button class="glass" type="button" data-gg-dir="-1" aria-label="Capturas anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="glass" type="button" data-gg-dir="1" aria-label="Siguientes capturas"><svg aria-hidden="true"><use href="#i-seta"/></svg></button></div>
+      </div>
+    </section>
+
+    <!-- ============ FICHA TÉCNICA ============ -->
+    <section class="section section--tight" aria-labelledby="ficha-t">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>Ficha técnica</p>
+        <h2 class="h2" id="ficha-t" data-split>One Last Clown en números.</h2>
+        <dl class="ficha glass" data-reveal>
+          <div><dt>Género</dt><dd>Terror<small>En primera persona: esconderse, investigar y huir</small></dd></div>
+          <div><dt>Plataforma</dt><dd>Navegador<small>Computadora y celular, sin instalar</small></dd></div>
+          <div><dt>Payasos</dt><dd>3<small>Cada uno con su regla</small></dd></div>
+          <div><dt>Pistas</dt><dd>20<small>Y dos finales</small></dd></div>
+          <div><dt>Controles</dt><dd>Teclado y mouse, o táctil<small>Mejor con el celular en horizontal</small></dd></div>
+          <div><dt>Idiomas</dt><dd>6<small>Portugués, inglés, español, árabe, hindi y japonés</small></dd></div>
+          <div><dt>Clasificación</dt><dd>12+<small>Sustos y sonidos fuertes, sin sangre</small></dd></div>
+          <div><dt>Precio</dt><dd>Gratis<small>Sin anuncios ni compras en el navegador</small></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!--#onde-->
+    <!-- ============ ONDE JOGAR ============ -->
+    <section class="onde section section--tight" id="onde-jogar" aria-labelledby="onde-t">
+      <div class="wrap">
+        <div class="onde__head">
+          <div>
+            <p class="eyebrow" data-reveal>Dónde jugar</p>
+            <h2 class="h2" id="onde-t" data-split>Juega donde <span class="txt-game">estés.</span></h2>
+          </div>
+          <p class="lead" data-reveal>Juega gratis ahora, directo en el navegador, sin instalar nada. Funciona en computadora y en celular, con la pantalla en horizontal.</p>
+        </div>
+        <div class="onde__grupos onde__grupos--web">
+          <div class="onde__grupo" data-reveal>
+            <p class="onde__rot mono"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Navegador · sin instalar</p>
+            <div class="onde__lista">
+          <a class="plat glass plat--hub is-live" href="hub/juegos-gratis/one-last-clown/" aria-label="Jugar One Last Clown gratis en el navegador, en el Lipy Hub">
+            <span class="plat__logo"><svg class="plat__gp" aria-hidden="true"><use href="#i-seta"/></svg><b>Lipy Hub</b></span> <span class="plat__st">Jugar gratis</span>
+          </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+<!--/onde-->
+
+    <!-- ============ PRÓXIMO UNIVERSO ============ -->
+    <a class="gn" href="quiver.html" data-game="quiver" data-vt-scope data-cursor="Volver">
+      <div class="gn__bg" aria-hidden="true"><img src="../assets/media/quiver/capa-fundo.webp" width="1200" height="586" alt="" loading="lazy"></div>
+      <div class="wrap gn__in">
+        <span class="gn__k">De vuelta al primer universo · 01 / 09</span> <span class="gn__name"><img data-vt="quiver" src="../assets/media/quiver/icone.webp" width="512" height="512" alt="" loading="lazy">Quiver</span> <span class="gn__go">Entrar al universo <i><svg aria-hidden="true"><use href="#i-seta"/></svg></i></span>
+      </div>
+    </a>
+  </main>
+
+
+  <!--#rodape-->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__top">
+        <div class="foot__brand">
+          <img src="../assets/media/marca/logo.webp" width="1200" height="603" alt="Lipy Games" loading="lazy">
+          <p>Estudio brasileño de juegos móviles. Hecho para los minutos que se vuelven historia.</p>
+        </div>
+        <div class="foot__col">
+          <h4>Universos</h4>
+          <ul>
+            <li><a href="quiver.html" data-game="quiver">Quiver: Arrow Puzzle</a></li>
+            <li><a href="this-level-hates-you.html" data-game="tlhy">This Level Hates You</a></li>
+            <li><a href="nitrovenant.html" data-game="nitro">Nitrovenant 2</a></li>
+            <li><a href="swarmoria.html" data-game="swarm">SWARMORIA</a></li>
+            <li><a href="legiontide.html" data-game="legion">LEGIONTIDE</a></li>
+            <li><a href="hoparade.html" data-game="hopa">Hoparade</a></li>
+            <li><a href="villadash.html" data-game="villa">Villadash</a></li>
+            <li><a href="kingmoon.html" data-game="king">Kingmoon</a></li>
+            <li><a href="one-last-clown.html" data-game="olc">One Last Clown</a></li>
+          </ul>
+        </div>
+        <div class="foot__col">
+          <h4>Estudio</h4>
+          <ul>
+            <li><a href="https://studio.lipygame.com/es/#estudio">Sobre Lipy</a></li>
+            <li><a href="/downloads/">Descargar los juegos</a></li>
+            <li><a href="https://studio.lipygame.com/es/#como-criamos">Cómo creamos</a></li>
+            <li><a href="hub/">Lipy Hub</a></li>
+            <li><a href="https://studio.lipygame.com/es/#lista">Lista Lipy (acceso anticipado)</a></li>
+            <li><a href="https://studio.lipygame.com/es/#contato">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="foot__col">
+          <h4>Privacidad</h4>
+          <ul>
+            <li><a href="privacidade.html">Sitio y Lista Lipy</a></li>
+            <li><a href="https://lipygames-lgtm.github.io/nitrovenant-site/quiver/" target="_blank" rel="noopener">Quiver</a></li>
+            <li><a href="https://lipygames-lgtm.github.io/nitrovenant-site/" target="_blank" rel="noopener">Nitrovenant</a></li>
+            <li><a href="https://lipygames-lgtm.github.io/nitrovenant-site/quiver/excluir-conta.html" target="_blank" rel="noopener">Eliminar cuenta de Quiver</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot__word" aria-hidden="true"><span>LIPY GAMES</span><span>LIPY GAMES</span></p>
+      <div class="foot__legal">
+        <p>© <span data-year>2026</span> <strong>Lipy Games</strong> — marca de <strong>Lipy Serviços Digitais LTDA</strong> · CNPJ 65.260.227/0001-11</p>
+        <p>Hecho en Brasil · Google Play es una marca de Google LLC.</p>
+        <button class="foot__up glass" type="button" data-top aria-label="Volver arriba"><svg aria-hidden="true"><use href="#i-cima"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="grain" aria-hidden="true"></div>
+<!--/rodape-->
+  <script src="../assets/vendor/gsap.min.js"></script>
+  <script src="../assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="../assets/vendor/SplitText.min.js"></script>
+  <script src="../assets/vendor/CustomEase.min.js"></script>
+  <script src="../assets/vendor/lenis.min.js"></script>
+  <script src="../assets/js/textos/es.js?v=556a2016"></script>
+  <script src="../assets/js/lipy.js?v=fa4371ac"></script>
+  <script src="../assets/js/jogo.js?v=ff53c4ce"></script>
+  </body>
+</html>

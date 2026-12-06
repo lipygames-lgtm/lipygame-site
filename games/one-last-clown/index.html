@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head>
+<meta name="robots" content="noindex">
+<script src="toque.js"></script><base href="./v-782d08bb95/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Last Clown</title><link rel="icon" href="data:,">
+<link rel="preload" href="./assets/fontes/cinzel.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./assets/fontes/special-elite.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/ui/logo.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="./assets/ui/tema.css">
+<style>
+/* 1º paint: nunca preto chapado — fundo de "lanterna no corredor" até o 3D desenhar o primeiro quadro */
+html,body{background:#070605}
+canvas#c{background:radial-gradient(ellipse 70% 60% at 50% 42%,#2b2119 0%,#15100c 48%,#060504 100%)}
+#barraCarga{width:min(360px,70vw);height:6px;margin:16px auto 0;background:rgba(232,220,196,.12);border:1px solid rgba(232,220,196,.28);box-shadow:0 0 12px rgba(0,0,0,.8);position:relative;overflow:hidden;clip-path:polygon(0 15%,4% 0,30% 22%,55% 0,80% 20%,100% 5%,100% 85%,96% 100%,70% 80%,45% 100%,20% 82%,0 100%)}
+#barraCarga i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#4a0907,#8e1414 60%,#b3221a);transition:width .25s linear}
+#barraCarga.cheia{opacity:0;transition:opacity .6s}
+#barraCarga.cheia i{width:100%!important}
+#projetor{position:fixed;inset:0;width:100%;height:100%;z-index:6;pointer-events:none;background:#000}#projetor.off{display:none}
+#projetor:not(.off)~#leg{z-index:7;bottom:7vh;padding:0;left:50%;right:auto;transform:translateX(-50%);max-width:min(860px,86vw);width:max-content;box-sizing:border-box;padding:6px 18px;background:rgba(6,4,3,.62);border-radius:3px;text-shadow:0 1px 3px #000,0 0 2px #000}
+#projetor:not(.off)~#leg:empty{display:none}
+.idiomas{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 2px;max-width:100%}.idiomas button{flex:none;white-space:nowrap;letter-spacing:0;margin:0;clip-path:none;box-shadow:none;padding:4px 10px;font-size:13px;min-width:0;width:auto;height:auto;opacity:.5;background:rgba(20,16,12,.6);color:#e8dcc0;border:1px solid rgba(220,210,190,.35)}.idiomas button.sel{opacity:1;border-color:rgba(220,210,190,.85)}
+.linkCred{background:none;border:none;color:rgba(220,210,190,.55);font-size:12px;text-decoration:underline;cursor:pointer;padding:2px;min-width:0;box-shadow:none}
+#credLista{max-height:58vh;overflow:auto;text-align:left;font-size:13px;line-height:1.45;color:#2a1f16}#credLista h3{font-size:14px;margin:10px 0 4px}#credLista ul{margin:0;padding-left:18px}
+.slidePrevia{width:auto;max-width:min(420px,70vw);max-height:24vh;border:1px solid rgba(220,210,190,.25);filter:sepia(.35) contrast(1.05);margin:10px 0}
+</style>
+
+</head><body>
+<canvas id="c"></canvas><div id="vig"></div><canvas id="grao" width="256" height="256"></canvas><div id="flash"></div>
+<div id="fresta" class="off"></div><div id="mira"></div><div id="corte"></div><canvas id="projetor" class="off"></canvas>
+<div id="hud"><span><i class="ico i-chave"></i><span data-t="hud.chaves">KEYS</span> <b id="hChaves">0/3</b></span><span><i class="ico i-pista"></i><span data-t="hud.pistas">CLUES</span> <b id="hPistas">0/20</b></span><span id="hLatas"></span><span id="hDia"></span></div>
+<div id="bat"><i class="ico i-lanterna"></i><span data-t="hud.lanterna">FLASHLIGHT</span><div class="barra"><i id="hBat"></i></div></div>
+<div id="folBox" style="opacity:0"><i class="ico i-pulmao"></i><div class="barra"><i id="fol"></i></div></div>
+<div id="arBox" style="display:none"><i class="ico i-ar"></i><span data-t="hud.ar">AIR</span><div class="barra"><i id="ar"></i></div></div>
+<div id="prompt"></div><i id="icoItem"></i><div id="selo" class="off"><svg viewBox="0 0 64 64" width="84" height="84"><circle cx="32" cy="32" r="28" class="trilho"/><circle id="seloArco" cx="32" cy="32" r="28" class="arco"/></svg><b>HOLD <kbd>E</kbd></b></div><div id="cadAviso" class="off"></div><div id="escuro"></div><div id="objetivo"></div><div id="leg"></div><div id="dica"></div><div id="letreiro"></div>
+<button id="btnPular" class="sec off" type="button"><i class="anel"></i><span>SKIP</span> <kbd>Space</kbd></button>
+
+<div class="tela" id="telaInicio"><h1 class="off">ONE LAST CLOWN</h1><img class="logo" src="./assets/ui/logo.webp" width="1200" height="562" alt="One Last Clown" fetchpriority="high"><p class="ano" data-t="menu.ano"></p><div class="fio"></div>
+  <p class="sub" data-t="menu.sub"></p>
+  <p class="sub aviso" data-t="menu.aviso"></p>
+  <button id="btnJogar" disabled>LOADING</button><button id="btnDia" class="sec" disabled data-t="dia.botao">NIGHT OF THE DAY</button><p class="sub mini" id="diaInfo"></p><div id="barraCarga" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i id="barraFill"></i></div><div id="carregando">loading...</div>
+  <div class="idiomas" role="group" aria-label="Language"><button data-lang="en" lang="en">English</button><button data-lang="pt" lang="pt-BR">Português</button><button data-lang="es" lang="es">Español</button><button data-lang="ar" lang="ar" dir="rtl">العربية</button><button data-lang="hi" lang="hi">हिन्दी</button><button data-lang="ja" lang="ja">日本語</button></div>
+  <div class="ctl" data-t="menu.ctl"></div>
+  <p class="sub mini" id="recorde"></p><button id="btnCreditos" class="linkCred" data-t="menu.creditos">Licenses / Credits</button></div>
+
+<div class="tela off" id="telaFim"><h2 id="fimTit" class="gotica"></h2><div class="fio"></div><p class="quase" id="fimQuase"></p><p class="sub" id="fimTxt"></p><p class="sub mini" id="fimDica"></p>
+  <div><button id="btnDeNovo" data-t="fim.deNovo">TRY AGAIN</button><button id="btnChance" class="sec" style="display:none" data-t="fim.chance"></button></div></div>
+
+<div class="tela off" id="telaPausa"><img class="logo peq" loading="lazy" src="./assets/ui/logo-pequeno.webp" width="480" height="225" alt=""><div class="painel"><h2 data-t="pausa.tit">PAUSED</h2><div class="fio"></div>
+  <div class="abas" role="tablist"><button role="tab" data-aba="opcoes" aria-selected="true"><i class="ico i-engrenagem"></i><span data-t="pausa.opcoes"></span></button><button role="tab" data-aba="controles" aria-selected="false"><i class="ico i-caderno"></i><span data-t="pausa.controles"></span></button></div>
+  <div class="aba" data-aba-painel="opcoes">
+  <label><span><i class="ico i-olho"></i><span data-t="pausa.sens"></span></span> <input id="optSens" type="range" min="0.3" max="2.5" step="0.05"></label>
+  <label><span><i class="ico i-altofalante"></i><span data-t="pausa.vol"></span></span> <input id="optVol" type="range" min="0" max="1.5" step="0.05"></label>
+  <label class="chk"><input id="optRed" type="checkbox"> <span data-t="pausa.reduzir"></span></label>
+  <div class="idiomas" role="group" aria-label="Language"><button data-lang="en" lang="en">English</button><button data-lang="pt" lang="pt-BR">Português</button><button data-lang="es" lang="es">Español</button><button data-lang="ar" lang="ar" dir="rtl">العربية</button><button data-lang="hi" lang="hi">हिन्दी</button><button data-lang="ja" lang="ja">日本語</button></div></div>
+  <div class="aba off" data-aba-painel="controles"><div class="ctl" data-t="menu.ctlPausa"></div></div>
+  <div class="acoes"><button id="btnContinuar" data-t="pausa.continuar">RESUME</button><button id="btnSair" class="sec"><i class="ico i-porta"></i><span data-t="pausa.sair"></span></button></div></div></div>
+
+<div class="tela off" id="leitura"><div class="papel painel"><div id="lTit"></div><div id="lTxt"></div><div id="lRod"></div></div><p class="sub mini" data-t="ui.fechar"></p></div>
+
+<div class="tela off" id="caderno"><div class="painel papel caderno"><div id="cadAbas" class="abas"></div><div id="cadPag"></div></div><p class="sub mini"></p></div>
+
+<div class="tela off" id="anuncio"><div class="painel"><h2 data-t="anuncio.tit">AD</h2><div class="fio"></div><p class="sub" style="color:#2a1f16;text-shadow:none;text-align:center" data-t="anuncio.txt"></p></div></div>
+
+<div class="tela off" id="telaCreditos"><div class="painel papel"><h2 data-t="cred.tit">CREDITS</h2><div class="fio"></div><p id="credLipy" data-t="cred.lipy" style="text-align:center;color:#2a1f16;font-size:16px"></p><div id="credLista" style="display:none"></div><p style="text-align:center;margin:6px 0 0"><button id="btnLicencas" class="linkCred" style="color:#5a4a3a" data-t="cred.licencas">Licenses</button></p><div class="acoes"><button id="btnFecharCred" data-t="cred.fechar">CLOSE</button></div></div></div>
+
+<div class="tela off" id="telaPrevia"><p class="sub" id="prevTxt" style="font-size:20px;color:var(--osso)"></p><img class="slidePrevia" loading="lazy" src="./assets/slides/slide_previa.webp" alt=""><h1 class="off">ONE LAST CLOWN 2</h1><img class="logo" loading="lazy" src="./assets/ui/logo.webp" width="1200" height="562" alt="One Last Clown" style="margin-top:6px;width:min(360px,60vw)"><div class="num2">II</div><p class="quase" style="color:var(--osso)" data-t="prev.quem"></p><p class="sub mini" id="prevStats"></p><button id="btnPrevNovo" data-t="prev.novo">PLAY ANOTHER NIGHT</button></div>
+
+<script>
+// barra de carga REAL: soma os bytes que já chegaram (Resource Timing) contra o peso medido da fase do menu
+(() => { const ESPERADO = 3.1e6; const c = window.__carga = window.__carga || {}; c.bytes = 0; const fill = document.getElementById('barraFill'), bar = document.getElementById('barraCarga');
+  const pinta = () => { if (c.menuPronto) return; const p = Math.min(97, 100 * c.bytes / ESPERADO); fill.style.width = p.toFixed(1) + '%'; bar.setAttribute('aria-valuenow', Math.round(p)); };
+  const soma = (l) => { for (const e of l) c.bytes += e.encodedBodySize || e.transferSize || 0; pinta(); };
+  try { soma(performance.getEntriesByType('resource')); new PerformanceObserver((l) => soma(l.getEntries())).observe({ type: 'resource' }); } catch (e) {} })();
+</script>
+<script src="portal.js"></script>
+<script src="./src/ui-tema.js"></script>
+<script type="module" src="./src/boot.js"></script>
+<script type="module" src="./src/main.js"></script></body></html>
