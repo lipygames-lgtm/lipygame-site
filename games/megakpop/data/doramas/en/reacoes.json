@@ -1,0 +1,268 @@
+{
+  "rm": {
+    "positiva": {
+      "p1": "Haha, that was great, {apelido}! I like working with you.",
+      "p2": "Look at that... we're going to get along. I can feel it.",
+      "p3": "That's how you build a team. I'm keeping that in mind, okay?",
+      "p4": "Really? What a nice way to think. I was about to say the same!",
+      "p5": "Yes! I learned something from you today.",
+      "p6": "Nice one, {apelido}. Even the God of Destruction is impressed."
+    },
+    "neutra": {
+      "n1": "Hm, interesting... let me think about that for a second.",
+      "n2": "Oh, okay. We can go that way too.",
+      "n3": "I get your point. It's one way to go, right?",
+      "n4": "Interesting choice. Let's see where it leads.",
+      "n5": "Hm. I hadn't looked at it from that side.",
+      "n6": "Okay, okay. I trust you, let's go."
+    },
+    "negativa": {
+      "g1": "Ha, okay, I earned that one! Let's go again, no pressure.",
+      "g2": "It's fine, I make plenty of mistakes too. Let's keep going.",
+      "g3": "Hehe... well, at least it was fun.",
+      "g4": "Not quite what I expected, but I laugh at myself too.",
+      "g5": "Oops. It happens, we'll adjust along the way.",
+      "g6": "That was funny, come on! Nobody needs to know... except the whole crew."
+    },
+    "ociosa1": {
+      "o1": "Thinking hard, huh? You can go with your heart.",
+      "o2": "No rush, but the show won't wait forever, you know?",
+      "o3": "Hmm... I'd be like that too. Tough decision!",
+      "o4": "Breathe. The answer is usually already in there."
+    },
+    "ociosa2": {
+      "u1": "Still there? I've even done a stretch over here.",
+      "u2": "Look, I'm going to start counting the arena's crates...",
+      "u3": "Okay, choose whenever you want. I'll wait, by bicycle if I have to.",
+      "u4": "I'm going to end up writing a poem in my notebook while you think."
+    }
+  },
+  "jin": {
+    "positiva": {
+      "p1": "Fantastic! You have an artist's eye, almost as good as mine.",
+      "p2": "Applause, please! I knew you had talent.",
+      "p3": "That one was stage-worthy. And I know a thing or two about stages.",
+      "p4": "Love it! I'll tell it at dinner as a joke. A good joke, of course.",
+      "p5": "Perfect! I told you: the new crew is the best.",
+      "p6": "Wow. You can stay on the team, but the title of worldwide handsome stays with me."
+    },
+    "neutra": {
+      "n1": "Hm, bold... let me judge this with my critic face on.",
+      "n2": "Interesting! Six and a half out of ten, with potential.",
+      "n3": "I see. A different style, but respectable.",
+      "n4": "Ahem... okay. I'll pretend I had planned this all along.",
+      "n5": "Not the choice I'd make, but who am I to judge? Only a little.",
+      "n6": "Right, right. The audience awaits the next chapters!"
+    },
+    "negativa": {
+      "g1": "Oops! But it's fine, even a masterpiece starts as a draft.",
+      "g2": "Hahaha, that one goes into my joke collection, with love.",
+      "g3": "Almost! I've messed up in front of lots of people too. Survived, handsome as ever.",
+      "g4": "Hm. Let's pretend that was a comedy scene. Applause!",
+      "g5": "Easy now, things burn in the kitchen sometimes too. We scrape it off and go on.",
+      "g6": "That was funny! Stays between us... and about fifty technicians."
+    },
+    "ociosa1": {
+      "o1": "Thinking? I've had three brilliant ideas in the meantime.",
+      "o2": "The curtain's about to rise, you know! Roughly when my hair is ready.",
+      "o3": "Easy, easy. Even the tuna thinks before swimming.",
+      "o4": "Can I give you a tip? Choosing is the most beautiful part. Almost as beautiful as me."
+    },
+    "ociosa2": {
+      "u1": "Are you still there? I rehearsed a new joke and already forgot it.",
+      "u2": "I'll take the chance to strike a pose for posterity. Done, you can choose now.",
+      "u3": "If you take longer, I'll start humming. Nobody wants that. Or do they?",
+      "u4": "I'll wait. My patience is an actor's patience, it lasts to the end of the chapter."
+    }
+  },
+  "suga": {
+    "positiva": {
+      "p1": "...Nice.",
+      "p2": "Hm. I like it.",
+      "p3": "...Really? It worked.",
+      "p4": "Okay. You're good, {apelido}.",
+      "p5": "Yes. That was it.",
+      "p6": "...Hmpf. I won't even complain about that one."
+    },
+    "neutra": {
+      "n1": "...Okay.",
+      "n2": "Hm. Could work.",
+      "n3": "Okay. Go.",
+      "n4": "...A or B. You went with one of them.",
+      "n5": "Hm. Good enough.",
+      "n6": "Okay, okay. No pressure."
+    },
+    "negativa": {
+      "g1": "...Seriously?",
+      "g2": "Hm. That was a choice.",
+      "g3": "...Haha. Okay, that was good in a wrong way.",
+      "g4": "It's fine. It happens. We adjust.",
+      "g5": "It's not the end of the world. Breathe.",
+      "g6": "...I'll pretend I didn't see. Lie. I saw, but it's fine."
+    },
+    "ociosa1": {
+      "o1": "...This is taking a while.",
+      "o2": "No need for so much pressure. Just choose.",
+      "o3": "Hm. Did I fall asleep? No. Just waiting.",
+      "o4": "A or B. Don't overthink it."
+    },
+    "ociosa2": {
+      "u1": "...I'm going to lie down here for a bit. Tell me.",
+      "u2": "I've had time to go over a whole melody.",
+      "u3": "Okay. I'm still here. Unfortunately... or fortunately.",
+      "u4": "...You still haven't chosen? Really?"
+    }
+  },
+  "j-hope": {
+    "positiva": {
+      "p1": "Woohoo! That was amazing, {apelido}! Energy through the roof!",
+      "p2": "Yes, yes! This smile is not leaving my face!",
+      "p3": "What a wonderful choice! The day got ten times brighter!",
+      "p4": "I knew it! You have the gift of bringing hope to the crew!",
+      "p5": "Aaah, love it! Let's go, together, full power!",
+      "p6": "Give me that energy! Today we shine!"
+    },
+    "neutra": {
+      "n1": "Ooh, interesting! Let's see how it goes!",
+      "n2": "Hmm, okay! We can make that work, right?",
+      "n3": "Cool! One step at a time, all good!",
+      "n4": "Hm! Didn't expect that one... but let's go anyway!",
+      "n5": "Okay, okay! No panic, no drama, just rhythm!",
+      "n6": "Aaah, nice! I'm curious what comes next!"
+    },
+    "negativa": {
+      "g1": "Whoops! Hahaha, it's fine, we'll bounce back!",
+      "g2": "Oops! No problem, even a stumble can turn into a dance step!",
+      "g3": "Oh dear... well, at least it was fun, right?",
+      "g4": "Easy, easy! Breathe, we'll try again with more energy!",
+      "g5": "Hm, not that one! But I like your courage!",
+      "g6": "Uuuh! It's fine! What matters is laughing together!"
+    },
+    "ociosa1": {
+      "o1": "Thinking, huh? Come on, I'm all fired up here!",
+      "o2": "Hi, hi! I'm cheering for you over here, you know!",
+      "o3": "Think it through with care! No pressure, just a tiny bit of hurry!",
+      "o4": "Let me do a little dance meanwhile. Done!"
+    },
+    "ociosa2": {
+      "u1": "Still thinking? I've done my warm-up three times already, hahaha!",
+      "u2": "I've even started thinking about the next choreography steps!",
+      "u3": "Hellooo! Anybody there? I'm over here, bouncing with anticipation!",
+      "u4": "Okay, I'll count to ten... one, two, three... oops, lost count!"
+    }
+  },
+  "jimin": {
+    "positiva": {
+      "p1": "Aaah, so sweet! I'm getting emotional, seriously!",
+      "p2": "Thank you, {apelido}! It takes so little to make me happy, look.",
+      "p3": "Wow, you're so kind. My eyes disappeared from smiling so much.",
+      "p4": "I... I really liked that. Thank you for thinking of me!",
+      "p5": "Ah, I'm going to cry happy tears. Stop!",
+      "p6": "I'm really glad you're here today!"
+    },
+    "neutra": {
+      "n1": "Hmm... okay, got it! I think it'll work out.",
+      "n2": "Oh, okay! I'll try to keep up, all right?",
+      "n3": "Interesting... let me think about it carefully.",
+      "n4": "Okay! I trust you, even if I'm still a bit nervous.",
+      "n5": "Hm, I'm not sure... but let's try, right?",
+      "n6": "It's fine! We'll see how it goes."
+    },
+    "negativa": {
+      "g1": "Aah... okay! I make lots of mistakes too, don't worry.",
+      "g2": "Hehe, it's fine! I once even forgot my suitcase. I survived.",
+      "g3": "Oh... well, laughing helps. Let's laugh together!",
+      "g4": "Easy, it was nothing! I'm the first to trip around here.",
+      "g5": "Hmm, I'll take that as a joke. Promise!",
+      "g6": "Ugh, so nervous! But it's fine, it's fine!"
+    },
+    "ociosa1": {
+      "o1": "You're thinking a lot, huh? It's okay, I'll wait kindly.",
+      "o2": "Um... no need to rush, okay? Maybe just a little.",
+      "o3": "I get nervous waiting too, haha!",
+      "o4": "Take your time. I'll be here, watching the clock."
+    },
+    "ociosa2": {
+      "u1": "Still thinking? I've practiced my breathing twice already!",
+      "u2": "If I don't move, does time pass faster? Testing...",
+      "u3": "I'm getting sleepy here... just one minute with my eyes closed.",
+      "u4": "I promise not to laugh if you pick wrong. Only a little."
+    }
+  },
+  "v": {
+    "positiva": {
+      "p1": "What a beautiful choice. It matches the light right now.",
+      "p2": "Hm... that sounded like jazz. I like it, {apelido}.",
+      "p3": "Nice. The day got more colorful, you know?",
+      "p4": "You have a good eye. I'd take a photo right now.",
+      "p5": "Ahh, perfect. The right chord at the right time.",
+      "p6": "How cool! That was the nicest surprise of the day."
+    },
+    "neutra": {
+      "n1": "Hmm... interesting. Like a slightly off note that still fits.",
+      "n2": "Okay. Let's see what song this turns into.",
+      "n3": "I see. It's a path, and a path is always a path.",
+      "n4": "Hm, curious. I was going to think of something else, but it's fine.",
+      "n5": "Okay. No rush, no drama. Just the wind.",
+      "n6": "Let me look at it from a different angle. There, it's fine."
+    },
+    "negativa": {
+      "g1": "Oops. It happens, even the saxophone goes off-key sometimes.",
+      "g2": "Hahaha, that was unexpected. I like unexpected.",
+      "g3": "Hm. The photo came out blurry, but it has charm.",
+      "g4": "It's okay. Tomorrow the sun rises again, and so do we.",
+      "g5": "That was... different. I respect it.",
+      "g6": "Oh, it didn't work. But it became a good story."
+    },
+    "ociosa1": {
+      "o1": "Thinking a lot, huh? I've been watching the clouds meanwhile.",
+      "o2": "No rush. But the clock is a bit of a gossip, you know?",
+      "o3": "Ahh... I've counted six birds here. You can choose now.",
+      "o4": "Hm. Silence is music too. But that's enough."
+    },
+    "ociosa2": {
+      "u1": "I almost fell asleep with my eyes open. Talent.",
+      "u2": "If you take longer, I'll take a photo of your thinking face.",
+      "u3": "I'm making up a melody just for this wait. It's getting good.",
+      "u4": "Huh... Earth calling {apelido}? I'm here, just philosophizing."
+    }
+  },
+  "jung-kook": {
+    "positiva": {
+      "p1": "Nice! That one scored a point, {apelido}, I'm counting!",
+      "p2": "Wow, well played! I need to try harder to beat you.",
+      "p3": "Yes! Winning team, you and me!",
+      "p4": "Hahaha, I got outdone. Only this time, okay?",
+      "p5": "I like it! Now I want a rematch, but I like it.",
+      "p6": "Perfect! I was rooting for that answer."
+    },
+    "neutra": {
+      "n1": "Hmm... okay, I accept. But it can be better, you know?",
+      "n2": "Okay, safe move. I would've risked more.",
+      "n3": "Interesting. Let's see how it goes in the next round.",
+      "n4": "Okay. Technical tie. The game goes on.",
+      "n5": "Hm, didn't expect that. But it works, let's go.",
+      "n6": "Cool, cool. I'm keeping an eye on you."
+    },
+    "negativa": {
+      "g1": "Hahaha, I'm going to remember that one! Kidding, it's all good.",
+      "g2": "Whoa, so close! Rematch next time.",
+      "g3": "Oh, missed the target! But I miss too, don't worry.",
+      "g4": "Easy, easy, laughing is allowed. We try again.",
+      "g5": "Hm. Not the best, but fun. Half a point.",
+      "g6": "Oops! I'll pretend the camera was off."
+    },
+    "ociosa1": {
+      "o1": "Thinking a lot, huh? I already chose for you. Kidding!",
+      "o2": "Come on, come on! I'm not good at waiting, you know?",
+      "o3": "Hm... I've counted backwards to zero. Twice.",
+      "o4": "If this were a game, you'd have lost on time already!"
+    },
+    "ociosa2": {
+      "u1": "I'll practice some dance steps meanwhile. Tell me!",
+      "u2": "Still there? I gave up on beating you at patience.",
+      "u3": "I'm starting to get hungry. Keep an eye out, okay.",
+      "u4": "Okay, I'll go grab some water. When I'm back, you'll have chosen, right?"
+    }
+  }
+}

@@ -1,0 +1,513 @@
+{
+ "ui": {
+  "title": "MegaMatch",
+  "sub": "Which member are you most like?",
+  "intro": "Answer 8 quick questions and find your compatibility with each of the 7 members.",
+  "disclaimer": "Fun, not science: results are a fan game inspired by public fun facts about the members. Fiction and entertainment.",
+  "start": "Start",
+  "question": "Question {n}/{total}",
+  "seed_label": "Game code: {seed}",
+  "challenge_banner": "{from} challenged you! You will answer the same 8 questions.",
+  "challenge_banner_anon": "You received a challenge! Same 8 questions, no cheating.",
+  "result_title": "{nick} is {pct}% compatible with {name}!",
+  "result_sub": "This ARMY matches {name} the most.",
+  "ranking": "Compatibility with all 7",
+  "why": "Why you match",
+  "fun_label": "fun, not science",
+  "compare_btn": "Compare with a friend",
+  "compare_copied": "Link copied! Send it to a friend to take the same test.",
+  "compare_title": "You and {friend}",
+  "compare_same": "You both match {name} the most!",
+  "compare_diff": "You match {a} the most and she matches {b}.",
+  "compare_pct": "Compatibility between you: {pct}%",
+  "friend_default": "your friend",
+  "again": "Play again",
+  "share": "Share",
+  "to_hub": "Back to Hub",
+  "best_label": "Best compatibility: {pct}%",
+  "share_title": "MegaMatch: {nick} is {pct}% {name}",
+  "share_line": "Take the test and find which member you match!",
+  "stars": "+{n} ⭐ for playing",
+  "loading": "Loading questions...",
+  "error": "Could not load the game. Try again."
+ },
+ "q": {
+  "q01": {
+   "q": "Perfect weekend: what do you do?",
+   "o": [
+    "I wander a museum or gallery and come back full of ideas",
+    "I cook a feast and call everyone over",
+    "I dance until my legs beg for mercy",
+    "I stay home making a brand-new song"
+   ]
+  },
+  "q02": {
+   "q": "Which dish do you love most?",
+   "o": [
+    "A fancy pasta, like clams or aglio e olio",
+    "Super spicy chicken",
+    "A warm, sweet, crispy hotteok",
+    "A big burger with friends"
+   ]
+  },
+  "q03": {
+   "q": "Which pet fits you?",
+   "o": [
+    "A cuddly poodle",
+    "A super fluffy Pomeranian",
+    "A shih tzu who is family",
+    "Sugar gliders named after snacks"
+   ]
+  },
+  "q04": {
+   "q": "Dream day outdoors:",
+   "o": [
+    "Fishing on a boat, letting time drift by",
+    "Walking in a park or hiking a trail",
+    "Paddling a canoe on a lake",
+    "Cycling through a brand-new landscape"
+   ]
+  },
+  "q05": {
+   "q": "If you were an artist, you would create...",
+   "o": [
+    "Analog photos and a mysterious pen name",
+    "Paintings made slowly and calmly",
+    "A cute cartoon character",
+    "Honest lyrics and beats"
+   ]
+  },
+  "q06": {
+   "q": "What is your sense of humor?",
+   "o": [
+    "A terrible dad joke with a straight face",
+    "A funny disaster: I trip and laugh at myself",
+    "A silly gag with the pet as a scarf",
+    "I scream from fear and burst out laughing right after"
+   ]
+  },
+  "q07": {
+   "q": "Night in with friends:",
+   "o": [
+    "Video games until the early morning",
+    "Building Lego or a remote-control boat",
+    "Basketball and free throws, even in the rain",
+    "Karaoke until the voice is gone"
+   ]
+  },
+  "q08": {
+   "q": "What is your big dream?",
+   "o": [
+    "Being on the main stage of a huge festival",
+    "Becoming an actor and living other stories",
+    "Training so hard nobody believes the result",
+    "Truly helping people in need"
+   ]
+  },
+  "q09": {
+   "q": "On a trip, you would rather...",
+   "o": [
+    "Visit an art gallery",
+    "Perform on the street for passers-by",
+    "Cycle with no rush",
+    "Try local food and go fishing"
+   ]
+  },
+  "q10": {
+   "q": "When nerves hit, you...",
+   "o": [
+    "Face it and jump even when scared (bungee!)",
+    "Prepare until it works",
+    "Talk honestly with someone I trust",
+    "Crack a joke to lighten the mood"
+   ]
+  },
+  "q11": {
+   "q": "What plays on your playlist?",
+   "o": [
+    "Smooth jazz",
+    "Hip-hop with attitude",
+    "Pop and ballads to sing at the top of your lungs",
+    "Street beats to dance to"
+   ]
+  },
+  "q12": {
+   "q": "Which instrument would you play?",
+   "o": [
+    "Saxophone or trumpet",
+    "Acoustic guitar",
+    "Keyboard",
+    "None: my voice and my body"
+   ]
+  },
+  "q13": {
+   "q": "Which sport gets you excited?",
+   "o": [
+    "Tennis",
+    "Table tennis",
+    "Basketball",
+    "Cycling"
+   ]
+  },
+  "q14": {
+   "q": "What gift would you give ARMY?",
+   "o": [
+    "A song made at home, released for free",
+    "A donation in the name of my birthday",
+    "Hugs for hundreds of fans",
+    "A surprise song before a break"
+   ]
+  },
+  "q15": {
+   "q": "Backstage before a show, you...",
+   "o": [
+    "Rehearse the choreography once more",
+    "Review lyrics and beat",
+    "Make everyone laugh to relax",
+    "Take photos of the backstage"
+   ]
+  },
+  "q16": {
+   "q": "In the van, heading to the next stop:",
+   "o": [
+    "Plan where we will eat",
+    "Watch the window and note down ideas",
+    "Photograph the scenery and hum along",
+    "Start a lively karaoke"
+   ]
+  },
+  "q17": {
+   "q": "How do you learn something new?",
+   "o": [
+    "Binge-watching a subtitled series until I get it",
+    "Hands-on, failing until I get it",
+    "Watching someone I admire and learning from them",
+    "Studying deeply until I become an expert"
+   ]
+  },
+  "q18": {
+   "q": "Which color matches your heart?",
+   "o": [
+    "Purple, the last color of the rainbow",
+    "Pink, full of tenderness",
+    "Yellow, full of hope",
+    "Deep, calm indigo blue"
+   ]
+  },
+  "q19": {
+   "q": "On a variety show, you are...",
+   "o": [
+    "The one who wins and gives orders",
+    "The MVP of 30-second challenges",
+    "The one who loses a passport and laughs",
+    "The table tennis champion"
+   ]
+  },
+  "q20": {
+   "q": "Your way of saying thanks:",
+   "o": [
+    "Say fans are the reason to keep going",
+    "Thank everyone who waited patiently",
+    "A message for everyone to love and speak themselves",
+    "A lasting idea: to love and trust for a long time"
+   ]
+  },
+  "q21": {
+   "q": "Which \"break\" recharges you?",
+   "o": [
+    "A park, no rush",
+    "Fishing with a friend",
+    "Dancing alone",
+    "An exhibition and a coffee"
+   ]
+  },
+  "q22": {
+   "q": "Reality-show scene: you are at a mountain lake.",
+   "o": [
+    "I go fishing first thing",
+    "I take a canoe and go alone",
+    "I bring paints and paint on the terrace",
+    "I cook for everyone with a friend"
+   ]
+  },
+  "q23": {
+   "q": "How would you throw a birthday party?",
+   "o": [
+    "I cook for everybody",
+    "I use it to do something good",
+    "We sing and put on a little show",
+    "An open dance floor"
+   ]
+  },
+  "q24": {
+   "q": "Which talent would you love to have?",
+   "o": [
+    "Sing and dance at the same time",
+    "Compose and produce everything myself",
+    "Take photos and direct a music video",
+    "Make everyone laugh in seconds"
+   ]
+  },
+  "q25": {
+   "q": "Your ideal sidekick for concert day:",
+   "o": [
+    "A little star in the sky remembering someone dear",
+    "A little dog around my neck like a scarf",
+    "A critter named after a snack",
+    "An energetic little dog"
+   ]
+  },
+  "q26": {
+   "q": "On stage, what moves you most?",
+   "o": [
+    "The rush of opening a huge show",
+    "Dancing like it is the last time",
+    "The lyrics I wrote, sung by everyone",
+    "Getting into the character of the scene"
+   ]
+  },
+  "q27": {
+   "q": "Your musical learning vibe:",
+   "o": [
+    "I start on guitar and show it live",
+    "An online trumpet or sax lesson",
+    "I play keyboard right after waking up",
+    "I train my voice and rhythm every day"
+   ]
+  },
+  "q28": {
+   "q": "What is your ideal city?",
+   "o": [
+    "A seaside city with friendly people (like Busan)",
+    "A city of art and street dance",
+    "A big city famous for good food",
+    "A neighborhood with parks and galleries"
+   ]
+  },
+  "q29": {
+   "q": "You have 10 free minutes. What do you do?",
+   "o": [
+    "A quick video game match",
+    "Look at a painting or read a bit",
+    "Text a friend",
+    "Make a bit of music or edit a video"
+   ]
+  },
+  "q30": {
+   "q": "What is your relationship with English?",
+   "o": [
+    "I learned from series and movies",
+    "I get some and risk it, laughing at the mistakes",
+    "I learn from song lyrics",
+    "I practice hard when needed"
+   ]
+  },
+  "q31": {
+   "q": "In the ARMY world, you see yourself as...",
+   "o": [
+    "The one who spreads hope",
+    "The one who spreads purple (borahae!)",
+    "The one who sends flying kisses and hugs",
+    "The one who encourages self-love and speaking up"
+   ]
+  },
+  "q32": {
+   "q": "Which challenge do you accept?",
+   "o": [
+    "Heights! A bungee jump!",
+    "A tennis or mini-game tournament",
+    "Basketball or table tennis contest",
+    "A climbing marathon with friends"
+   ]
+  },
+  "q33": {
+   "q": "Which exhibition do you visit first?",
+   "o": [
+    "Modern Korean art",
+    "Classic photography",
+    "Drawings and characters",
+    "Instruments and recording studios"
+   ]
+  },
+  "q34": {
+   "q": "How do you handle a mistake?",
+   "o": [
+    "I think \"yesterday's me is still me\" and move on",
+    "I turn it into a reason to train harder",
+    "I laugh, learn, and thank those who helped",
+    "I write a song about it"
+   ]
+  },
+  "q35": {
+   "q": "You got a day off mid-week. Where to?",
+   "o": [
+    "To the sea, by boat",
+    "A quick trip with someone dear",
+    "A hike in the mountains",
+    "A museum or charming café"
+   ]
+  },
+  "q36": {
+   "q": "Your stage style:",
+   "o": [
+    "Charm and a wink",
+    "Clean, emotional dance",
+    "Strong rap, steady eyes",
+    "Live vocals that give you chills"
+   ]
+  },
+  "q37": {
+   "q": "Which nickname defines you?",
+   "o": [
+    "Golden: good at everything",
+    "Goddess of Destruction (clumsy but loved)",
+    "Worldwide Handsome",
+    "Sunshine, the one who brightens things"
+   ]
+  },
+  "q38": {
+   "q": "Which fan gift would make you happiest?",
+   "o": [
+    "A handmade painting",
+    "A basket of treats",
+    "A letter with song lyrics",
+    "A simple, sincere note"
+   ]
+  },
+  "q39": {
+   "q": "What kind of smile is yours?",
+   "o": [
+    "The one that closes the eyes",
+    "The sunny, contagious smile",
+    "The subtle one, worth a lot",
+    "The smile of someone who just found the perfect photo"
+   ]
+  },
+  "q40": {
+   "q": "What is your ideal workout routine?",
+   "o": [
+    "Cycle, run and work out with a friend",
+    "A lively dance rehearsal",
+    "Tennis and ball games",
+    "A few basketball shots"
+   ]
+  },
+  "q41": {
+   "q": "When daydreaming, you think of...",
+   "o": [
+    "A diary turned into an album",
+    "A music video with a terrace and a city skyline",
+    "A boat, a giant tuna and a song",
+    "A show for those who waited for me"
+   ]
+  },
+  "q42": {
+   "q": "Which phrase fits you?",
+   "o": [
+    "\"I'm your hope, you're my hope!\"",
+    "\"Purple means to love and trust for a long time.\"",
+    "\"Speak yourself.\"",
+    "\"It makes me laugh when I make others laugh.\""
+   ]
+  }
+ },
+ "reasons": {
+  "rm": {
+   "art": "You both love art: he visits museums and galleries wherever he is and became a collector after the Art Institute of Chicago.",
+   "nature": "You both find calm in nature: he finds peace exploring parks, and fans even coined the verb \"Namjooning\".",
+   "books": "You both learn your own way: he learned English watching Friends (his favorite is Chandler).",
+   "music": "You both feel music like a diary: he called the album Indigo \"the last file of my 20s\".",
+   "create": "You both give gifts from the heart: he released \"Bicycle\" for free to ARMY at FESTA 2021.",
+   "sport": "You both enjoy cycling: he does not drive but loves riding a bike, and even cycled in New Zealand with the members.",
+   "humor": "You both laugh at your own mishaps: he earned the nickname \"God of Destruction\" for his hilarious disasters.",
+   "kind": "You both believe in loving yourself and speaking up: at the UN, he asked everyone to \"speak yourself\".",
+   "travel": "You both are up for an adventure: he cycled with j-hope and Jimin in Queenstown, New Zealand.",
+   "friends": "You both share what you have: in In the SOOP 2, he shared the leftovers with Jin."
+  },
+  "jin": {
+   "cook": "You both love cooking for others: he created \"Eat Jin\" and cooked clam pasta, kimchi-jeon and more in In the SOOP.",
+   "fish": "You both know how to wait for the fish: he fishes in In the SOOP and even made \"Super Tuna\" as an excuse to go fishing.",
+   "humor": "You both love a dad joke: he is famous for them and says it makes him laugh when he makes others laugh.",
+   "game": "You both are gamers at heart: he has played MapleStory for years and goes all out in Mario Kart.",
+   "sport": "You both enjoy a racket sport: he started tennis because of Run BTS! and won both matches in ep. 131.",
+   "pet": "You both love little critters: his sugar gliders are named after fish cakes, like Odeng and Eomuk.",
+   "kind": "You both give real affection: the day after his discharge he hugged about 1,000 ARMYs.",
+   "art": "You both have an eye for characters: he designed RJ, the alpaca who gets cold fast, and created wootteo.",
+   "dream": "You both dream big: he wanted to be an actor, studied Film, and was scouted on the street on his way to college.",
+   "friends": "You both take care of loved ones: he made breakfast for RM and V in Run BTS! 45."
+  },
+  "suga": {
+   "music": "You both live for music: he is a rapper, songwriter and producer with 160+ credits.",
+   "create": "You both create from scratch: he released the mixtapes Agust D and D-2 and the album D-DAY.",
+   "fish": "You both relax by fishing: in 2019 he used his holiday to go fishing with Jin.",
+   "cook": "You both do well in the kitchen: he and Jung Kook showed off their cooking skills in In the SOOP.",
+   "pet": "You both are on team puppy: he has the poodle Holly, who once posed as a scarf in a video.",
+   "kind": "You both do good quietly: every March 9 he donates on his birthday and created the Min Yoongi Center.",
+   "friends": "You both value honest talk: on his talk show Suchwita he hosts guests for real conversations.",
+   "sport": "You both have a court soul: the name SUGA comes from the joke about \"shooting guard\", a basketball position.",
+   "humor": "You both have a quiet sense of humor: he joked that his dog Holly was a scarf.",
+   "dream": "You both learn new things fearlessly: he started learning guitar and played for fans in a VLIVE that hit 1 million viewers."
+  },
+  "j-hope": {
+   "dance": "You both live for dance: he comes from the street group Neuron and won a national dance contest in 2008.",
+   "brave": "You both face fear: terrified of heights, he bungee-jumped from a 63 m tower on Run BTS!.",
+   "music": "You both dream of the big stage: he was the first South Korean to headline the Lollapalooza Chicago main stage.",
+   "pet": "You both love dogs: his family's shih tzu Mickey was the first to get his call after the Grammy nomination.",
+   "friends": "You both enjoy adventures with friends: he built Lego and hiked with RM in In the SOOP.",
+   "kind": "You both are grateful: he said ARMY is the reason he can keep going.",
+   "create": "You both give gifts through music: he released \"on the street\" for ARMY before enlisting.",
+   "nature": "You both enjoy a hike: he climbed Mount Yonghwasan with RM in In the SOOP.",
+   "travel": "You both love stages around the world: he also headlined Lollapalooza Berlin in 2025.",
+   "art": "You both love characters: his dancing horse Mang comes from \"huimang\", meaning hope.",
+   "dream": "You both train with dedication: he took 6 years of classes at the Gwangju Music Academy."
+  },
+  "jimin": {
+   "dance": "You both dance with feeling: he debuted as vocalist and dancer and won Best Dance at the 2024 Asian Pop Music Awards.",
+   "dream": "You both chase the dream: he was the fastest BTS trainee, in just 6 months, and later the division's best recruit.",
+   "music": "You both really feel music: \"Like Crazy\" made him the first South Korean solo artist to top the Hot 100.",
+   "create": "You both turn feelings into music: \"Promise\" started as a scolding to himself and became comfort for ARMY.",
+   "friends": "You both value long friendships: he and V were born in the same year (1995) and made the song \"Friends\" together.",
+   "kind": "You both help those in need: he has donated to low-income students in Busan and to UNICEF.",
+   "travel": "You both love traveling with a friend: he and Jung Kook explore New York, Jeju and Sapporo in \"Are You Sure?!\".",
+   "game": "You both play late into the night: he and V stayed in the PC room until the early morning in In the SOOP 2.",
+   "sport": "You both like moving with friends: he practiced free throws in the rain with Jung Kook and V.",
+   "cook": "You both lend a hand in the kitchen: he helped Suga make dak-galbi in In the SOOP.",
+   "art": "You both have a cute side: he created Chimmy, a puppy in a yellow hoodie who plays the harmonica."
+  },
+  "v": {
+   "photo": "You both see beauty in photos: he signs as \"Vante\" and shot covers like \"Scenery\" and \"Winter Bear\".",
+   "art": "You both love art: he visited a gallery in Queenstown and painted in In the SOOP.",
+   "music": "You both have a jazz ear: he grew up listening to jazz, learned trumpet and started saxophone lessons early.",
+   "create": "You both create with soul: he wrote \"Scenery\" and directed the \"Winter Bear\" video.",
+   "kind": "You both feel in purple: he coined \"borahae\" (I purple you) at the 2016 Muster, purple being the last color of the rainbow.",
+   "pet": "You both keep a pet in your heart: he always remembers Yeontan fondly, \"even in the stars\".",
+   "sport": "You both have fun with sports: he was table tennis champion in Run BTS! 140 and played tennis in In the SOOP.",
+   "cook": "You both show love through food: he made hotteok for Jimin in In the SOOP 2.",
+   "friends": "You both are true friends: he says Jimin is someone he cannot live without.",
+   "brave": "You both dare: he did a solo busking show on the streets of Malta in Bon Voyage 3.",
+   "dream": "You both dream on many stages: he was the \"secret member\" before debut and acted in Hwarang.",
+   "nature": "You both love a lake at sunset: he canoed alone in In the SOOP."
+  },
+  "jung-kook": {
+   "dance": "You both dance for love: he went to train in Los Angeles at Movement Lifestyle in 2012.",
+   "music": "You both sing out loud: \"Seven\" debuted at No. 1 on the Hot 100 and the Global 200.",
+   "dream": "You both go after the dream: he auditioned for Superstar K3 and chose Big Hit after seeing RM.",
+   "create": "You both do it yourselves: \"Still With You\" was self-produced and released free on SoundCloud.",
+   "cook": "You both try your luck in the kitchen: he and Suga showed off cooking skills in In the SOOP.",
+   "travel": "You both love traveling with a friend: he travels with Jimin through New York, Jeju and Sapporo.",
+   "friends": "You both are Busan partners: he and Jimin are the \"Busanz\" and enlisted and were discharged together.",
+   "sport": "You both are up for a match: he played tennis with V and practiced free throws in the rain.",
+   "brave": "You both shine on big stages: he was the first Korean artist to sing an official World Cup anthem.",
+   "art": "You both enjoy painting: he painted with RM in In the SOOP."
+  }
+ },
+ "tagline": {
+  "rm": "Thoughtful, curious and in love with art, nature and ideas.",
+  "jin": "Affectionate, playful and full of good humor (and kitchen ideas).",
+  "suga": "Sincere, creative, with a quiet heart that does good.",
+  "j-hope": "Sunshine energy: dance, courage and hope for everyone.",
+  "jimin": "Sweet, dedicated and caring: dances with her heart and looks after loved ones.",
+  "v": "Artistic, dreamy, with a photographer's eye; purple in the heart.",
+  "jung-kook": "Talented and determined: sings, dances and goes after everything she wants."
+ }
+}

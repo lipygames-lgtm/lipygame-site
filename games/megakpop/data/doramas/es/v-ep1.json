@@ -1,0 +1,196 @@
+{
+ "titulo": "V · Ep.1 — Photo by Vante",
+ "logline": "{apelido} se vuelve asistente de fotografía de V, que quiere regalarle al equipo de la gira tarjetas con fotos tomadas por él. Un rollo casi perdido, una trompeta desafinada y la explicación más bonita sobre el color morado.",
+ "cenas": {
+  "s01": {
+   "cenario": "Pasillo de la arena, mañana",
+   "narracao": "Primer día de {apelido} como practicante de la gira, con una calcomanía de {membro_favorito} en el gafete. Hoy le toca acompañar a V. Lo encuentra en el pasillo con una cámara analógica antigua colgada del cuello, mirando por el lente una pila de cajas de equipo como si fuera un paisaje.",
+   "falas": [
+    "Hola. Llegaste justo a tiempo. La luz de esta ventana solo se ve así a las nueve."
+   ]
+  },
+  "s02": {
+   "cenario": "Pasillo de la arena",
+   "narracao": "Baja la cámara y explica el plan: quiere darle a cada persona del equipo una tarjeta con una foto tomada por él. Pero antes tiene que probar el rollo.",
+   "falas": [
+    "Necesito a alguien para la foto de prueba."
+   ],
+   "escolhas": [
+    {
+     "texto": "Aceptar ser la modelo de la prueba, con la pose más chistosa posible",
+     "consequencia": "Él se ríe tanto que la foto sale movida. Y perfecta."
+    },
+    {
+     "texto": "Sugerir fotografiar al equipo de iluminación en tu lugar",
+     "consequencia": "Buena idea; la aprueba y va para allá."
+    },
+    {
+     "texto": "Esconderte detrás de una caja diciendo que no sales bien en fotos",
+     "consequencia": "Fotografía la caja. Queda artística, pero solitaria."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Pasillo de la arena",
+   "narracao": "Clic. V se ríe y avanza el rollo con el pulgar. Ella recuerda que él dijo en una entrevista que, para él, todo vuelve a lo clásico.",
+   "falas": [
+    "¿Cuál es tu era favorita?",
+    "{era_favorita}.",
+    "Se vería preciosa en un rollo blanco y negro. Toda era se ve así, si la miras con cariño."
+   ]
+  },
+  "s03b": {
+   "cenario": "Torre de iluminación",
+   "narracao": "Los técnicos de iluminación dejan de trabajar y posan medio apenados. V los fotografía con calma, uno por uno. Cuenta que el nombre Vante viene de un fotógrafo que admira, Ante Badzim, y que se siente cerca de artistas de cualquier parte.",
+   "falas": [
+    "Estas personas también son artistas. Ellas hacen la luz."
+   ]
+  },
+  "s04": {
+   "cenario": "Sala de producción",
+   "narracao": "V recuerda que ya hizo esto antes: en una grabación de la era Persona, les regaló a las ARMY fotos tomadas por él, tarjetas “Photo by Vante” y vitamina C con la etiqueta “Vtamin”. Hoy quiere repetirlo para el equipo. Reparte las tareas.",
+   "falas": [
+    "¿Escribir los textos o ir por las vitaminas?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Escribir con él los textos de las tarjetas",
+     "consequencia": "Los dos descubren que piensan parecido."
+    },
+    {
+     "texto": "Ir por las vitaminas a la tienda de la esquina",
+     "consequencia": "Tarea cumplida, pero te pierdes la mejor parte."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Sala de producción",
+   "narracao": "Escriben juntos, tarjeta por tarjeta. Para cada persona del equipo, una frase cortita. Ella sugiere usar frases que recuerden canciones.",
+   "falas": [
+    "¿Y tu tarjeta? ¿Qué canción va contigo?",
+    "{musica_favorita}.",
+    "Entonces esa va en el texto de la tuya. Pero es secreto hasta el final del día."
+   ]
+  },
+  "s05b": {
+   "cenario": "Sala de producción",
+   "narracao": "Cuando regresa con las vitaminas, encuentra a V intentando tocar la trompeta, instrumento que aprendió para In the SOOP. Creció escuchando mucho jazz y estudió saxofón en la escuela. La trompeta, en cambio, sigue en etapa de negociación.",
+   "falas": [
+    "¡¿Qué es ese ruido de pato?!",
+    "Es jazz, hyung. Jazz experimental. ¿Verdad?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Aplaudir de pie el jazz experimental",
+     "consequencia": "V hace una reverencia exagerada."
+    },
+    {
+     "texto": "Taparte los oídos junto con Jin",
+     "consequencia": "V guarda la trompeta, ofendido de broma."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Almacén de iluminación, dos horas antes del show",
+   "narracao": "El rollo se atora dentro de la cámara. Todas las fotos del día están ahí. Si la tapa se abre con luz, se pierde todo.",
+   "falas": [
+    "No avanza. Si lo fuerzo, se rompe."
+   ],
+   "escolhas": [
+    {
+     "texto": "Llevar la cámara al almacén oscuro y abrirla a ciegas, con calma",
+     "consequencia": "Las fotos se salvan."
+    },
+    {
+     "texto": "Proponer hacer las tarjetas con fotos del celular",
+     "consequencia": "Práctico. Él acepta, medio triste."
+    },
+    {
+     "texto": "Abrir la tapa ahí mismo, con luz, 'para ver qué pasa'",
+     "consequencia": "Clic. El rollo ve la luz. V se queda callado un rato y luego solo dice: 'Está bien. Tomamos otras.'"
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Almacén oscuro",
+   "narracao": "En la oscuridad total, guiados solo por la voz, rebobinan el rollo. Cuando vuelve la luz, el rollo está a salvo. V sostiene el rollito como si fuera una joya.",
+   "falas": [
+    "Salvaste el día de todos los que salen en estas fotos."
+   ]
+  },
+  "s07b": {
+   "cenario": "Almacén de iluminación",
+   "narracao": "El rollo se pierde. V se queda callado un rato. Luego sonríe, despacio.",
+   "falas": [
+    "Está bien. Una foto perdida se vuelve un recuerdo guardado solo para nosotros. Tomamos otras."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutos antes de salir",
+   "narracao": "En el backstage, V muestra los bordes de las tarjetas: todos morados. Hace una pregunta como quien aplica un examen. Jimin, a su lado, ya sabe la respuesta y se aguanta para no soplarla.",
+   "falas": [
+    "¿Por qué morado?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“Porque el morado es el último color del arcoíris: confiar y amar por mucho tiempo. Tú lo inventaste en un MUSTER en 2016.”",
+     "consequencia": "Se queda en silencio, conmovido. Jimin aplaude."
+    },
+    {
+     "texto": "“Porque combina con todo”",
+     "consequencia": "Se ríe: no está mal."
+    },
+    {
+     "texto": "“¿Porque se acabó la tinta rosa?”",
+     "consequencia": "Jimin pierde la batalla contra la risa."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage durante el show",
+   "narracao": "Todo el estadio se pinta de morado. V mira al público y, por un segundo, parece recordar el día en que inventó una palabra sin saber que se iba a volver tan grande."
+  },
+  "f_melhor": {
+   "cenario": "Rampa de carga al aire libre, después del show",
+   "narracao": "Con todo el equipo reunido en la rampa, bajo el cielo, V reparte las tarjetas una por una. La última es la de ella: “Photo by Vante — {apelido}, de la familia.” Él mira hacia arriba, saluda a una estrellita que siempre saluda, y nadie pregunta nada. Todos saben que es un buen recuerdo.",
+   "falas": [
+    "Borahae, equipo. Borahae, {apelido}."
+   ],
+   "final": {
+    "titulo": "Photo by Vante: de la familia",
+    "resumo": "Recibe la tarjeta que la declara parte de la familia, bajo el cielo de la gira."
+   }
+  },
+  "f_bom": {
+   "cenario": "Sala de producción, noche",
+   "narracao": "V le da una tarjeta de borde morado con el espacio de la foto todavía vacío. Abajo, escrito a mano: “Photo by Vante. Reservado para la asistente n.º 1: la primera foto de la próxima ciudad es tuya.”",
+   "falas": [
+    "En la próxima ciudad, tú eliges la luz."
+   ],
+   "final": {
+    "titulo": "Asistente n.º 1",
+    "resumo": "Se vuelve la asistente oficial de fotografía de V."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Mural del equipo, después del show",
+   "narracao": "En el mural del equipo aparece una sola foto nueva, en blanco y negro: su mano sosteniendo una caja de tarjetas, sin rostro. Abajo, la etiqueta “Photo by Vante — asistente (a prueba)”.",
+   "final": {
+    "titulo": "Asistente (a prueba)",
+    "resumo": "Cumplió con el día; la amistad apenas está empezando."
+   }
+  },
+  "f_pior": {
+   "cenario": "Mural del equipo, final de la noche",
+   "narracao": "Un técnico de iluminación pasó el día fotografiando el backstage con el celular e imprime todo para el mural del equipo. En todas las fotos donde sale la practicante, está parpadeando. En todas. A V le encanta, se encarga de la curaduría y le pone nombre a la serie.",
+   "falas": [
+    "Exposición oficial: “La practicante que parpadea”. Es arte.",
+    "¡Es la mejor exposición de la gira!"
+   ],
+   "final": {
+    "titulo": "La practicante que parpadea",
+    "resumo": "Se vuelve tema de exposición. V jura que es su obra maestra."
+   }
+  }
+ }
+}

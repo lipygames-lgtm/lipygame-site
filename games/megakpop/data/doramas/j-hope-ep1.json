@@ -1,0 +1,520 @@
+{
+  "id": "j-hope-ep1",
+  "titulo": "j-hope · Ep.1 — Esperança lá no alto",
+  "protagonista": "j-hope",
+  "era_da_historia": "ARIRANG — Arirang World Tour (2026–2027)",
+  "logline": "{apelido} vai acompanhar o j-hope, a energia em pessoa. Só que hoje tem um inseto no camarim e uma plataforma alta demais no show, e o homem-sol tem medo dos dois.",
+  "variaveis": {
+    "apelido": "ARMY",
+    "membro_favorito": "BTS",
+    "era_favorita": "ARIRANG",
+    "musica_favorita": "Spring Day",
+    "aniversario_dia_mes": "13/06",
+    "amizade": 0
+  },
+  "regra_finais": "Ao chegar na cena-roteador, vai para o primeiro final cujo mínimo de amizade foi atingido.",
+  "inicio": "s01",
+  "cenas": [
+    {
+      "id": "s01",
+      "cenario": "Sala de ensaio da arena, manhã",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "Primeiro dia de {apelido} como estagiária da turnê, adesivo de {membro_favorito} no crachá. Hoje ela acompanha o j-hope. Ela nem precisa procurar: a voz dele chega antes, cumprimentando a equipe do mesmo jeito que abre os shows.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "I'm your hope, you're my hope, I'm j-hope! Bom dia, equipe! Bom dia, estagiária nova!"
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido",
+        "membro_favorito"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: sala de ensaio com espelhos; j-hope de agasalho, braços abertos para cima comemorando; técnicos rindo ao fundo; a fã de costas na porta, crachá à vista.",
+      "proximo": "s02"
+    },
+    {
+      "id": "s02",
+      "cenario": "Sala de ensaio",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Ele liga uma música e começa o aquecimento com a equipe toda numa roda. Aí olha direto para ela.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Estagiária também aquece! Vem!"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: j-hope em pose de dança de rua, apontando para a câmera com sorriso brincalhão; roda de técnicos meio sem jeito dançando ao fundo.",
+      "escolhas": [
+        {
+          "texto": "Entrar na roda mesmo sem saber dançar",
+          "vai_para": "s03a",
+          "amizade": 2,
+          "consequencia": "Ele vibra como se fosse um show lotado."
+        },
+        {
+          "texto": "Bater palmas no ritmo, de fora",
+          "vai_para": "s03b",
+          "amizade": 1,
+          "consequencia": "Ajuda no clima, mas ele continua chamando."
+        },
+        {
+          "texto": "Dizer que vai filmar em vez de dançar",
+          "vai_para": "s03b",
+          "amizade": 0,
+          "consequencia": "Ele faz um biquinho de decepção bem exagerado."
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cenario": "Sala de ensaio",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Ele ensina um passo básico de dança de rua, devagar, contando no dedo. Conta que começou num grupo underground chamado Neuron, depois de anos de aula, e que a rua é a raiz de tudo para ele.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Qual era você mais ama?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{era_favorita}."
+        },
+        {
+          "quem": "j-hope",
+          "texto": "Então agora você cria um passo em homenagem a ela!"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade",
+        "era_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: j-hope e a fã (de costas, reflexo no espelho) dançando; ele feliz contando nos dedos; reflexo dos dois no espelho com estrelinhas.",
+      "escolhas": [
+        {
+          "texto": "Criar um passo do zero, mesmo torto",
+          "vai_para": "s04",
+          "amizade": 1,
+          "consequencia": "Ele copia o passo dela e dá um nome: 'o passo da estagiária'."
+        },
+        {
+          "texto": "Copiar um passo famoso da era e pronto",
+          "vai_para": "s04",
+          "amizade": 0,
+          "consequencia": "Ele aplaude, mas queria ver o seu."
+        }
+      ]
+    },
+    {
+      "id": "s03b",
+      "cenario": "Sala de ensaio",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Jimin entra no meio do aquecimento e é puxado para a roda na hora. Os dois dançam juntos enquanto a equipe acompanha com palmas.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Aqui todo mundo dança. Até quem bate palma está dançando com as mãos!"
+        },
+        {
+          "quem": "Jimin",
+          "texto": "Ele fala isso pra todo mundo. Funciona."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: j-hope gargalhando e Jimin feliz dançando lado a lado; técnicos em roda batendo palmas; luz de manhã entrando pela janela alta.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s04",
+      "cenario": "Camarim do j-hope",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "surpreso"
+        }
+      ],
+      "narracao": "No camarim, um besouro pousa bem no meio do espelho. O j-hope congela. Ele já contou que tem medo de insetos, de altura e de barulho repentino. Agora está imóvel, segurando um pincel de maquiagem como se fosse uma espada.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Não. Se. Mexe."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio cômico: espelho de camarim com um besouro pequeno e fofo de cartoon no centro; j-hope surpreso, paralisado, empunhando um pincel de maquiagem como espada.",
+      "escolhas": [
+        {
+          "texto": "Pegar um copo e um papel e levar o besouro pra fora, com calma",
+          "vai_para": "s05a",
+          "amizade": 2,
+          "consequencia": "Missão cumprida sem susto nenhum."
+        },
+        {
+          "texto": "Gritar junto com ele",
+          "vai_para": "s05b",
+          "amizade": 0,
+          "consequencia": "O grito dela é o barulho repentino que faltava."
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cenario": "Camarim do j-hope",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "emocionado"
+        }
+      ],
+      "narracao": "O besouro é solto lá fora, sem um arranhão. j-hope solta o ar como quem acabou de terminar uma turnê.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Hoje você foi a minha esperança. E olha que esperança é o meu nome."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: j-hope emocionado com as mãos juntas em agradecimento; pela janela, o besouro voando para longe com um rastro de coraçõezinhos.",
+      "proximo": "s06"
+    },
+    {
+      "id": "s05b",
+      "cenario": "Camarim do j-hope",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "preocupado"
+        },
+        {
+          "nome": "RM",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "AAAAH! Os dois gritam ao mesmo tempo. O RM aparece na porta, vê a cena, pega o besouro com um copo com a maior calma do mundo e leva para fora. Pela primeira vez na história, nada quebra quando o RM encosta em alguma coisa.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Viu? Às vezes o Deus da Destruição também salva."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: RM tranquilo carregando um copo com um besouro dentro; j-hope preocupado escondido atrás de uma arara de roupas; a fã de costas também escondida.",
+      "proximo": "s06"
+    },
+    {
+      "id": "s06",
+      "cenario": "Embaixo do palco, área da plataforma",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "preocupado"
+        }
+      ],
+      "narracao": "A produção mostra a novidade do show: hoje o j-hope entra numa plataforma que sobe bem alto sobre a plateia. Ele olha para cima. Muito alto. Ele tem medo de altura.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano em contra-plongée: estrutura metálica de uma plataforma elevatória subindo até o teto; j-hope pequeno lá embaixo olhando para cima, preocupado; luzes de palco cruzando.",
+      "escolhas": [
+        {
+          "texto": "Lembrar que ele já pulou de bungee de uma torre de 63 m num Run BTS! de 2015, morrendo de medo",
+          "vai_para": "s07a",
+          "amizade": 2,
+          "consequencia": "Ele lembra que já venceu coisa maior."
+        },
+        {
+          "texto": "Sugerir que ele olhe pra ARMY, não pra baixo",
+          "vai_para": "s07b",
+          "amizade": 1,
+          "consequencia": "Bom conselho; ele decide testar."
+        },
+        {
+          "texto": "Dizer: 'Relaxa, nem é tão alto, uns 20 metros só'",
+          "vai_para": "s08",
+          "amizade": 0,
+          "consequencia": "Ele fica pálido em formato de cartoon e vai sozinho fazer o teste. Ela não vê como foi."
+        }
+      ]
+    },
+    {
+      "id": "s07a",
+      "cenario": "Embaixo do palco",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "confiante"
+        }
+      ],
+      "narracao": "j-hope ri e estufa o peito. Se já encarou 63 metros de bungee, uma plataforma é moleza. Ela lembra de uma entrevista em que ele disse que a ARMY é a razão de ele conseguir seguir em frente. Ele olha para as arquibancadas como se já estivessem cheias.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Lá de cima eu vou ver todo mundo. Vale o medo."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano americano: j-hope com mãos na cintura, expressão confiante, olhando para cima; sombra da plataforma atrás dele; brilho de esperança estilizado.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s07b",
+      "cenario": "Plataforma em teste",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "No teste, a plataforma sobe devagar. Ele segura firme na grade, respira e olha para as arquibancadas ainda vazias. Ela lembra que ele contou que o serviço militar o ensinou a achar felicidade nas coisas pequenas. Ele desce sorrindo.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Coisa pequena de hoje: eu não olhei pra baixo!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: j-hope sobre a plataforma a meia altura, segurando a grade, olhos fechados e expressão tranquila; arquibancadas vazias com cadeiras roxas ao fundo.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s08",
+      "cenario": "Coxia, 10 minutos antes de subir",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "V",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Antes de subir na plataforma, j-hope pede para ela escolher a primeira coisa que ele vai gritar lá de cima. V escuta tudo, se segurando para não dar palpite.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: coxia com luzes roxas; j-hope feliz pulando no lugar para aquecer; V brincalhão atrás dele com a mão na boca segurando a risada.",
+      "escolhas": [
+        {
+          "texto": "O bordão de sempre: “I'm your hope, you're my hope, I'm j-hope!”",
+          "vai_para": "s09",
+          "amizade": 2,
+          "consequencia": "Clássico é clássico. Ele aponta pra ela: perfeito."
+        },
+        {
+          "texto": "Um “Olá” bem animado na língua da cidade",
+          "vai_para": "s09",
+          "amizade": 1,
+          "consequencia": "Fofo. Ele treina a pronúncia três vezes."
+        },
+        {
+          "texto": "“CUIDADO, INSETO!”",
+          "vai_para": "s09",
+          "amizade": 0,
+          "consequencia": "V cai na gargalhada. j-hope finge que não ouviu."
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cenario": "Coxia durante o show",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "A plataforma sobe. Lá do alto, j-hope abre os braços sobre um mar de luz roxa. Se está com medo, ninguém consegue ver.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: j-hope no alto de uma plataforma sobre a plateia, braços abertos comemorando; ARMY Bombs roxas formando ondas lá embaixo; silhueta da fã na coxia no canto inferior.",
+      "musica": {
+        "youtube_id": "CuklIb9d3fI",
+        "titulo": "Permission to Dance (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 nº31"
+      },
+      "roteador": [
+        {
+          "se_amizade_minima": 7,
+          "vai_para": "f_melhor"
+        },
+        {
+          "se_amizade_minima": 5,
+          "vai_para": "f_bom"
+        },
+        {
+          "se_amizade_minima": 3,
+          "vai_para": "f_neutro"
+        },
+        {
+          "se_amizade_minima": 0,
+          "vai_para": "f_pior"
+        }
+      ]
+    },
+    {
+      "id": "f_melhor",
+      "cenario": "Sala de ensaio, depois do show",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "brincalhão"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "V",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Depois do show, a sala de ensaio vira festa. j-hope chama a estagiária para o centro da roda e apresenta: “a nova integrante da família”. Ela entrega um bilhetinho que escreveu durante o dia. Ele lê, e lembra das cartas que recebeu no serviço: a ARMY realmente coloca o coração nas cartas. Antes de ir, ele promete: no dia {aniversario_dia_mes}, tem coreografia especial de aniversário.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Família dança junto. Bem-vinda, {apelido}!"
+        }
+      ],
+      "variaveis_usadas": [
+        "aniversario_dia_mes",
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: os sete em roda numa sala de ensaio iluminada; j-hope no centro, emocionado, segurando um bilhete dobrado; os outros dançando em volta, cada um com sua expressão; confete roxo e amarelo.",
+      "final": {
+        "tipo": "melhor",
+        "titulo": "A roda da família",
+        "resumo": "Ela vira parte da família: lugar garantido na roda e coreografia de aniversário prometida."
+      }
+    },
+    {
+      "id": "f_bom",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "j-hope cola um adesivo do MANG, o cavalinho mascarado que ele desenhou, no crachá dela. MANG vem de “esperança” em coreano.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Agora você é oficialmente da equipe da esperança. Patrulha anti-inseto incluída."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: j-hope feliz colando um adesivo de cavalinho mascarado num crachá estendido para a câmera; corredor iluminado.",
+      "final": {
+        "tipo": "bom",
+        "titulo": "Patrulha da esperança",
+        "resumo": "Ela ganha a confiança do j-hope e o posto de protetora oficial contra insetos."
+      }
+    },
+    {
+      "id": "f_neutro",
+      "cenario": "Sala de ensaio vazia, depois do show",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Ela volta para buscar o rádio esquecido e encontra o j-hope sozinho, repetindo o passo do aquecimento da manhã. Ele aponta para o espaço ao lado dele no espelho. Uma música, só uma, e cada um vai para o seu lado.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Amanhã, aquecimento às nove. Não falta!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: sala de ensaio quase escura, só uma fileira de luzes acesa; j-hope feliz dançando diante do espelho; reflexo da silhueta da fã na porta.",
+      "final": {
+        "tipo": "neutro",
+        "titulo": "Aquecimento às nove",
+        "resumo": "Ela fez o trabalho; a amizade ainda está aquecendo."
+      }
+    },
+    {
+      "id": "f_pior",
+      "cenario": "Corredor dos camarins, fim da noite",
+      "personagens": [
+        {
+          "nome": "j-hope",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Na correria do fim do show, ela vê uma coisinha preta no ombro do j-hope e grita “INSETO!”. O corredor inteiro pula. Era um pedaço de confete. O j-hope ri tanto que precisa sentar no chão.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Foi o melhor susto da turnê!"
+        },
+        {
+          "quem": "j-hope",
+          "texto": "Agora você entende o meu sofrimento!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto cômico: corredor com técnicos pulando de susto, papéis voando; j-hope sentado no chão gargalhando; Jin gargalhando apontando para um confete preto no chão com lupa de cartoon.",
+      "final": {
+        "tipo": "pior",
+        "titulo": "Alarme de inseto oficial",
+        "resumo": "Ela vira o alarme mais sensível da turnê. O j-hope jura que nunca se sentiu tão compreendido."
+      }
+    }
+  ]
+}

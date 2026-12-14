@@ -1,0 +1,196 @@
+{
+ "titulo": "V · Ep.1 — Photo by Vante",
+ "logline": "{apelido} becomes V's photography assistant. He wants to give the tour crew cards with photos he took himself. A roll of film almost lost, an out-of-tune trumpet and the most beautiful explanation of the color purple.",
+ "cenas": {
+  "s01": {
+   "cenario": "Arena hallway, morning",
+   "narracao": "{apelido}'s first day as a tour intern, a {membro_favorito} sticker on her badge. Today she's with V. She finds him in the hallway with an old film camera around his neck, looking through the lens at a stack of equipment cases like it's a landscape.",
+   "falas": [
+    "Hi. You came at the right time. The light from this window only looks like this at nine."
+   ]
+  },
+  "s02": {
+   "cenario": "Arena hallway",
+   "narracao": "He lowers the camera and explains the plan: he wants to give everyone on the crew a card with a photo he took. But first he needs to test the film.",
+   "falas": [
+    "I need someone for a test shot."
+   ],
+   "escolhas": [
+    {
+     "texto": "Agree to be the test model, with the funniest pose possible",
+     "consequencia": "He laughs so hard the photo comes out blurry. And perfect."
+    },
+    {
+     "texto": "Suggest photographing the lighting crew instead",
+     "consequencia": "Good idea; he approves and heads over."
+    },
+    {
+     "texto": "Hide behind a case saying you don't look good in photos",
+     "consequencia": "He photographs the case. Very artsy, but lonely."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Arena hallway",
+   "narracao": "Click. V laughs and advances the film with his thumb. She remembers him once saying in an interview that, for him, everything comes back to the classics.",
+   "falas": [
+    "What's your favorite era?",
+    "{era_favorita}.",
+    "It would look gorgeous in black and white. Every era does, if you look at it with love."
+   ]
+  },
+  "s03b": {
+   "cenario": "Lighting tower",
+   "narracao": "The lighting techs stop working and pose a little awkwardly. V photographs them calmly, one by one. He tells her the name Vante came from a photographer he admires, Ante Badzim, and that he feels close to artists from anywhere.",
+   "falas": [
+    "These people are artists too. They make the light."
+   ]
+  },
+  "s04": {
+   "cenario": "Production room",
+   "narracao": "V remembers he's done this before: at a recording during the Persona era, he gave ARMYs photos he took, “Photo by Vante” cards and vitamin C with a “Vtamin” sticker. Today he wants to do it again for the crew. He splits up the tasks.",
+   "falas": [
+    "Write the captions or go get the vitamins?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Write the card captions with him",
+     "consequencia": "The two of them find out they think alike."
+    },
+    {
+     "texto": "Go get the vitamins from the corner store",
+     "consequencia": "Task done, but she misses the best part."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Production room",
+   "narracao": "They write together, card by card. A short line for each crew member. She suggests using lines that remind them of songs.",
+   "falas": [
+    "And your card? What song matches you?",
+    "{musica_favorita}.",
+    "Then that goes on your caption. But it's a secret until the end of the day."
+   ]
+  },
+  "s05b": {
+   "cenario": "Production room",
+   "narracao": "When she comes back with the vitamins, she finds V trying to play the trumpet, an instrument he learned for In the SOOP. He grew up listening to lots of jazz and studied saxophone in school. The trumpet, however, is still in negotiations.",
+   "falas": [
+    "What is that duck noise?!",
+    "It's jazz, hyung. Experimental jazz. Right?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Give the experimental jazz a standing ovation",
+     "consequencia": "V takes an over-the-top bow."
+    },
+    {
+     "texto": "Cover your ears along with Jin",
+     "consequencia": "V puts the trumpet away, jokingly offended."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Lighting storage room, two hours before the show",
+   "narracao": "The film jams inside the camera. All of the day's photos are on it. If the back opens in the light, everything's lost.",
+   "falas": [
+    "It won't advance. If I force it, it'll tear."
+   ],
+   "escolhas": [
+    {
+     "texto": "Take the camera to the dark storage room and open it in pitch black, calmly",
+     "consequencia": "The photos are saved."
+    },
+    {
+     "texto": "Suggest making the cards with phone photos",
+     "consequencia": "Practical. He agrees, a little sad."
+    },
+    {
+     "texto": "Open the back right there, in the light, 'to see what's going on'",
+     "consequencia": "Click. The film sees the light. V goes quiet for a while and then just says: 'It's okay. We'll take new ones.'"
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Dark storage room",
+   "narracao": "In total darkness, guided only by their voices, they rewind the film. When the lights come back on, the roll is safe. V holds the little roll like it's a jewel.",
+   "falas": [
+    "You saved the day for everyone in these photos."
+   ]
+  },
+  "s07b": {
+   "cenario": "Lighting storage room",
+   "narracao": "The film is lost. V stays quiet for a while. Then he smiles, slowly.",
+   "falas": [
+    "It's okay. A lost photo becomes a memory kept just for us. We'll take new ones."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutes to showtime",
+   "narracao": "Backstage, V shows her the card borders: all purple. He asks a question like he's giving a test. Jimin, next to him, already knows the answer and is trying hard not to whisper it.",
+   "falas": [
+    "Why purple?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“Because purple is the last color of the rainbow: trusting and loving each other for a long time. You came up with it at a MUSTER in 2016.”",
+     "consequencia": "He goes quiet, moved. Jimin applauds."
+    },
+    {
+     "texto": "“Because it goes with everything”",
+     "consequencia": "He laughs: she's not wrong."
+    },
+    {
+     "texto": "“Because the pink ink ran out?”",
+     "consequencia": "Jimin loses the battle against laughing."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage during the show",
+   "narracao": "The whole stadium turns purple. V looks out at the crowd and, for a second, seems to remember the day he made up a word without knowing it would become so big."
+  },
+  "f_melhor": {
+   "cenario": "Outdoor loading ramp, after the show",
+   "narracao": "With the whole crew gathered on the ramp under the sky, V hands out the cards one by one. The last one is hers: “Photo by Vante — {apelido}, family.” He looks up, waves at a little star he always waves at, and nobody asks anything. Everyone knows it's a good memory.",
+   "falas": [
+    "Borahae, crew. Borahae, {apelido}."
+   ],
+   "final": {
+    "titulo": "Photo by Vante: family",
+    "resumo": "She gets the card that makes her part of the family, under the tour sky."
+   }
+  },
+  "f_bom": {
+   "cenario": "Production room, night",
+   "narracao": "V hands her a purple-bordered card with the photo space still empty. Below, handwritten: “Photo by Vante. Reserved for assistant #1: the first photo in the next city is yours.”",
+   "falas": [
+    "In the next city, you pick the light."
+   ],
+   "final": {
+    "titulo": "Assistant #1",
+    "resumo": "She becomes V's official photography assistant."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Crew bulletin board, after the show",
+   "narracao": "A single new photo shows up on the crew bulletin board, in black and white: her hand holding a box of cards, no face. Underneath, the label “Photo by Vante — assistant (on trial).”",
+   "final": {
+    "titulo": "Assistant (on trial)",
+    "resumo": "She got through the day; the friendship is just beginning."
+   }
+  },
+  "f_pior": {
+   "cenario": "Crew bulletin board, late night",
+   "narracao": "A lighting tech spent the day taking backstage photos on his phone and prints them all for the crew bulletin board. In every single photo the intern is in, she's blinking. Every one. V loves it, takes over as curator and names the series.",
+   "falas": [
+    "Official exhibition: “The Blinking Intern.” It's art.",
+    "Best exhibition of the tour!"
+   ],
+   "final": {
+    "titulo": "The Blinking Intern",
+    "resumo": "She becomes the subject of an exhibition. V swears it's his masterpiece."
+   }
+  }
+ }
+}

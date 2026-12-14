@@ -1,0 +1,207 @@
+{
+ "titulo": "Jin · Ep.1 — Tuna yang Hampir Kempes",
+ "logline": "{apelido} ditugasin bantuin Jin, si paling tua, nyiapin kejutan buat ARMY. Ada dad joke, tuna tiup raksasa, dan bocor di saat paling nggak tepat.",
+ "cenas": {
+  "s01": {
+   "cenario": "Dapur katering arena, pagi",
+   "narracao": "Hari pertama {apelido} di kru tur, lengkap dengan ID card berstiker {membro_favorito}. Misinya: nemenin Jin. Dia nemuin Jin pakai celemek, lagi ngaduk panci ramyeon gede buat kru teknis.",
+   "falas": [
+    "Pagi! Sini mendekat. Iya, Worldwide Handsome juga bisa masak.",
+    "Cobain nih. Hati-hati, panas."
+   ]
+  },
+  "s02": {
+   "cenario": "Dapur katering",
+   "narracao": "Sambil nyiapin makanan, Jin berdeham dan pasang muka yang terlalu serius buat dipercaya.",
+   "falas": [
+    "Pertanyaan: kalau sashimi digabung sama bebek, jadinya apa?",
+    "TORNADO! Soalnya dalam bahasa Korea, hoe itu sashimi, ori itu bebek, dan hoeori itu tornado!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Ketawa beneran sampai sakit perut",
+     "consequencia": "Dia berseri-seri: penonton berhasil ditaklukkan."
+    },
+    {
+     "texto": "Senyum tipis yang sopan",
+     "consequencia": "Dia sadar leluconnya nggak masuk 100%."
+    },
+    {
+     "texto": "Jawab serius: 'Secara teknis jadinya bebek mentah'",
+     "consequencia": "Dia megang dada, tersinggung berat."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Dapur katering",
+   "narracao": "Jin ketawain leluconnya sendiri lebih keras dari dia. Dia jelasin itu sengaja: yang paling bikin dia ketawa itu lihat orang lain ketawa.",
+   "falas": [
+    "Kamu penonton yang luar biasa. Ulang tahunmu kapan?",
+    "{aniversario_dia_mes}.",
+    "Dicatat. Hari itu ada menu spesial di katering. Perintah yang paling tua."
+   ]
+  },
+  "s03b": {
+   "cenario": "Lorong katering",
+   "narracao": "Hening. SUGA lewat di belakang mereka bawa sepiring ramyeon, denger ujung leluconnya, ekspresinya nggak berubah sama sekali, terus lanjut jalan.",
+   "falas": [
+    "Dia ketawa dalam hati. Aku tahu. Kami pernah mancing bareng, aku bisa baca diamnya.",
+    "Nggak apa-apa. Sebelum hari ini selesai, aku bakal bikin kamu ketawa."
+   ]
+  },
+  "s04": {
+   "cenario": "Gudang properti panggung",
+   "narracao": "Jin ngebongkar rencana rahasia hari ini. Waktu tur Wings, dia suka nyiapin “event hati” buat ARMY, dan hari ini dia pengin ngulang ide itu: di tengah konser, tuna tiup raksasa bakal muncul di layar backstage buat joget “Super Tuna”, lagu yang dia bikin sebagai alasan buat mancing bareng produser, dalam sekitar lima menit, di atas kapal.",
+   "falas": [
+    "Aku butuh asisten. Pilih tugasmu."
+   ],
+   "escolhas": [
+    {
+     "texto": "Latihan joget “Super Tuna” bareng dia",
+     "consequencia": "Dia jadi guru dance paling semangat sedunia."
+    },
+    {
+     "texto": "Urus logistik tuna: angin, lakban, dan transport",
+     "consequencia": "Dia dapat kerjaan berat, Jin dapat bagian serunya."
+    },
+    {
+     "texto": "Cuma nyicipin ramyeon sambil nyemangatin dari jauh",
+     "consequencia": "Dia makan enak banget. Jin latihan dan niup semuanya sendirian."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "Jin ngajarin gerakannya di lorong, tangan dikibas-kibas kayak sirip. j-hope lewat, berhenti, ngamatin dua detik, terus ikut latihan tanpa diminta.",
+   "falas": [
+    "Ada yang nari dan nggak ada yang ngajak aku?",
+    "Murid baru, guru tamu. Disetujui."
+   ]
+  },
+  "s05b": {
+   "cenario": "Gudang properti, AC paling dingin",
+   "narracao": "Gudangnya dingin banget. Jin ngilang semenit dan balik pakai jaket puffer gede banget.",
+   "falas": [
+    "Hari ini aku RJ. Tahu nggak dia selalu pakai parka karena gampang kedinginan? Aku yang gambar, jadi aku yang tahu.",
+    "Sekarang: gimana caranya kita niup tuna ini?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Pakai pompa angin, yang rapi",
+     "consequencia": "Sepuluh menit, tunanya udah berdiri tegak."
+    },
+    {
+     "texto": "Coba tiup pakai mulut biar cepat",
+     "consequencia": "Dia pusing kayak di kartun; Jin nyelesaiin pakai pompa sambil ketawa."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Gudang properti, sejam sebelum konser",
+   "narracao": "PFFFFSSSS. Tunanya kempes pelan-pelan, kayak helaan napas sedih. Di sebelahnya, RM megang gunting yang dia ambil cuma buat buka kardus.",
+   "falas": [
+    "Aku... nyentuh. Cuma nyentuh.",
+    "Dewa Kehancuran nyerang tunaku! Pas hari event!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Cari bocornya dan tambal pakai lakban, tenang, terus tiup lagi",
+     "consequencia": "Kerja tim: tunanya hidup lagi."
+    },
+    {
+     "texto": "Usulin plan B: hati dari kertas buatan kru",
+     "consequencia": "Bukan tuna, tapi ada hatinya."
+    },
+    {
+     "texto": "Bilang keras-keras: 'Ini salah RM!'",
+     "consequencia": "Bener sih, tapi RM jadi sedih banget sampai nggak ada yang ketawa."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Gudang properti",
+   "narracao": "Lakban perak, sedikit angin, dan tunanya berdiri lagi dengan megah. RM tepuk tangan dari jauh, tanpa nyentuh apa pun.",
+   "falas": [
+    "Worldwide Handsome dan worldwide tukang tambal! Tim apa ini!",
+    "Aku di sisi ruangan sini aja ya, demi keamanan."
+   ]
+  },
+  "s07b": {
+   "cenario": "Ruang produksi",
+   "narracao": "Kru ngegunting hati dari kertas sambil duduk melingkar. Jin cerita “The Astronaut” dibikin penuh rasa terima kasih dan sayang buat ARMY, dan tiap event hati juga begitu: cara buat bilang makasih.",
+   "falas": [
+    "Tunanya itu lelucon. Hatinya yang penting. Tapi tunanya keren banget sih."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 menit sebelum naik",
+   "narracao": "Di backstage, Jin nanya ke si anak magang gimana cara nutup ment-nya malam ini. Jung Kook di sebelahnya udah pasang muka siap menderita denger jawabannya.",
+   "falas": [
+    "Lelucon atau nggak? Tentuin nasibku."
+   ],
+   "escolhas": [
+    {
+     "texto": "Biarin dia cerita lelucon tornado dan janji megangin papan bertulisan 'KETAWA'",
+     "consequencia": "Dia terharu: akhirnya ada yang ngerti misinya."
+    },
+    {
+     "texto": "Usulin lelucon buatanmu sendiri, dadakan",
+     "consequencia": "Dia ketawa sopan dan janji bakal nyempurnain leluconmu."
+    },
+    {
+     "texto": "Saranin malam ini dia nggak usah ngelucu sama sekali",
+     "consequencia": "Jin pura-pura pingsan ke pelukan nggak ada siapa-siapa."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage saat konser",
+   "narracao": "Seluruh stadion nyanyi bareng. Pas momen kejutan, layar nunjukin apa yang udah disiapin kru, dan ARMY ngebales dengan lautan cahaya ungu."
+  },
+  "f_melhor": {
+   "cenario": "Katering, setelah konser",
+   "narracao": "Jin ngumpulin bertujuh dan kru di sekeliling panci ramyeon tengah malam. Sebelum nyendokin, dia ngetuk panci pakai sendok sayur dan ngumumin: mulai sekarang, {apelido} punya kursi tetap di meja keluarga. Piring pertama buat dia.",
+   "falas": [
+    "Aturan yang paling tua: yang nyelamatin event-ku makan duluan."
+   ],
+   "final": {
+    "titulo": "Kursi Tetap di Meja",
+    "resumo": "Dia jadi keluarga: tempat dijamin di meja dan di hati kru."
+   }
+  },
+  "f_bom": {
+   "cenario": "Pintu keluar katering",
+   "narracao": "Jin ngasih dia ID card tambahan, bikinan tangan pakai pulpen pink: “Asisten Resmi Lelucon”.",
+   "falas": [
+    "Besok aku tes tiga lelucon baru ke kamu. Siapin hatimu."
+   ],
+   "final": {
+    "titulo": "Asisten Resmi Lelucon",
+    "resumo": "Dia jadi kelinci percobaan favorit lelucon Jin."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Katering, keesokan harinya",
+   "narracao": "Pas sarapan besoknya, Jin muncul bawa buku catatan kecil dan ngetes lelucon baru di antrean katering. Waktu dia ketawa, Jin nyatet sesuatu terus lanjut jalan. Nggak ada yang tahu dia nulis apa.",
+   "falas": [
+    "Riset lapangan. Makasih atas kerja samanya."
+   ],
+   "final": {
+    "titulo": "Riset Lapangan",
+    "resumo": "Tugas harinya beres; pertemanannya masih lagi hangat-hangatnya."
+   }
+  },
+  "f_pior": {
+   "cenario": "Lorong servis, saat penutupan",
+   "narracao": "Di pojok gudang masih ada kostum tuna, cadangan dari rencana awal. Di tengah kesibukan akhir konser, ada yang harus bawa kostum itu ke truk, dan dia mutusin lebih cepat kalau dipakai. Kamera backstage ngerekam tuna raksasa jalan sendirian di lorong.",
+   "falas": [
+    "TUNANYA PUNYA KAKI!",
+    "Aku takut banyak hal, tapi yang ini paling takut!"
+   ],
+   "final": {
+    "titulo": "Anak Magang Tuna",
+    "resumo": "Dia jadi meme internal kru, tapi Jin sumpah itu momen terbaik hari itu."
+   }
+  }
+ }
+}

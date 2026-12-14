@@ -1,0 +1,207 @@
+{
+ "titulo": "Jin · Ep.1 — The Tuna That Almost Deflated",
+ "logline": "{apelido} is assigned to help Jin, the eldest, set up a surprise for ARMY. There are dad jokes, a giant inflatable tuna and a puncture at the worst possible moment.",
+ "cenas": {
+  "s01": {
+   "cenario": "Arena catering kitchen, morning",
+   "narracao": "{apelido}'s first day on the tour crew, badge with a {membro_favorito} sticker and all. The mission: shadow Jin. She finds him in an apron, stirring a huge pot of ramyeon for the tech crew.",
+   "falas": [
+    "Good morning! Come closer. Yes, Worldwide Handsome cooks too.",
+    "Try this. Careful, it's hot."
+   ]
+  },
+  "s02": {
+   "cenario": "Catering kitchen",
+   "narracao": "While serving, Jin clears his throat and makes a face way too serious to be real.",
+   "falas": [
+    "Question: what do you get when you mix sashimi and a duck?",
+    "A TORNADO! Because in Korean, hoe is sashimi, ori is duck, and hoeori is tornado!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Laugh for real, the kind that makes your stomach hurt",
+     "consequencia": "He's beaming: audience won over."
+    },
+    {
+     "texto": "Give a polite little smile",
+     "consequencia": "He can tell the joke didn't fully land."
+    },
+    {
+     "texto": "Reply with a straight face: 'Technically, that'd be raw duck'",
+     "consequencia": "He clutches his chest, deeply offended."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Catering kitchen",
+   "narracao": "Jin laughs at his own joke louder than she does. He explains he does it on purpose: what makes him laugh most is watching other people laugh.",
+   "falas": [
+    "You're a great audience. When's your birthday?",
+    "{aniversario_dia_mes}.",
+    "Noted. That day there's a special meal at catering. Orders from the eldest."
+   ]
+  },
+  "s03b": {
+   "cenario": "Catering hallway",
+   "narracao": "Silence. SUGA walks behind them with a bowl of ramyeon, hears the punchline, doesn't change his expression and keeps walking.",
+   "falas": [
+    "He laughed on the inside. I know him. We've gone fishing together, I can read that silence.",
+    "It's fine. I'll make you laugh by the end of the day."
+   ]
+  },
+  "s04": {
+   "cenario": "Set storage room",
+   "narracao": "Jin reveals the day's secret plan. On the Wings tour he used to put together “heart events” for ARMY, and today he wants to do it again: mid-show, a giant inflatable tuna will show up on the backstage screen for the “Super Tuna” dance, the song he made as an excuse to go fishing with the producer, in about five minutes, on a boat.",
+   "falas": [
+    "I need a helper. Pick your job."
+   ],
+   "escolhas": [
+    {
+     "texto": "Practice the “Super Tuna” dance with him",
+     "consequencia": "He turns into the most hyped dance teacher in the world."
+    },
+    {
+     "texto": "Handle the tuna logistics: air, tape and transport",
+     "consequencia": "She gets the heavy lifting and he gets the fun part."
+    },
+    {
+     "texto": "Just taste the ramyeon and cheer from afar",
+     "consequencia": "She eats very well. Jin practices and inflates everything alone."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Dressing room hallway",
+   "narracao": "Jin teaches the steps in the hallway, arms flapping like fins. j-hope walks by, stops, watches for two seconds and joins the practice without anyone asking.",
+   "falas": [
+    "There's dancing going on and nobody called me?",
+    "New student, guest teacher. Approved."
+   ]
+  },
+  "s05b": {
+   "cenario": "Set storage room, AC on full blast",
+   "narracao": "The storage room is freezing. Jin disappears for a minute and comes back in a giant puffer jacket.",
+   "falas": [
+    "Today I'm RJ. Did you know he lives in a parka because he gets cold easily? I designed him, I would know.",
+    "Now: how do we blow up this tuna?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Use the air pump, methodically",
+     "consequencia": "In ten minutes the tuna is standing tall."
+    },
+    {
+     "texto": "Try blowing it up by mouth to save time",
+     "consequencia": "She gets cartoon-dizzy; Jin finishes with the pump, laughing."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Set storage room, one hour before the show",
+   "narracao": "PFFFFSSSS. The tuna slowly deflates, like a sad sigh. Next to it, RM is holding a pair of scissors he only picked up to open a box.",
+   "falas": [
+    "I... touched it. I only touched it.",
+    "The God of Destruction strikes my tuna! On event day!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Find the hole and patch it with tape, patience and air",
+     "consequencia": "Teamwork: the tuna comes back to life."
+    },
+    {
+     "texto": "Pitch a plan B: paper hearts made by the crew",
+     "consequencia": "It's not the tuna, but it has heart."
+    },
+    {
+     "texto": "Say out loud: 'It's RM's fault!'",
+     "consequencia": "True, but RM gets so sad that nobody laughs."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Set storage room",
+   "narracao": "Silver tape, a little air, and the tuna rises again, majestic. RM applauds from a distance, without touching anything.",
+   "falas": [
+    "Worldwide Handsome and worldwide patch job! What a team!",
+    "I'll stay on this side of the room, for safety."
+   ]
+  },
+  "s07b": {
+   "cenario": "Production room",
+   "narracao": "The crew sits in a circle cutting out paper hearts. Jin tells them “The Astronaut” was made full of gratitude and love for ARMY, and that every heart event is the same thing: a way of saying thank you.",
+   "falas": [
+    "The tuna was the joke. The heart is what matters. But the tuna was really good."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutes to showtime",
+   "narracao": "Backstage, Jin asks the intern how he should end his speech tonight. Jung Kook, next to him, already looks like he's going to suffer over the answer.",
+   "falas": [
+    "Joke or no joke? Decide my fate."
+   ],
+   "escolhas": [
+    {
+     "texto": "Let him tell the tornado one and promise to hold up a sign that says 'LAUGH'",
+     "consequencia": "He's moved: someone finally understood the assignment."
+    },
+    {
+     "texto": "Suggest a joke of your own, made up on the spot",
+     "consequencia": "He laughs to be polite and promises to improve your joke."
+    },
+    {
+     "texto": "Suggest he skips jokes entirely tonight",
+     "consequencia": "Jin pretends to faint into nobody's arms."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage during the show",
+   "narracao": "The whole stadium sings along. When the surprise moment comes, the screen shows what the crew prepared, and ARMY answers with a sea of purple light."
+  },
+  "f_melhor": {
+   "cenario": "Catering, after the show",
+   "narracao": "Jin gathers all seven and the crew around the late-night ramyeon pot. Before serving, he taps the ladle on the pot and announces: from now on, {apelido} has a permanent seat at the family table. The first bowl is hers.",
+   "falas": [
+    "Eldest's rule: whoever saves my event eats first."
+   ],
+   "final": {
+    "titulo": "A seat at the table",
+    "resumo": "She becomes family: a guaranteed seat at the table and a place in the crew's heart."
+   }
+  },
+  "f_bom": {
+   "cenario": "Catering exit",
+   "narracao": "Jin hands her an extra badge, handmade in pink pen: “Official Joke Assistant.”",
+   "falas": [
+    "Tomorrow I'm testing three new jokes on you. Prepare your heart."
+   ],
+   "final": {
+    "titulo": "Official Joke Assistant",
+    "resumo": "She becomes Jin's favorite test audience for his jokes."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Catering, the next day",
+   "narracao": "At breakfast the next morning, Jin shows up with a little notebook and tests a new joke on the catering line. When she laughs, he writes something down and keeps walking. Nobody knows what he wrote.",
+   "falas": [
+    "Field research. Thank you for your cooperation."
+   ],
+   "final": {
+    "titulo": "Field research",
+    "resumo": "She got through the day; the friendship is still heating up."
+   }
+  },
+  "f_pior": {
+   "cenario": "Service hallway, during load-out",
+   "narracao": "In the back of the storage room there was still a tuna costume, the backup from the original plan. In the end-of-show rush, someone has to take it to the truck, and she decides wearing it is faster. The backstage camera films a giant tuna walking down the hallway by itself.",
+   "falas": [
+    "THE TUNA HAS LEGS!",
+    "I'm scared of a lot of things, but this scares me the most!"
+   ],
+   "final": {
+    "titulo": "The tuna intern",
+    "resumo": "She becomes the crew's inside meme, but Jin swears it was the best moment of the day."
+   }
+  }
+ }
+}

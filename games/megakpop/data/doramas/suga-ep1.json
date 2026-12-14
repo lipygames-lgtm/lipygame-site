@@ -1,0 +1,501 @@
+{
+  "id": "suga-ep1",
+  "titulo": "SUGA · Ep.1 — O estúdio do silêncio",
+  "protagonista": "SUGA",
+  "era_da_historia": "ARIRANG — Arirang World Tour (2026–2027)",
+  "logline": "{apelido} é designada para o estúdio improvisado onde o SUGA ajusta os sons do show. Ele quase não fala, e ela precisa aprender a ouvir o que não é dito. Cuidado com o leite.",
+  "variaveis": {
+    "apelido": "ARMY",
+    "membro_favorito": "BTS",
+    "era_favorita": "ARIRANG",
+    "musica_favorita": "Spring Day",
+    "aniversario_dia_mes": "13/06",
+    "amizade": 0
+  },
+  "regra_finais": "Ao chegar na cena-roteador, vai para o primeiro final cujo mínimo de amizade foi atingido.",
+  "inicio": "s01",
+  "cenas": [
+    {
+      "id": "s01",
+      "cenario": "Sala técnica transformada em estúdio, manhã",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Primeiro dia de {apelido} na equipe da turnê. A produtora aponta uma porta no fim do corredor: “Hoje você apoia o SUGA. Ele está ajustando os sons de abertura. Fale pouco, ouça muito.” Pela fresta, ela vê um teclado, dois monitores e alguém de boné e fone, completamente imóvel.",
+      "falas": [],
+      "variaveis_usadas": [
+        "apelido",
+        "membro_favorito"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: sala técnica escura iluminada só pelas telas; SUGA de boné e fone grande, de perfil, mãos sobre um teclado, expressão tranquila; a fã em primeiro plano espiando pela fresta da porta, crachá com adesivo de {membro_favorito}.",
+      "proximo": "s02"
+    },
+    {
+      "id": "s02",
+      "cenario": "Porta do estúdio",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "Ele está no meio de uma ideia. Dá para ver pelo jeito que o pé marca o ritmo.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Close: tênis do SUGA marcando o compasso no chão; ao fundo, desfocado, ele de olhos fechados, expressão pensativa; ondas sonoras de cartoon saindo do fone.",
+      "escolhas": [
+        {
+          "texto": "Bater de leve e esperar ele tirar o fone",
+          "vai_para": "s03a",
+          "amizade": 2,
+          "consequencia": "Ele percebe o cuidado e faz sinal para ela entrar."
+        },
+        {
+          "texto": "Deixar um bilhete na porta: 'Estou aqui fora se precisar'",
+          "vai_para": "s03b",
+          "amizade": 1,
+          "consequencia": "Ele lê depois, mas a manhã passa sem conversa."
+        },
+        {
+          "texto": "Entrar falando: 'Oi! Sou a estagiária nova! Que legal te conhecer! Posso ajudar?'",
+          "vai_para": "s04",
+          "amizade": 0,
+          "consequencia": "Ele pausa a música, olha, e responde só: 'Lanche. Depois.' A manhã acaba ali."
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cenario": "Estúdio improvisado",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "SUGA tira o fone, acena com a cabeça e aponta uma cadeira. Ele toca oito segundos de uma batida e olha para ela, esperando. A equipe conta que ele tem mais de 160 créditos como compositor e produtor. Ele só pergunta uma coisa.",
+      "falas": [
+        {
+          "quem": "SUGA",
+          "texto": "Música favorita?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{musica_favorita}."
+        },
+        {
+          "quem": "SUGA",
+          "texto": "Hm. Boa."
+        }
+      ],
+      "variaveis_usadas": [
+        "musica_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: SUGA girado na cadeira de estúdio, fone no pescoço, expressão tranquila, apontando uma cadeira vazia; telas com formas de onda roxas.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s03b",
+      "cenario": "Corredor do estúdio",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "sonolento"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "A porta continua fechada. Quem aparece é o j-hope, que entra no estúdio sem bater, com a energia de um show inteiro. SUGA nem se assusta: parece acostumado. Pela fresta, ela vê o SUGA apontar para o j-hope e depois para ela, como quem diz “aprende com ele, mas não tanto”.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Bom dia, estúdio! Bom dia, estagiária! Ele já falou alguma coisa? Não? Normal!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: j-hope comemorando na porta do estúdio, braços para cima; SUGA ao fundo na cadeira, expressão sonolenta, apontando de leve para a câmera.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s04",
+      "cenario": "Mesa de lanches da equipe",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "Hora do lanche. Ela precisa levar alguma coisa para o estúdio. Na mesa: biscoitos com um copo de leite, ou um lanche coreano bem apimentado.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano detalhe: mesa de catering com duas opções em destaque, um prato de biscoitos com copo de leite e uma tigela de tteokbokki vermelho; ao fundo, SUGA saindo do estúdio com expressão pensativa.",
+      "escolhas": [
+        {
+          "texto": "Levar o apimentado",
+          "vai_para": "s05a",
+          "amizade": 2,
+          "consequencia": "Escolha certeira: ele come sem dizer nada, o que é um elogio."
+        },
+        {
+          "texto": "Levar biscoitos com leite",
+          "vai_para": "s05b",
+          "amizade": 0,
+          "consequencia": "Ela lembra tarde demais quem é o SHOOKY."
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cenario": "Estúdio improvisado",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "SUGA come em silêncio, satisfeito. Jung Kook aparece atraído pelo cheiro. No In the SOOP de 2020, os dois mostraram que sabem cozinhar, e pelo visto também sabem disputar comida. Sobra um único pedaço na tigela.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Hyung, da próxima vez a gente cozinha pra equipe toda."
+        },
+        {
+          "quem": "SUGA",
+          "texto": "Hm. Pode ser. Se você lavar a louça."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: SUGA feliz com hashis na mão; Jung Kook brincalhão esticando o braço para a tigela com um último pedaço destacado por brilho de cartoon.",
+      "escolhas": [
+        {
+          "texto": "Deixar o último pedaço pro SUGA",
+          "vai_para": "s06",
+          "amizade": 1,
+          "consequencia": "Ele aceita com um aceno mínimo. Vindo dele, é praticamente um aplauso."
+        },
+        {
+          "texto": "Deixar o último pedaço pro Jung Kook",
+          "vai_para": "s06",
+          "amizade": 0,
+          "consequencia": "O JK comemora. O SUGA olha a tigela vazia por longos segundos."
+        }
+      ]
+    },
+    {
+      "id": "s05b",
+      "cenario": "Estúdio improvisado",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "SUGA olha para o leite. Depois para ela. Depois aponta, bem devagar, para o chaveiro do SHOOKY pendurado na mochila: o biscoitinho que ele desenhou e que odeia leite.",
+      "falas": [
+        {
+          "quem": "SUGA",
+          "texto": "...Sério?"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano detalhe cômico: mão do SUGA empurrando um copo de leite pela mesa; chaveiro do biscoitinho SHOOKY em destaque na mochila, com cara brava; SUGA ao fundo com meio sorriso brincalhão.",
+      "proximo": "s06"
+    },
+    {
+      "id": "s06",
+      "cenario": "Estúdio improvisado, duas horas antes do show",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "preocupado"
+        }
+      ],
+      "narracao": "A tela trava. O arquivo da introdução do show não abre. SUGA cruza os braços e fica olhando para o computador sem piscar.",
+      "falas": [
+        {
+          "quem": "SUGA",
+          "texto": "Ele não gosta de mim. O computador."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: tela de computador com ícone de erro em cartoon; SUGA de braços cruzados, expressão preocupada, iluminado pela luz azul da tela.",
+      "escolhas": [
+        {
+          "texto": "Procurar a cópia de segurança no pendrive da equipe",
+          "vai_para": "s07a",
+          "amizade": 2,
+          "consequencia": "Ela segue o protocolo da produção e encontra."
+        },
+        {
+          "texto": "Cantarolar o trecho que ouviu de manhã para ajudar a refazer",
+          "vai_para": "s07b",
+          "amizade": 1,
+          "consequencia": "Ela lembra direitinho. Ele ergue uma sobrancelha, impressionado."
+        },
+        {
+          "texto": "Desligar e ligar o computador várias vezes seguidas",
+          "vai_para": "s07b",
+          "amizade": 0,
+          "consequencia": "O computador desiste de vez."
+        }
+      ]
+    },
+    {
+      "id": "s07a",
+      "cenario": "Estúdio improvisado",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "O arquivo abre. SUGA solta o ar devagar. Sem dizer nada, ele pega o celular e mostra a ela uma foto: o Holly, o poodle dele, deitado no pescoço dele como um cachecol, igual ao vídeo que ele postou em 2022. É o jeito dele de agradecer.",
+      "falas": [
+        {
+          "quem": "SUGA",
+          "texto": "Obrigado."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano detalhe: celular na mão do SUGA mostrando um poodle marrom enrolado no pescoço como cachecol (ilustração estilo adesivo); SUGA ao fundo com expressão feliz e discreta.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s07b",
+      "cenario": "Estúdio improvisado",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "Não tem jeito: vão refazer o trecho. SUGA pega um violão no canto. Ele começou a aprender há alguns anos e já tocou para a ARMY numa live em 2020. Nota por nota, a introdução volta a existir.",
+      "falas": [],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: SUGA sentado com um violão no colo, cabeça inclinada, expressão pensativa; post-its colados na tela com notas musicais desenhadas.",
+      "musica": {
+        "youtube_id": "iy9qZR_OGa0",
+        "titulo": "Agust D, Haegeum (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 reservas"
+      },
+      "proximo": "s08"
+    },
+    {
+      "id": "s08",
+      "cenario": "Estúdio improvisado, 30 minutos antes do show",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "confiante"
+        }
+      ],
+      "narracao": "A introdução tem duas versões. SUGA toca a A, depois a B, e olha para ela. A pergunta está no olhar.",
+      "falas": [
+        {
+          "quem": "SUGA",
+          "texto": "A ou B. Sem pensar muito."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: SUGA virado para a câmera com dois dedos levantados, expressão confiante; na tela, duas faixas de áudio marcadas A e B.",
+      "escolhas": [
+        {
+          "texto": "Escolher a B e explicar em uma frase por quê",
+          "vai_para": "s09",
+          "amizade": 2,
+          "consequencia": "Ele assente. A B entra no show."
+        },
+        {
+          "texto": "Dizer que as duas são perfeitas",
+          "vai_para": "s09",
+          "amizade": 1,
+          "consequencia": "Verdade, mas não ajuda. Ele escolhe sozinho."
+        },
+        {
+          "texto": "Pedir para ouvir a versão C",
+          "vai_para": "s09",
+          "amizade": 0,
+          "consequencia": "Não existe versão C. Ele fica três segundos em silêncio."
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cenario": "Mesa de som no meio da plateia, durante o show",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "As luzes se apagam e a introdução ecoa pelo estádio. A ARMY grita antes mesmo de a primeira nota terminar. Lá do palco, o SUGA olha uma vez na direção da mesa de som.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: vista da mesa de som no meio da plateia; palco ao fundo com SUGA comemorando com o punho fechado; ARMY Bombs roxas acesas por todo o estádio.",
+      "musica": {
+        "youtube_id": "diBO0gMuTXo",
+        "titulo": "Hooligan (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 nº39"
+      },
+      "roteador": [
+        {
+          "se_amizade_minima": 7,
+          "vai_para": "f_melhor"
+        },
+        {
+          "se_amizade_minima": 5,
+          "vai_para": "f_bom"
+        },
+        {
+          "se_amizade_minima": 3,
+          "vai_para": "f_neutro"
+        },
+        {
+          "se_amizade_minima": 0,
+          "vai_para": "f_pior"
+        }
+      ]
+    },
+    {
+      "id": "f_melhor",
+      "cenario": "Estúdio improvisado, depois do show",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "V",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Os sete se espremem no estúdio minúsculo. SUGA abre o arquivo da introdução e mostra o nome da sessão: “intro_{apelido}”. RM explica que é assim que ele diz “você é da equipe”. Alguém comenta que todo 9 de março ele faz doações em silêncio; é o mesmo jeito: cuidar sem alarde. SUGA só faz um sinal com a cabeça. Ela entende.",
+      "falas": [],
+      "variaveis_usadas": [
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto apertado: os sete amontoados num estúdio pequeno; SUGA no centro, emocionado, apontando para a tela onde aparece um nome de arquivo; os outros espiando por cima dos ombros dele.",
+      "final": {
+        "tipo": "melhor",
+        "titulo": "intro_{apelido}",
+        "resumo": "Ela entra para a família do jeito mais SUGA possível: com o nome dela no arquivo do show."
+      }
+    },
+    {
+      "id": "f_bom",
+      "cenario": "Corredor do estúdio, noite",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Na saída, SUGA para na porta do estúdio e aponta para uma cadeira lá dentro. Depois para o cronograma da próxima cidade. Tradução: “essa cadeira é sua”.",
+      "falas": [],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: SUGA encostado no batente da porta, expressão tranquila, apontando para uma cadeira vazia iluminada pela tela.",
+      "final": {
+        "tipo": "bom",
+        "titulo": "A cadeira do estúdio",
+        "resumo": "Ela vira a pessoa que entende o silêncio dele e ganha lugar fixo no estúdio."
+      }
+    },
+    {
+      "id": "f_neutro",
+      "cenario": "Mesa de som, depois do show",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "Na desmontagem, ela encontra um post-it colado no pendrive da equipe, com a letra miúda do SUGA: “backup. sempre.” Embaixo, um desenho pequeno de um biscoito. É bronca e é carinho ao mesmo tempo.",
+      "falas": [
+        {
+          "quem": "SUGA",
+          "texto": "Lição do dia. De graça."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano detalhe: pendrive sobre a mesa de som com um post-it amarelo e um biscoitinho desenhado; ao fundo, desfocado, SUGA pensativo enrolando cabos.",
+      "final": {
+        "tipo": "neutro",
+        "titulo": "backup. sempre.",
+        "resumo": "Primeiro dia concluído; ela ainda não decifrou o SUGA, mas ganhou um post-it dele."
+      }
+    },
+    {
+      "id": "f_pior",
+      "cenario": "Catering, fim da noite",
+      "personagens": [
+        {
+          "nome": "SUGA",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Querendo compensar o dia, ela leva um lanche de presente para o estúdio. Na pressa, pega a bandeja errada: biscoitos com leite. De novo. Jimin vê a cena e precisa se segurar na parede. Pela primeira vez no dia, o SUGA ri alto.",
+      "falas": [
+        {
+          "quem": "SUGA",
+          "texto": "Você tá fazendo isso de propósito."
+        },
+        {
+          "quem": "Jimin",
+          "texto": "O SHOOKY tem uma inimiga nova!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto cômico: fã de costas segurando uma bandeja com leite e biscoitos; SUGA gargalhando com a mão no rosto; Jimin gargalhando apoiado na parede; chaveiro do biscoitinho bravo em destaque.",
+      "final": {
+        "tipo": "pior",
+        "titulo": "Inimiga do SHOOKY",
+        "resumo": "Ela ganha a fama de rival do biscoitinho, mas arrancou do SUGA a risada mais alta da turnê."
+      }
+    }
+  ]
+}

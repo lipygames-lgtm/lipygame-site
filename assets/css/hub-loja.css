@@ -400,3 +400,9 @@ a.lj-gal__item:hover img { opacity: .82; }
 .gpk__rot { display: block; margin-top: 8px; font-size: .8rem; }
 .gpk__link { display: flex; gap: 8px; margin-top: 4px; }
 .gpk__link input { flex: 1; min-width: 0; font-family: var(--f-mono); font-size: .75rem; }
+
+/* ficha de fatos citáveis + aviso de jogo de fã (14/12/2026, MEGAKPOP): bloco curto no topo do texto da página do jogo */
+.lj-fatos { padding: 16px 18px; border-radius: 16px; background: rgba(255, 255, 255, .035); box-shadow: inset 0 0 0 1px var(--line); }
+.lj-fatos h2 { margin-top: 0; }
+.lj-fatos ul { margin: 10px 0 0; padding-inline-start: 20px; display: grid; gap: 6px; }
+.lj-fatos .lj-aviso { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--txt-2); font-size: 14px; }

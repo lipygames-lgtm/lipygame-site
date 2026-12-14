@@ -1,0 +1,196 @@
+{
+ "titulo": "V · Ep.1 — Photo by Vante",
+ "logline": "{apelido} jadi asisten fotografi V, yang pengin ngasih kru tur kartu berisi foto jepretannya sendiri. Ada film yang hampir hilang, trompet fals, dan penjelasan paling indah soal warna ungu.",
+ "cenas": {
+  "s01": {
+   "cenario": "Lorong arena, pagi",
+   "narracao": "Hari pertama {apelido} jadi anak magang tur, stiker {membro_favorito} nempel di ID card. Hari ini dia nemenin V. Dia nemuin V di lorong dengan kamera analog jadul tergantung di leher, ngelihat lewat lensa ke tumpukan case alat seolah itu pemandangan alam.",
+   "falas": [
+    "Hai. Kamu datang pas banget. Cahaya dari jendela ini cuma kayak gini jam sembilan."
+   ]
+  },
+  "s02": {
+   "cenario": "Lorong arena",
+   "narracao": "Dia nurunin kamera dan jelasin rencananya: dia mau ngasih tiap orang di kru satu kartu dengan foto jepretannya. Tapi filmnya harus dites dulu.",
+   "falas": [
+    "Aku butuh orang buat foto tes."
+   ],
+   "escolhas": [
+    {
+     "texto": "Mau jadi model tes, dengan pose paling kocak",
+     "consequencia": "Dia ketawa sampai fotonya goyang. Dan sempurna."
+    },
+    {
+     "texto": "Saranin motret kru lighting aja",
+     "consequencia": "Ide bagus; dia setuju dan langsung ke sana."
+    },
+    {
+     "texto": "Ngumpet di balik case sambil bilang nggak fotogenik",
+     "consequencia": "Dia motret case-nya. Artistik, tapi sepi."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Lorong arena",
+   "narracao": "Cekrek. V ketawa dan muter filmnya pakai jempol. Dia inget V pernah bilang di wawancara kalau buat dia, semuanya balik lagi ke yang klasik.",
+   "falas": [
+    "Era favoritmu apa?",
+    "{era_favorita}.",
+    "Pasti cantik banget di film hitam putih. Semua era cantik, kalau dilihat dengan sayang."
+   ]
+  },
+  "s03b": {
+   "cenario": "Menara lampu",
+   "narracao": "Para teknisi lighting berhenti kerja dan pose agak canggung. V motret dengan tenang, satu per satu. Dia cerita nama Vante diambil dari fotografer yang dia kagumi, Ante Badzim, dan dia merasa dekat dengan seniman dari mana pun.",
+   "falas": [
+    "Orang-orang di sini juga seniman. Mereka yang bikin cahayanya."
+   ]
+  },
+  "s04": {
+   "cenario": "Ruang produksi",
+   "narracao": "V inget dia pernah ngelakuin ini: di salah satu rekaman era Persona, dia ngasih ARMY foto jepretannya, kartu “Photo by Vante”, dan vitamin C berstiker “Vtamin”. Hari ini dia mau ngulang buat kru. Dia bagi tugas.",
+   "falas": [
+    "Nulis caption atau ambil vitamin?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Nulis caption kartu bareng dia",
+     "consequencia": "Mereka sadar cara mikirnya mirip."
+    },
+    {
+     "texto": "Ambil vitamin di toko pojokan",
+     "consequencia": "Tugas beres, tapi dia ketinggalan bagian terbaiknya."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Ruang produksi",
+   "narracao": "Mereka nulis bareng, kartu demi kartu. Buat tiap orang di kru, satu kalimat pendek. Dia ngusulin pakai potongan yang ngingetin ke lagu-lagu.",
+   "falas": [
+    "Kalau kartumu? Lagu apa yang cocok sama kamu?",
+    "{musica_favorita}.",
+    "Berarti itu masuk caption punyamu. Tapi rahasia sampai akhir hari ya."
+   ]
+  },
+  "s05b": {
+   "cenario": "Ruang produksi",
+   "narracao": "Pas dia balik bawa vitamin, V lagi nyoba main trompet, alat musik yang dia pelajari buat In the SOOP. Dia gede sambil banyak dengerin jazz dan belajar saksofon di sekolah. Tapi trompetnya masih dalam tahap negosiasi.",
+   "falas": [
+    "Suara bebek apaan tuh?!",
+    "Ini jazz, hyung. Jazz eksperimental. Iya kan?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Standing ovation buat jazz eksperimentalnya",
+     "consequencia": "V membungkuk dengan lebay."
+    },
+    {
+     "texto": "Tutup kuping bareng Jin",
+     "consequencia": "V nyimpen trompetnya, pura-pura tersinggung."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Gudang lighting, dua jam sebelum konser",
+   "narracao": "Filmnya nyangkut di dalam kamera. Semua foto hari ini ada di situ. Kalau tutupnya kebuka kena cahaya, semuanya hilang.",
+   "falas": [
+    "Nggak mau maju. Kalau aku paksa, robek."
+   ],
+   "escolhas": [
+    {
+     "texto": "Bawa kamera ke gudang gelap dan buka di kegelapan total, pelan-pelan",
+     "consequencia": "Fotonya selamat."
+    },
+    {
+     "texto": "Usulin bikin kartu pakai foto dari HP",
+     "consequencia": "Praktis. Dia setuju, agak sedih."
+    },
+    {
+     "texto": "Buka tutupnya di situ juga, kena cahaya, 'biar tahu ada apa'",
+     "consequencia": "Klik. Filmnya kena cahaya. V diam sebentar terus cuma bilang: 'Nggak apa-apa. Kita foto lagi.'"
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Gudang gelap",
+   "narracao": "Di gelap total, cuma dipandu suara, mereka ngegulung balik filmnya. Pas lampu nyala lagi, rolnya selamat. V megang rol kecil itu kayak perhiasan.",
+   "falas": [
+    "Kamu nyelamatin hari semua orang yang ada di foto-foto ini."
+   ]
+  },
+  "s07b": {
+   "cenario": "Gudang lighting",
+   "narracao": "Filmnya hilang. V diam sebentar. Terus senyum, pelan-pelan.",
+   "falas": [
+    "Nggak apa-apa. Foto yang hilang jadi kenangan yang cuma kita yang simpan. Kita foto lagi."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 menit sebelum naik",
+   "narracao": "Di backstage, V nunjukin pinggiran kartunya: semuanya ungu. Dia ngasih pertanyaan kayak lagi ngetes. Jimin, di sebelahnya, udah tahu jawabannya dan nahan diri biar nggak ngasih contekan.",
+   "falas": [
+    "Kenapa ungu?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“Karena ungu warna terakhir pelangi: percaya dan mencintai untuk waktu yang lama. Kamu yang nyiptain itu di MUSTER tahun 2016.”",
+     "consequencia": "Dia diam, terharu. Jimin tepuk tangan."
+    },
+    {
+     "texto": "“Karena cocok sama apa aja”",
+     "consequencia": "Dia ketawa: nggak salah juga."
+    },
+    {
+     "texto": "“Karena tinta pink-nya habis?”",
+     "consequencia": "Jimin kalah lawan ketawanya sendiri."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage saat konser",
+   "narracao": "Seluruh stadion jadi ungu. V natap penonton dan, sedetik, kayak lagi inget hari dia nyiptain satu kata tanpa tahu kata itu bakal jadi sebesar ini."
+  },
+  "f_melhor": {
+   "cenario": "Ramp bongkar muat terbuka, setelah konser",
+   "narracao": "Dengan seluruh kru kumpul di ramp, di bawah langit, V ngebagiin kartunya satu per satu. Yang terakhir punya dia: “Photo by Vante — {apelido}, keluarga kami.” V lihat ke atas, nyapa satu bintang kecil yang selalu dia sapa, dan nggak ada yang nanya apa-apa. Semua tahu itu kenangan yang indah.",
+   "falas": [
+    "Borahae, kru. Borahae, {apelido}."
+   ],
+   "final": {
+    "titulo": "Photo by Vante: Keluarga Kami",
+    "resumo": "Dia dapat kartu yang nyatain dia bagian keluarga, di bawah langit tur."
+   }
+  },
+  "f_bom": {
+   "cenario": "Ruang produksi, malam",
+   "narracao": "V ngasih dia kartu berpinggiran ungu dengan tempat foto yang masih kosong. Di bawahnya, tulisan tangan: “Photo by Vante. Dipesan buat asisten no. 1: foto pertama di kota berikutnya punyamu.”",
+   "falas": [
+    "Di kota berikutnya, kamu yang pilih cahayanya."
+   ],
+   "final": {
+    "titulo": "Asisten No. 1",
+    "resumo": "Dia jadi asisten fotografi resmi V."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Papan kru, setelah konser",
+   "narracao": "Di papan kru muncul satu foto baru, hitam putih: tangannya megang kotak kartu, tanpa wajah. Di bawahnya, label “Photo by Vante — asisten (masa percobaan)”.",
+   "final": {
+    "titulo": "Asisten (Masa Percobaan)",
+    "resumo": "Tugas harinya beres; pertemanannya baru mulai."
+   }
+  },
+  "f_pior": {
+   "cenario": "Papan kru, larut malam",
+   "narracao": "Seorang teknisi lighting seharian motret backstage pakai HP dan nyetak semuanya buat papan kru. Di semua foto yang ada si anak magang, dia lagi merem. Semuanya. V suka banget, jadi kurator, dan ngasih nama serinya.",
+   "falas": [
+    "Pameran resmi: “Anak Magang yang Merem”. Ini seni.",
+    "Ini pameran terbaik sepanjang tur!"
+   ],
+   "final": {
+    "titulo": "Anak Magang yang Merem",
+    "resumo": "Dia jadi tema pameran. V sumpah itu mahakaryanya."
+   }
+  }
+ }
+}

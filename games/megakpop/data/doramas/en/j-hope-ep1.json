@@ -1,0 +1,191 @@
+{
+ "titulo": "j-hope · Ep.1 — Hope Up High",
+ "logline": "{apelido} is shadowing j-hope, aka pure sunshine. Except today there's a bug in the dressing room and a way-too-high platform at the show, and the sunshine man is scared of both.",
+ "cenas": {
+  "s01": {
+   "cenario": "Arena rehearsal room, morning",
+   "narracao": "{apelido}'s first day as a tour intern, a {membro_favorito} sticker on her badge. Today she's with j-hope. She doesn't even have to look for him: his voice gets there first, greeting the crew the exact way he opens concerts.",
+   "falas": [
+    "I'm your hope, you're my hope, I'm j-hope! Morning, crew! Morning, new intern!"
+   ]
+  },
+  "s02": {
+   "cenario": "Rehearsal room",
+   "narracao": "He puts on a song and starts warming up with the whole crew in a circle. Then he looks right at her.",
+   "falas": [
+    "Interns warm up too! Come on!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Jump into the circle even though you can't dance",
+     "consequencia": "He hypes her up like it's a sold-out show."
+    },
+    {
+     "texto": "Clap to the beat from the sidelines",
+     "consequencia": "Great for the vibe, but he keeps calling her in."
+    },
+    {
+     "texto": "Say you'll film instead of dancing",
+     "consequencia": "He does a super dramatic disappointed pout."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Rehearsal room",
+   "narracao": "He teaches her a basic street dance step, slowly, counting on his fingers. He tells her he started out in an underground crew called Neuron after years of classes, and that the street is the root of everything for him.",
+   "falas": [
+    "Which era do you love most?",
+    "{era_favorita}.",
+    "Then now you make up a move in its honor!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Invent a move from scratch, even if it's wobbly",
+     "consequencia": "He copies her move and names it: 'the intern step.'"
+    },
+    {
+     "texto": "Just copy a famous move from that era",
+     "consequencia": "He claps, but he wanted to see yours."
+    }
+   ]
+  },
+  "s03b": {
+   "cenario": "Rehearsal room",
+   "narracao": "Jimin walks in mid-warm-up and gets pulled into the circle instantly. The two of them dance together while the crew claps along.",
+   "falas": [
+    "Everybody dances here. Even clapping counts as dancing with your hands!",
+    "He says that to everyone. It works."
+   ]
+  },
+  "s04": {
+   "cenario": "j-hope's dressing room",
+   "narracao": "In the dressing room, a beetle lands right in the middle of the mirror. j-hope freezes. He's said before he's scared of bugs, heights and sudden loud noises. Now he's not moving a muscle, holding a makeup brush like a sword.",
+   "falas": [
+    "Don't. Move."
+   ],
+   "escolhas": [
+    {
+     "texto": "Grab a cup and a piece of paper and calmly take the beetle outside",
+     "consequencia": "Mission accomplished, zero screaming."
+    },
+    {
+     "texto": "Scream along with him",
+     "consequencia": "Her scream is exactly the sudden loud noise this moment didn't need."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "j-hope's dressing room",
+   "narracao": "The beetle is set free outside without a scratch. j-hope exhales like he just finished a world tour.",
+   "falas": [
+    "Today you were my hope. And hope is literally my name."
+   ]
+  },
+  "s05b": {
+   "cenario": "j-hope's dressing room",
+   "narracao": "AAAAH! They both scream at once. RM shows up at the door, takes in the scene, scoops up the beetle with a cup as calm as can be and carries it outside. For the first time in history, nothing breaks when RM touches something.",
+   "falas": [
+    "See? Sometimes the God of Destruction saves the day too."
+   ]
+  },
+  "s06": {
+   "cenario": "Under the stage, platform area",
+   "narracao": "Production shows off the show's new surprise: today j-hope makes his entrance on a platform that rises way up above the crowd. He looks up. Very high. He's scared of heights.",
+   "escolhas": [
+    {
+     "texto": "Remind him he already bungee jumped off a 63 m tower on Run BTS! in 2015, terrified",
+     "consequencia": "He remembers he's beaten bigger things."
+    },
+    {
+     "texto": "Suggest he looks at ARMY, not down",
+     "consequencia": "Good advice; he decides to give it a try."
+    },
+    {
+     "texto": "Say: 'Relax, it's not even that high, just like 20 meters'",
+     "consequencia": "He goes cartoon-pale and does the test run alone. She never finds out how it went."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Under the stage",
+   "narracao": "j-hope laughs and puffs out his chest. If he survived a 63-meter bungee jump, a platform is a piece of cake. She remembers an interview where he said ARMY is the reason he can keep going. He looks at the stands like they're already full.",
+   "falas": [
+    "From up there I'll see everyone. Worth the fear."
+   ]
+  },
+  "s07b": {
+   "cenario": "Platform test run",
+   "narracao": "During the test, the platform rises slowly. He grips the railing, breathes, and looks out at the still-empty stands. She remembers him saying military service taught him to find happiness in little things. He comes down smiling.",
+   "falas": [
+    "Today's little thing: I didn't look down!"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutes to showtime",
+   "narracao": "Before getting on the platform, j-hope asks her to pick the first thing he'll shout from up there. V hears everything and is clearly holding back his own suggestions.",
+   "escolhas": [
+    {
+     "texto": "The classic catchphrase: “I'm your hope, you're my hope, I'm j-hope!”",
+     "consequencia": "A classic is a classic. He points at her: perfect."
+    },
+    {
+     "texto": "A super excited “Hello” in the local language",
+     "consequencia": "Cute. He practices the pronunciation three times."
+    },
+    {
+     "texto": "“WATCH OUT, BUG!”",
+     "consequencia": "V bursts out laughing. j-hope pretends he didn't hear."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage during the show",
+   "narracao": "The platform rises. Way up high, j-hope opens his arms over a sea of purple light. If he's scared, nobody can tell."
+  },
+  "f_melhor": {
+   "cenario": "Rehearsal room, after the show",
+   "narracao": "After the show, the rehearsal room turns into a party. j-hope calls the intern into the middle of the circle and introduces her as “the newest member of the family.” She hands him a little note she wrote during the day. He reads it and remembers the letters he got during his service: ARMY really puts their whole heart into letters. Before leaving, he promises: on {aniversario_dia_mes}, there's a special birthday choreo.",
+   "falas": [
+    "Family dances together. Welcome, {apelido}!"
+   ],
+   "final": {
+    "titulo": "The family circle",
+    "resumo": "She becomes part of the family: a guaranteed spot in the circle and a birthday choreo promised."
+   }
+  },
+  "f_bom": {
+   "cenario": "Dressing room hallway",
+   "narracao": "j-hope sticks a MANG sticker, the masked little pony he designed, on her badge. MANG comes from the Korean word for “hope.”",
+   "falas": [
+    "Now you're officially on Team Hope. Bug patrol included."
+   ],
+   "final": {
+    "titulo": "Hope patrol",
+    "resumo": "She earns j-hope's trust and the title of official bug protector."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Empty rehearsal room, after the show",
+   "narracao": "She goes back to grab a radio she forgot and finds j-hope alone, repeating the morning warm-up move. He points to the spot next to him in the mirror. One song, just one, and then they each head their own way.",
+   "falas": [
+    "Tomorrow, warm-up at nine. Don't skip!"
+   ],
+   "final": {
+    "titulo": "Warm-up at nine",
+    "resumo": "She did the job; the friendship is still warming up."
+   }
+  },
+  "f_pior": {
+   "cenario": "Dressing room hallway, late night",
+   "narracao": "In the end-of-show rush, she spots a little black thing on j-hope's shoulder and yells “BUG!” The entire hallway jumps. It was a piece of confetti. j-hope laughs so hard he has to sit on the floor.",
+   "falas": [
+    "Best scare of the whole tour!",
+    "Now you understand my suffering!"
+   ],
+   "final": {
+    "titulo": "Official bug alarm",
+    "resumo": "She becomes the most sensitive alarm on tour. j-hope swears he's never felt so understood."
+   }
+  }
+ }
+}

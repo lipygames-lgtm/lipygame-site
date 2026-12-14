@@ -1,0 +1,536 @@
+{
+  "id": "v-ep1",
+  "titulo": "V · Ep.1 — Photo by Vante",
+  "protagonista": "V",
+  "era_da_historia": "ARIRANG — Arirang World Tour (2026–2027)",
+  "logline": "{apelido} vira assistente de fotografia do V, que quer dar à equipe da turnê cartões com fotos tiradas por ele. Um filme quase perdido, um trompete desafinado e a explicação mais bonita sobre a cor roxa.",
+  "variaveis": {
+    "apelido": "ARMY",
+    "membro_favorito": "BTS",
+    "era_favorita": "ARIRANG",
+    "musica_favorita": "Spring Day",
+    "aniversario_dia_mes": "13/06",
+    "amizade": 0
+  },
+  "regra_finais": "Ao chegar na cena-roteador, vai para o primeiro final cujo mínimo de amizade foi atingido.",
+  "inicio": "s01",
+  "cenas": [
+    {
+      "id": "s01",
+      "cenario": "Corredor da arena, manhã",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Primeiro dia de {apelido} como estagiária da turnê, adesivo de {membro_favorito} no crachá. Hoje ela acompanha o V. Ela o encontra no corredor com uma câmera analógica antiga pendurada no pescoço, olhando pela lente para uma pilha de cases de equipamento como se fosse uma paisagem.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Oi. Você chegou na hora certa. A luz dessa janela só fica assim às nove."
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido",
+        "membro_favorito"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: corredor de serviço com luz de janela em feixes dourados; V de casaco clássico com câmera analógica no rosto, expressão tranquila; a fã em primeiro plano de costas, crachá à vista.",
+      "proximo": "s02"
+    },
+    {
+      "id": "s02",
+      "cenario": "Corredor da arena",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Ele baixa a câmera e explica o plano: quer dar a cada pessoa da equipe um cartão com uma foto tirada por ele. Mas antes precisa testar o filme.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Preciso de alguém pra foto de teste."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: V brincalhão girando a câmera analógica nas mãos, sobrancelha erguida; pilha de cartões em branco numa caixa ao lado.",
+      "escolhas": [
+        {
+          "texto": "Topar ser a modelo do teste, com a pose mais engraçada possível",
+          "vai_para": "s03a",
+          "amizade": 2,
+          "consequencia": "Ele ri tanto que a foto sai tremida. E perfeita."
+        },
+        {
+          "texto": "Sugerir fotografar a equipe de luz no lugar dela",
+          "vai_para": "s03b",
+          "amizade": 1,
+          "consequencia": "Boa ideia; ele aprova e vai até lá."
+        },
+        {
+          "texto": "Se esconder atrás de um case dizendo que não sai bem em foto",
+          "vai_para": "s03b",
+          "amizade": 0,
+          "consequencia": "Ele fotografa o case. Fica artístico, mas solitário."
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cenario": "Corredor da arena",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Clique. V ri e avança o filme com o polegar. Ela lembra que ele já disse numa entrevista que, para ele, tudo volta pro clássico.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Qual é a sua era favorita?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{era_favorita}."
+        },
+        {
+          "quem": "V",
+          "texto": "Ia ficar linda num filme preto e branco. Toda era fica, se você olhar com carinho."
+        }
+      ],
+      "variaveis_usadas": [
+        "era_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: V gargalhando com a câmera abaixada; um quadradinho de foto estilo polaroid flutuando em cartoon mostrando a silhueta de uma pose engraçada.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s03b",
+      "cenario": "Torre de iluminação",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "Os técnicos de luz param o trabalho e posam meio sem jeito. V fotografa com calma, um por um. Ele conta que o nome Vante veio de um fotógrafo que admira, Ante Badzim, e que se sente próximo de artistas de qualquer lugar.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Essas pessoas aqui também são artistas. Elas fazem a luz."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: base de uma torre de iluminação com técnicos posando em fila; V pensativo agachado com a câmera; refletores acesos formando estrelas de cartoon.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s04",
+      "cenario": "Sala de produção",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "V lembra que já fez isso antes: numa gravação da era Persona, entregou às ARMYs fotos tiradas por ele, cartões “Photo by Vante” e vitamina C com o adesivo “Vtamin”. Hoje quer repetir para a equipe. Ele divide as tarefas.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Escrever as legendas ou buscar as vitaminas?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: mesa de produção com cartões em branco, canetas coloridas e um rolo de adesivos 'Vtamin'; V pensativo com o queixo apoiado na mão.",
+      "escolhas": [
+        {
+          "texto": "Escrever as legendas dos cartões com ele",
+          "vai_para": "s05a",
+          "amizade": 2,
+          "consequencia": "Os dois descobrem que pensam parecido."
+        },
+        {
+          "texto": "Buscar as vitaminas na loja da esquina",
+          "vai_para": "s05b",
+          "amizade": 1,
+          "consequencia": "Tarefa cumprida, mas ela perde a melhor parte."
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cenario": "Sala de produção",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Eles escrevem juntos, cartão por cartão. Para cada pessoa da equipe, uma frase pequena. Ela sugere usar trechos que lembram músicas.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "E o seu cartão? Que música combina com você?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{musica_favorita}."
+        },
+        {
+          "quem": "V",
+          "texto": "Então essa vai na legenda do seu. Mas é segredo até o fim do dia."
+        }
+      ],
+      "variaveis_usadas": [
+        "musica_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: V feliz escrevendo num cartão com caneta roxa, língua levemente pra fora de concentração; pilha de cartões já escritos ao lado.",
+      "musica": {
+        "var": "musica_favorita",
+        "titulo": "Música favorita da jogadora (tocando no celular da produção)",
+        "fonte": "lista oficial BTS-grupo-e-ARMY.md §11"
+      },
+      "proximo": "s06"
+    },
+    {
+      "id": "s05b",
+      "cenario": "Sala de produção",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "brincalhão"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "surpreso"
+        }
+      ],
+      "narracao": "Quando ela volta com as vitaminas, encontra o V tentando tocar trompete, instrumento que ele aprendeu para o In the SOOP. Ele cresceu ouvindo muito jazz e estudou saxofone na escola. O trompete, porém, ainda está em fase de negociação.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Que barulho de pato é esse?!"
+        },
+        {
+          "quem": "V",
+          "texto": "É jazz, hyung. Jazz experimental. Né?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio cômico: V brincalhão soprando um trompete com bochechas infladas; notas tortas de cartoon saindo; Jin surpreso na porta com as mãos nos ouvidos.",
+      "escolhas": [
+        {
+          "texto": "Aplaudir de pé o jazz experimental",
+          "vai_para": "s06",
+          "amizade": 1,
+          "consequencia": "V faz uma reverência exagerada."
+        },
+        {
+          "texto": "Tampar os ouvidos junto com o Jin",
+          "vai_para": "s06",
+          "amizade": 0,
+          "consequencia": "V guarda o trompete, ofendido de brincadeira."
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cenario": "Almoxarifado de iluminação, duas horas antes do show",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "preocupado"
+        }
+      ],
+      "narracao": "O filme trava dentro da câmera. Todas as fotos do dia estão ali. Se a tampa abrir na luz, perdem tudo.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Ele não avança. Se eu forçar, rasga."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: V preocupado segurando a câmera analógica com cuidado, como quem segura um passarinho; prateleiras de refletores ao fundo.",
+      "escolhas": [
+        {
+          "texto": "Levar a câmera pro almoxarifado escuro e abrir no breu, com calma",
+          "vai_para": "s07a",
+          "amizade": 2,
+          "consequencia": "As fotos se salvam."
+        },
+        {
+          "texto": "Propor fazer os cartões com fotos do celular",
+          "vai_para": "s07b",
+          "amizade": 1,
+          "consequencia": "Prático. Ele aceita, meio triste."
+        },
+        {
+          "texto": "Abrir a tampa ali mesmo, na luz, 'pra ver o que tá acontecendo'",
+          "vai_para": "s08",
+          "amizade": 0,
+          "consequencia": "Clic. O filme vê a luz. O V fica um tempo calado e depois diz só: 'Tudo bem. A gente tira outras.'"
+        }
+      ]
+    },
+    {
+      "id": "s07a",
+      "cenario": "Almoxarifado escuro",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "emocionado"
+        }
+      ],
+      "narracao": "No escuro total, guiados só pela voz, eles rebobinam o filme. Quando a luz volta, o rolo está salvo. V segura o rolinho como se fosse uma joia.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Você salvou o dia de todo mundo que tá nessas fotos."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio em luz baixa: V emocionado segurando um rolo de filme na palma da mão iluminado por uma lanterna vermelha de laboratório; brilho de joia de cartoon no rolo.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s07b",
+      "cenario": "Almoxarifado de iluminação",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "O filme se perde. V fica quieto um tempo. Depois sorri, devagar.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Tudo bem. Foto perdida vira memória guardada só pra gente. A gente tira outras."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: V pensativo sentado num case, segurando uma tira de filme queimado contra a luz; expressão serena se transformando em sorriso.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s08",
+      "cenario": "Coxia, 10 minutos antes de subir",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Na coxia, V mostra as bordas dos cartões: todas roxas. Ele faz uma pergunta como quem aplica uma prova. Jimin, ao lado, já sabe a resposta e se segura para não soprar.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Por que roxo?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: V tranquilo segurando um leque de cartões com borda roxa; Jimin brincalhão atrás com as duas mãos tampando a boca; luzes roxas do palco.",
+      "escolhas": [
+        {
+          "texto": "“Porque roxo é a última cor do arco-íris: confiar e amar por muito tempo. Você inventou isso num MUSTER em 2016.”",
+          "vai_para": "s09",
+          "amizade": 2,
+          "consequencia": "Ele fica em silêncio, emocionado. Jimin aplaude."
+        },
+        {
+          "texto": "“Porque combina com tudo”",
+          "vai_para": "s09",
+          "amizade": 1,
+          "consequencia": "Ele ri: não está errado."
+        },
+        {
+          "texto": "“Porque a tinta rosa acabou?”",
+          "vai_para": "s09",
+          "amizade": 0,
+          "consequencia": "Jimin perde a luta contra a risada."
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cenario": "Coxia durante o show",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "O estádio inteiro fica roxo. V olha para a plateia e, por um segundo, parece lembrar do dia em que inventou uma palavra sem saber que ela ia ficar tão grande.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto de costas: silhueta da fã na coxia; V no palco de braços abertos comemorando; mar de ARMY Bombs roxas e um arco-íris sutil no telão.",
+      "musica": {
+        "youtube_id": "xEeFrLSkMm8",
+        "titulo": "Spring Day (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 nº13"
+      },
+      "roteador": [
+        {
+          "se_amizade_minima": 7,
+          "vai_para": "f_melhor"
+        },
+        {
+          "se_amizade_minima": 5,
+          "vai_para": "f_bom"
+        },
+        {
+          "se_amizade_minima": 3,
+          "vai_para": "f_neutro"
+        },
+        {
+          "se_amizade_minima": 0,
+          "vai_para": "f_pior"
+        }
+      ]
+    },
+    {
+      "id": "f_melhor",
+      "cenario": "Rampa de carga ao ar livre, depois do show",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "brincalhão"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Com a equipe toda reunida na rampa, debaixo do céu, V entrega os cartões um por um. O último é o dela: “Photo by Vante — {apelido}, da família.” Ele olha para cima, cumprimenta uma estrelinha que sempre cumprimenta, e ninguém pergunta nada. Todo mundo sabe que é uma lembrança boa.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Borahae, equipe. Borahae, {apelido}."
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto noturno: rampa de carga com os sete e técnicos em semicírculo; V emocionado estendendo um cartão de borda roxa para a câmera (POV da fã); céu estrelado com uma estrelinha mais brilhante.",
+      "final": {
+        "tipo": "melhor",
+        "titulo": "Photo by Vante: da família",
+        "resumo": "Ela recebe o cartão que a declara parte da família, sob o céu da turnê."
+      }
+    },
+    {
+      "id": "f_bom",
+      "cenario": "Sala de produção, noite",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "V entrega a ela um cartão de borda roxa com o espaço da foto ainda vazio. Embaixo, escrito à mão: “Photo by Vante. Reservado para a assistente nº 1: a primeira foto da próxima cidade é sua.”",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Na próxima cidade, você escolhe a luz."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: V feliz estendendo um cartão de borda roxa com o quadro da foto vazio e uma estrelinha desenhada; câmera analógica no pescoço; luz quente de luminária.",
+      "final": {
+        "tipo": "bom",
+        "titulo": "Assistente nº 1",
+        "resumo": "Ela vira a assistente oficial de fotografia do V."
+      }
+    },
+    {
+      "id": "f_neutro",
+      "cenario": "Mural da equipe, depois do show",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "No mural da equipe aparece uma única foto nova, em preto e branco: a mão dela segurando uma caixa de cartões, sem rosto. Embaixo, a etiqueta “Photo by Vante — assistente (em teste)”.",
+      "falas": [],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: mural de cortiça com uma foto em preto e branco de uma mão segurando uma caixa; V tranquilo de lado, terminando de prender a etiqueta.",
+      "final": {
+        "tipo": "neutro",
+        "titulo": "Assistente (em teste)",
+        "resumo": "Ela cumpriu o dia; a amizade está só começando."
+      }
+    },
+    {
+      "id": "f_pior",
+      "cenario": "Mural da equipe, fim da noite",
+      "personagens": [
+        {
+          "nome": "V",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Um técnico de luz passou o dia fotografando os bastidores com o celular e imprime tudo para o mural da equipe. Em todas as fotos em que a estagiária aparece, ela está piscando. Todas. V adora, assume a curadoria e dá um nome para a série.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Exposição oficial: “A estagiária que pisca”. É arte."
+        },
+        {
+          "quem": "j-hope",
+          "texto": "É a melhor exposição da turnê!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto cômico: mural com várias fotos em preto e branco de uma pessoa de olhos fechados em poses diferentes; V gargalhando apresentando o mural como curador; j-hope gargalhando ao lado.",
+      "final": {
+        "tipo": "pior",
+        "titulo": "A estagiária que pisca",
+        "resumo": "Ela vira tema de exposição. O V jura que é a obra-prima dele."
+      }
+    }
+  ]
+}

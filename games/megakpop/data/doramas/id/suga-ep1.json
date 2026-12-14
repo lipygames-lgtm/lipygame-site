@@ -1,0 +1,179 @@
+{
+ "titulo": "SUGA · Ep.1 — Studio Sunyi",
+ "logline": "{apelido} ditugasin ke studio dadakan tempat SUGA ngatur suara buat konser. Dia hampir nggak ngomong, dan si anak magang harus belajar dengerin yang nggak diucapin. Hati-hati sama susu.",
+ "cenas": {
+  "s01": {
+   "cenario": "Ruang teknis yang disulap jadi studio, pagi",
+   "narracao": "Hari pertama {apelido} di kru tur. Produser nunjuk pintu di ujung lorong: “Hari ini kamu bantu SUGA. Dia lagi ngatur suara pembukaan. Sedikit ngomong, banyak dengerin.” Dari celah pintu, dia lihat keyboard, dua monitor, dan seseorang pakai topi dan headphone, diam total."
+  },
+  "s02": {
+   "cenario": "Pintu studio",
+   "narracao": "Dia lagi di tengah-tengah ide. Kelihatan dari kakinya yang ngetuk ritme.",
+   "escolhas": [
+    {
+     "texto": "Ketuk pelan dan tunggu dia lepas headphone",
+     "consequencia": "Dia ngehargain itu dan ngasih isyarat buat masuk."
+    },
+    {
+     "texto": "Tinggalin catatan di pintu: 'Aku di luar kalau butuh'",
+     "consequencia": "Dia baca nanti, tapi paginya lewat tanpa ngobrol."
+    },
+    {
+     "texto": "Masuk sambil nyerocos: 'Hai! Aku anak magang baru! Senang banget ketemu! Ada yang bisa dibantu?'",
+     "consequencia": "Dia pause musiknya, lihat, terus cuma jawab: 'Camilan. Nanti.' Paginya selesai di situ."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Studio dadakan",
+   "narracao": "SUGA lepas headphone, ngangguk, dan nunjuk kursi. Dia muterin beat delapan detik terus natap si anak magang, nunggu. Kru cerita dia punya lebih dari 160 kredit sebagai komposer dan produser. Dia cuma nanya satu hal.",
+   "falas": [
+    "Lagu favorit?",
+    "{musica_favorita}.",
+    "Hm. Bagus."
+   ]
+  },
+  "s03b": {
+   "cenario": "Lorong studio",
+   "narracao": "Pintunya tetap tertutup. Yang muncul malah j-hope, masuk studio tanpa ngetuk, dengan energi satu konser penuh. SUGA bahkan nggak kaget: kayaknya udah biasa. Dari celah pintu, dia lihat SUGA nunjuk j-hope terus nunjuk dia, kayak bilang “belajar dari dia, tapi jangan kebanyakan”.",
+   "falas": [
+    "Pagi, studio! Pagi, anak magang! Dia udah ngomong sesuatu belum? Belum? Normal!"
+   ]
+  },
+  "s04": {
+   "cenario": "Meja camilan kru",
+   "narracao": "Waktunya ngemil. Dia harus bawa sesuatu ke studio. Di meja: biskuit sama segelas susu, atau camilan Korea yang pedes banget.",
+   "escolhas": [
+    {
+     "texto": "Bawa yang pedes",
+     "consequencia": "Pilihan tepat: dia makan tanpa ngomong apa-apa, dan itu pujian."
+    },
+    {
+     "texto": "Bawa biskuit sama susu",
+     "consequencia": "Dia telat sadar SHOOKY itu siapa."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Studio dadakan",
+   "narracao": "SUGA makan diam-diam, puas. Jung Kook muncul gara-gara kecium baunya. Di In the SOOP 2020, mereka berdua nunjukin kalau mereka jago masak, dan ternyata jago rebutan makanan juga. Di mangkuk tinggal satu potong.",
+   "falas": [
+    "Hyung, lain kali kita masak buat satu kru ya.",
+    "Hm. Boleh. Kalau kamu yang cuci piring."
+   ],
+   "escolhas": [
+    {
+     "texto": "Kasih potongan terakhir ke SUGA",
+     "consequencia": "Dia terima dengan anggukan super tipis. Dari dia, itu udah kayak tepuk tangan."
+    },
+    {
+     "texto": "Kasih potongan terakhir ke Jung Kook",
+     "consequencia": "JK selebrasi. SUGA natap mangkuk kosong lama banget."
+    }
+   ]
+  },
+  "s05b": {
+   "cenario": "Studio dadakan",
+   "narracao": "SUGA lihat susunya. Terus lihat dia. Terus nunjuk, pelan banget, ke gantungan SHOOKY di ranselnya: biskuit kecil yang dia gambar dan benci susu.",
+   "falas": [
+    "...Serius?"
+   ]
+  },
+  "s06": {
+   "cenario": "Studio dadakan, dua jam sebelum konser",
+   "narracao": "Layarnya nge-freeze. File intro konser nggak mau kebuka. SUGA lipat tangan dan natap komputer tanpa kedip.",
+   "falas": [
+    "Dia nggak suka sama aku. Komputernya."
+   ],
+   "escolhas": [
+    {
+     "texto": "Cari file cadangan di flashdisk kru",
+     "consequencia": "Dia ngikutin protokol produksi dan ketemu."
+    },
+    {
+     "texto": "Senandungin potongan yang dia denger tadi pagi buat bantu bikin ulang",
+     "consequencia": "Dia inget persis. SUGA naikin alis, terkesan."
+    },
+    {
+     "texto": "Matiin dan nyalain komputer berkali-kali",
+     "consequencia": "Komputernya nyerah total."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Studio dadakan",
+   "narracao": "Filenya kebuka. SUGA buang napas pelan. Tanpa ngomong, dia ambil HP dan nunjukin foto: Holly, poodle-nya, rebahan di lehernya kayak syal, persis kayak video yang dia posting tahun 2022. Itu caranya bilang makasih.",
+   "falas": [
+    "Makasih."
+   ]
+  },
+  "s07b": {
+   "cenario": "Studio dadakan",
+   "narracao": "Nggak ada cara lain: bagian itu harus dibikin ulang. SUGA ambil gitar di pojok. Dia mulai belajar beberapa tahun lalu dan pernah main buat ARMY di live tahun 2020. Nada demi nada, intronya hidup lagi."
+  },
+  "s08": {
+   "cenario": "Studio dadakan, 30 menit sebelum konser",
+   "narracao": "Intronya ada dua versi. SUGA muterin A, terus B, terus natap dia. Pertanyaannya ada di tatapannya.",
+   "falas": [
+    "A atau B. Jangan kebanyakan mikir."
+   ],
+   "escolhas": [
+    {
+     "texto": "Pilih B dan jelasin alasannya dalam satu kalimat",
+     "consequencia": "Dia ngangguk. B masuk konser."
+    },
+    {
+     "texto": "Bilang dua-duanya sempurna",
+     "consequencia": "Bener, tapi nggak ngebantu. Dia milih sendiri."
+    },
+    {
+     "texto": "Minta denger versi C",
+     "consequencia": "Versi C nggak ada. Dia diam tiga detik."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Meja sound di tengah penonton, saat konser",
+   "narracao": "Lampu padam dan intronya menggema di seluruh stadion. ARMY teriak bahkan sebelum nada pertama selesai. Dari panggung, SUGA sekali ngelirik ke arah meja sound."
+  },
+  "f_melhor": {
+   "cenario": "Studio dadakan, setelah konser",
+   "narracao": "Bertujuh desak-desakan di studio mungil itu. SUGA buka file intro dan nunjukin nama sesinya: “intro_{apelido}”. RM jelasin itu cara dia bilang “kamu bagian tim”. Ada yang nyeletuk tiap 9 Maret dia diam-diam berdonasi; caranya sama: peduli tanpa ribut. SUGA cuma ngangguk. Dia ngerti.",
+   "final": {
+    "titulo": "intro_{apelido}",
+    "resumo": "Dia masuk keluarga dengan cara paling SUGA: namanya ada di file konser."
+   }
+  },
+  "f_bom": {
+   "cenario": "Lorong studio, malam",
+   "narracao": "Pas mau pulang, SUGA berhenti di pintu studio dan nunjuk satu kursi di dalam. Terus nunjuk jadwal kota berikutnya. Terjemahan: “kursi itu punyamu”.",
+   "final": {
+    "titulo": "Kursi di Studio",
+    "resumo": "Dia jadi orang yang ngerti diamnya SUGA dan dapat tempat tetap di studio."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Meja sound, setelah konser",
+   "narracao": "Pas bongkar alat, dia nemu post-it nempel di flashdisk kru, dengan tulisan kecil SUGA: “backup. selalu.” Di bawahnya ada gambar kecil biskuit. Teguran sekaligus perhatian.",
+   "falas": [
+    "Pelajaran hari ini. Gratis."
+   ],
+   "final": {
+    "titulo": "backup. selalu.",
+    "resumo": "Hari pertama selesai; dia belum bisa membaca SUGA, tapi dapat post-it darinya."
+   }
+  },
+  "f_pior": {
+   "cenario": "Katering, larut malam",
+   "narracao": "Pengin nebus hari itu, dia bawa camilan sebagai hadiah ke studio. Karena buru-buru, dia ambil nampan yang salah: biskuit sama susu. Lagi. Jimin lihat kejadiannya dan harus pegangan ke dinding. Untuk pertama kalinya hari itu, SUGA ketawa keras.",
+   "falas": [
+    "Kamu sengaja ya.",
+    "SHOOKY punya musuh baru!"
+   ],
+   "final": {
+    "titulo": "Musuh SHOOKY",
+    "resumo": "Dia terkenal sebagai rival si biskuit kecil, tapi berhasil bikin SUGA ketawa paling keras sepanjang tur."
+   }
+  }
+ }
+}

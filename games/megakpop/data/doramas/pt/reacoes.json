@@ -1,0 +1,268 @@
+{
+  "rm": {
+    "positiva": {
+      "p1": "Haha, essa foi ótima, {apelido}! Gostei de trabalhar com você.",
+      "p2": "Olha só... a gente vai se dar bem. Eu sinto isso.",
+      "p3": "É assim que se faz equipe. Guardei aqui na cabeça, tá?",
+      "p4": "Sério? Que jeito legal de pensar. Eu ia dizer igual!",
+      "p5": "Isso aí! Hoje eu aprendi uma coisa com você.",
+      "p6": "Boa, {apelido}. Até o Deus da Destruição ficou impressionado."
+    },
+    "neutra": {
+      "n1": "Hm, interessante... deixa eu pensar nisso um pouquinho.",
+      "n2": "Ah, tá. Dá pra seguir assim também.",
+      "n3": "Entendi o seu ponto. É um caminho, né?",
+      "n4": "Interessante escolha. Vamos ver onde isso dá.",
+      "n5": "Hum. Por esse lado eu não tinha olhado.",
+      "n6": "Tá bom, tá bom. Confio em você, vamos lá."
+    },
+    "negativa": {
+      "g1": "Ha, ok, essa eu mereci! Vamos de novo, sem pressão.",
+      "g2": "Tudo bem, eu também erro bastante. Bora seguir.",
+      "g3": "Hehe... bom, pelo menos ficou divertido.",
+      "g4": "Não era bem o que eu esperava, mas eu rio de mim também.",
+      "g5": "Eita. Faz parte, a gente ajusta no caminho.",
+      "g6": "Foi engraçado, vai! Ninguém precisa saber... só a equipe toda."
+    },
+    "ociosa1": {
+      "o1": "Tá pensando muito, hein? Pode ir pelo coração.",
+      "o2": "Sem pressa, mas o show não espera pra sempre, viu?",
+      "o3": "Hmm... eu também ficaria assim. Decisão difícil!",
+      "o4": "Respira. A resposta costuma já estar aí dentro."
+    },
+    "ociosa2": {
+      "u1": "Ainda aí? Eu já fiz até um alongamento aqui.",
+      "u2": "Olha, eu vou começar a contar os caixotes da arena...",
+      "u3": "Tá bom, escolha quando quiser. Eu espero, de bicicleta se precisar.",
+      "u4": "Vou acabar escrevendo um poema no caderno enquanto você pensa."
+    }
+  },
+  "jin": {
+    "positiva": {
+      "p1": "Fantástico! Você tem olho de artista, quase tão bom quanto o meu.",
+      "p2": "Aplausos, por favor! Eu sabia que você tinha talento.",
+      "p3": "Essa foi digna de palco. E olha que eu entendo de palco.",
+      "p4": "Amei! Vou contar isso no jantar como piada. Piada boa, no caso.",
+      "p5": "Perfeito! Eu bem que disse: a equipe nova é a melhor.",
+      "p6": "Uau. Pode ficar no time, mas o título de lindo do mundo continua comigo."
+    },
+    "neutra": {
+      "n1": "Hum, ousado... deixa eu avaliar isso com cara de crítico.",
+      "n2": "Interessante! Nota seis e meio, com potencial.",
+      "n3": "Entendi. Um estilo diferente, mas respeitável.",
+      "n4": "Ahn... tá. Vou fingir que já tinha planejado isso.",
+      "n5": "Não é a minha escolha, mas quem sou eu para julgar? Só um pouquinho.",
+      "n6": "Certo, certo. A plateia aguarda os próximos capítulos!"
+    },
+    "negativa": {
+      "g1": "Ops! Mas tudo bem, até obra-prima começa com rascunho.",
+      "g2": "Hahaha, essa vai pro meu repertório de piadas, com carinho.",
+      "g3": "Quase! Eu também já errei na frente de muita gente. Sobrevivi, lindo como sempre.",
+      "g4": "Hm. Vamos fingir que foi uma cena de comédia. Aplausos!",
+      "g5": "Calma, na cozinha também queima de vez em quando. A gente raspa e segue.",
+      "g6": "Foi engraçado! Fica entre nós... e uns cinquenta técnicos."
+    },
+    "ociosa1": {
+      "o1": "Pensando? Eu já tive três ideias geniais enquanto isso.",
+      "o2": "A cortina vai abrir, hein! Mais ou menos quando meu cabelo ficar pronto.",
+      "o3": "Calma, calma. Até o atum pensa antes de nadar.",
+      "o4": "Posso dar uma dica? Escolher é a parte mais bonita. Quase tanto quanto eu."
+    },
+    "ociosa2": {
+      "u1": "Você ainda está aí? Eu ensaiei uma piada nova e já esqueci.",
+      "u2": "Vou aproveitar e fazer uma pose para a posteridade. Pronto, pode escolher.",
+      "u3": "Se demorar mais, vou começar a cantarolar. Ninguém quer isso. Ou quer?",
+      "u4": "Eu espero. Minha paciência é de ator, vai até o fim do capítulo."
+    }
+  },
+  "suga": {
+    "positiva": {
+      "p1": "...Boa.",
+      "p2": "Hm. Gostei.",
+      "p3": "...Sério? Funcionou.",
+      "p4": "Tá. Você manda bem, {apelido}.",
+      "p5": "Isso. Era isso mesmo.",
+      "p6": "...Hmpf. Dessa eu nem vou reclamar."
+    },
+    "neutra": {
+      "n1": "...Tá.",
+      "n2": "Hm. Pode ser.",
+      "n3": "Ok. Vai.",
+      "n4": "...A ou B. Você foi de um deles.",
+      "n5": "Hum. Dá pro gasto.",
+      "n6": "Tá, tá. Sem pressão."
+    },
+    "negativa": {
+      "g1": "...Sério?",
+      "g2": "Hm. Foi uma escolha.",
+      "g3": "...Haha. Ok, essa foi boa de um jeito errado.",
+      "g4": "Tudo bem. Acontece. A gente ajusta.",
+      "g5": "Não é o fim do mundo. Respira.",
+      "g6": "...Vou fingir que não vi. Mentira. Vi, mas tá tudo bem."
+    },
+    "ociosa1": {
+      "o1": "...Tá demorando.",
+      "o2": "Não precisa de tanta pressão. É só escolher.",
+      "o3": "Hm. Dormi? Não. Só tô esperando.",
+      "o4": "A ou B. Sem pensar muito."
+    },
+    "ociosa2": {
+      "u1": "...Vou deitar um pouco aqui. Me avisa.",
+      "u2": "Já deu tempo de repassar uma melodia inteira.",
+      "u3": "Tá bom. Ainda estou aqui. Infelizmente... ou felizmente.",
+      "u4": "...Sério que ainda não escolheu?"
+    }
+  },
+  "j-hope": {
+    "positiva": {
+      "p1": "Uhuuul! Essa foi incrível, {apelido}! Energia lá em cima!",
+      "p2": "Isso aí, isso aí! Meu sorriso não sai mais!",
+      "p3": "Que escolha maravilhosa! O dia ficou dez vezes mais brilhante!",
+      "p4": "Eu sabia! Você tem o dom de trazer esperança pra equipe!",
+      "p5": "Aaah, amei! Vamos nessa, juntos, com tudo!",
+      "p6": "Dá aqui esse ânimo! Hoje a gente arrasa!"
+    },
+    "neutra": {
+      "n1": "Ooh, interessante! Vamos ver no que dá!",
+      "n2": "Hmm, tá bom! Dá pra fazer funcionar, né?",
+      "n3": "Beleza! Um passo de cada vez, tudo certo!",
+      "n4": "Hm! Essa eu não esperava... mas vamos nessa mesmo assim!",
+      "n5": "Ok, ok! Sem pânico, sem drama, só ritmo!",
+      "n6": "Aaah, legal! Tô curioso pra ver o que vem agora!"
+    },
+    "negativa": {
+      "g1": "Eita! Hahaha, tudo bem, a gente dá a volta por cima!",
+      "g2": "Ops! Sem problema, até tropeço vira passo de dança!",
+      "g3": "Aiai... bem, pelo menos foi divertido, né?",
+      "g4": "Calma, calma! Respira, a gente tenta de novo com mais energia!",
+      "g5": "Hm, não foi essa! Mas eu gosto da sua coragem!",
+      "g6": "Uuuh! Tudo bem! O importante é rir junto!"
+    },
+    "ociosa1": {
+      "o1": "Tá pensando, hein? Vai, que eu tô animado aqui!",
+      "o2": "Oi, oi! Tô aqui torcendo por você, viu?",
+      "o3": "Pensa com carinho! Nenhuma pressão, só um pouquinho de pressa!",
+      "o4": "Deixa eu dar uma dançadinha enquanto isso. Pronto!"
+    },
+    "ociosa2": {
+      "u1": "Ainda pensando? Eu já fiz o aquecimento três vezes, hahaha!",
+      "u2": "Já cheguei a pensar nos passos da próxima coreografia!",
+      "u3": "Oiii! Alguém aí? Eu tô aqui, pulando de ansiedade!",
+      "u4": "Tá bom, vou contar até dez... um, dois, três... ih, perdi a conta!"
+    }
+  },
+  "jimin": {
+    "positiva": {
+      "p1": "Aaah, que fofo! Fiquei emocionado agora, sério!",
+      "p2": "Obrigado, {apelido}! Eu fico feliz com tão pouco, olha.",
+      "p3": "Nossa, você é muito querida. Meus olhos até sumiram de tanto sorrir.",
+      "p4": "Eu... eu gostei muito disso. Obrigado por pensar em mim!",
+      "p5": "Ai, assim eu vou chorar de felicidade. Para!",
+      "p6": "Que bom ter você aqui hoje, de verdade!"
+    },
+    "neutra": {
+      "n1": "Hmm... tá, entendi! Acho que vai dar certo.",
+      "n2": "Ah, tá! Vou tentar acompanhar, tá bom?",
+      "n3": "Interessante... deixa eu pensar com carinho nisso.",
+      "n4": "Ok! Eu confio em você, mesmo ainda meio nervoso.",
+      "n5": "Hm, não sei... mas vamos tentar, né?",
+      "n6": "Tudo bem! A gente vê no que dá."
+    },
+    "negativa": {
+      "g1": "Aah... ok! Eu também erro bastante, não se preocupa.",
+      "g2": "Hehe, tudo bem! Eu já esqueci até a mala uma vez. Sobrevivi.",
+      "g3": "Ai... bom, rir ajuda. Vamos rir juntos!",
+      "g4": "Calma, não foi nada! Eu sou o primeiro a tropeçar por aqui.",
+      "g5": "Hmm, essa eu levo na brincadeira. Prometo!",
+      "g6": "Aff, que nervoso! Mas tá tudo bem, tá tudo bem!"
+    },
+    "ociosa1": {
+      "o1": "Tá pensando bastante, né? Tudo bem, eu espero com carinho.",
+      "o2": "Ahn... não precisa se apressar, tá? Só um pouquinho.",
+      "o3": "Eu fico nervoso esperando também, haha!",
+      "o4": "Pode escolher com calma. Eu fico aqui, de olho no relógio."
+    },
+    "ociosa2": {
+      "u1": "Ainda tá pensando? Eu já treinei a respiração duas vezes!",
+      "u2": "Se eu não me mexer, o tempo passa mais rápido? Testando...",
+      "u3": "Tô com sono aqui... só um minuto de olhos fechados.",
+      "u4": "Prometo não rir se você escolher errado. Só um pouquinho."
+    }
+  },
+  "v": {
+    "positiva": {
+      "p1": "Que escolha bonita. Combinou com a luz de agora.",
+      "p2": "Hm... isso soou como jazz. Gostei, {apelido}.",
+      "p3": "Boa. O dia ficou mais colorido, sabia?",
+      "p4": "Você tem um olhar bom. Eu tiraria uma foto agora.",
+      "p5": "Ahh, perfeito. Foi o acorde certo na hora certa.",
+      "p6": "Que legal! Foi a surpresa mais gostosa do dia."
+    },
+    "neutra": {
+      "n1": "Hmm... interessante. Como uma nota meio fora do tom, mas que cabe.",
+      "n2": "Tá bom. Vamos ver que música isso vira.",
+      "n3": "Entendi. É um caminho, e caminho é sempre caminho.",
+      "n4": "Hum, curioso. Eu ia pensar em outra coisa, mas tudo bem.",
+      "n5": "Ok. Sem pressa, sem drama. Só o vento.",
+      "n6": "Deixa eu olhar isso de um ângulo diferente. Pronto, tá bom."
+    },
+    "negativa": {
+      "g1": "Ops. Faz parte, até o saxofone desafina às vezes.",
+      "g2": "Hahaha, isso foi inesperado. Eu gosto de inesperado.",
+      "g3": "Hm. A foto saiu tremida, mas ficou com charme.",
+      "g4": "Tudo bem. Amanhã o sol nasce de novo, e a gente também.",
+      "g5": "Essa foi... diferente. Eu respeito.",
+      "g6": "Ih, não deu certo. Mas virou uma boa história."
+    },
+    "ociosa1": {
+      "o1": "Tá pensando muito, hein? Fiquei olhando as nuvens enquanto isso.",
+      "o2": "Sem pressa. Mas o relógio é meio fofoqueiro, sabia?",
+      "o3": "Ahh... já contei seis pássaros aqui. Pode escolher.",
+      "o4": "Hum. O silêncio também é música. Mas já deu."
+    },
+    "ociosa2": {
+      "u1": "Eu quase dormi de olho aberto. Talento.",
+      "u2": "Se você demorar mais, vou tirar uma foto da sua cara de pensar.",
+      "u3": "Tô inventando uma melodia só pra essa espera. Tá ficando boa.",
+      "u4": "Hã... terra chamando {apelido}? Estou aqui, só filosofando."
+    }
+  },
+  "jung-kook": {
+    "positiva": {
+      "p1": "Boa! Essa valeu ponto, {apelido}, eu tô contando!",
+      "p2": "Uau, mandou bem! Preciso me esforçar mais pra te ganhar.",
+      "p3": "Isso! Time vencedor, eu e você!",
+      "p4": "Hahaha, fui superado. Só dessa vez, tá?",
+      "p5": "Gostei! Agora eu quero revanche, mas gostei.",
+      "p6": "Perfeito! Eu estava torcendo por essa resposta."
+    },
+    "neutra": {
+      "n1": "Hmm... tá, aceito. Mas dá pra melhorar, hein?",
+      "n2": "Ok, jogada segura. Eu teria arriscado mais.",
+      "n3": "Interessante. Vamos ver como se sai na próxima fase.",
+      "n4": "Tá. Empate técnico. Segue o jogo.",
+      "n5": "Hm, não esperava. Mas rodou, vamos lá.",
+      "n6": "Beleza, beleza. Fico de olho em você."
+    },
+    "negativa": {
+      "g1": "Hahaha, essa eu vou lembrar! Brincadeira, tá tudo bem.",
+      "g2": "Eita, passou perto! Revanche na próxima.",
+      "g3": "Ih, errou o alvo! Mas eu erro também, não se preocupa.",
+      "g4": "Calma, calma, vale rir. A gente tenta de novo.",
+      "g5": "Hm. Não foi a melhor, mas foi divertida. Meio ponto.",
+      "g6": "Ops! Vou fingir que a câmera estava desligada."
+    },
+    "ociosa1": {
+      "o1": "Tá pensando muito, hein? Eu já escolhi por você. Brincadeira!",
+      "o2": "Vamos, vamos! Eu não sou bom de esperar, sabia?",
+      "o3": "Hum... já contei de trás pra frente até zero. Duas vezes.",
+      "o4": "Se fosse jogo, você já tinha perdido por tempo!"
+    },
+    "ociosa2": {
+      "u1": "Vou treinar uns passos enquanto isso. Me avisa!",
+      "u2": "Ainda aí? Desisti de te ganhar na paciência.",
+      "u3": "Tô começando a ficar com fome. Fica de olho, hein.",
+      "u4": "Beleza, vou ali buscar uma água. Quando eu voltar, já escolheu, né?"
+    }
+  }
+}

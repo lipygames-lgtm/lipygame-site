@@ -1,0 +1,191 @@
+{
+ "titulo": "j-hope · Ep.1 — Harapan di Ketinggian",
+ "logline": "{apelido} bakal nemenin j-hope, si energi berjalan. Masalahnya, hari ini ada serangga di ruang ganti dan platform yang ketinggian di konser, dan si manusia matahari takut dua-duanya.",
+ "cenas": {
+  "s01": {
+   "cenario": "Ruang latihan arena, pagi",
+   "narracao": "Hari pertama {apelido} jadi anak magang tur, stiker {membro_favorito} nempel di ID card. Hari ini dia nemenin j-hope. Nggak perlu dicari: suaranya udah kedengeran duluan, nyapa kru dengan gaya yang sama kayak waktu buka konser.",
+   "falas": [
+    "I'm your hope, you're my hope, I'm j-hope! Pagi, kru! Pagi, anak magang baru!"
+   ]
+  },
+  "s02": {
+   "cenario": "Ruang latihan",
+   "narracao": "Dia nyalain musik dan mulai pemanasan bareng semua kru dalam satu lingkaran. Terus dia langsung ngelirik ke arahnya.",
+   "falas": [
+    "Anak magang juga ikut pemanasan! Sini!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Masuk ke lingkaran walaupun nggak bisa nari",
+     "consequencia": "Dia heboh kayak lagi konser full house."
+    },
+    {
+     "texto": "Tepuk tangan ngikutin ritme dari pinggir",
+     "consequencia": "Bikin suasana makin seru, tapi dia tetap manggil-manggil."
+    },
+    {
+     "texto": "Bilang mau ngerekam aja daripada nari",
+     "consequencia": "Dia manyun kecewa dengan super lebay."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Ruang latihan",
+   "narracao": "Dia ngajarin satu gerakan dasar street dance, pelan-pelan, sambil ngitung pakai jari. Dia cerita dulu mulai dari grup underground bernama Neuron, setelah bertahun-tahun les, dan jalanan itu akar dari semuanya buat dia.",
+   "falas": [
+    "Era mana yang paling kamu suka?",
+    "{era_favorita}.",
+    "Kalau gitu sekarang kamu bikin satu gerakan buat era itu!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Bikin gerakan dari nol, biarpun miring-miring",
+     "consequencia": "Dia niruin gerakannya dan ngasih nama: 'gerakan anak magang'."
+    },
+    {
+     "texto": "Niru gerakan terkenal dari era itu, beres",
+     "consequencia": "Dia tepuk tangan, tapi sebenarnya pengin lihat punya kamu sendiri."
+    }
+   ]
+  },
+  "s03b": {
+   "cenario": "Ruang latihan",
+   "narracao": "Jimin masuk di tengah pemanasan dan langsung ditarik ke lingkaran. Mereka berdua nari bareng sementara kru ngiringin pakai tepuk tangan.",
+   "falas": [
+    "Di sini semua orang nari. Yang tepuk tangan juga lagi nari pakai tangan!",
+    "Dia ngomong gitu ke semua orang. Dan berhasil."
+   ]
+  },
+  "s04": {
+   "cenario": "Ruang ganti j-hope",
+   "narracao": "Di ruang ganti, seekor kumbang hinggap pas di tengah cermin. j-hope langsung membeku. Dia pernah cerita takut serangga, ketinggian, sama suara keras mendadak. Sekarang dia diam total, megang kuas makeup kayak pedang.",
+   "falas": [
+    "Jangan. Ger. Rak."
+   ],
+   "escolhas": [
+    {
+     "texto": "Ambil gelas dan kertas, bawa kumbangnya keluar dengan tenang",
+     "consequencia": "Misi selesai tanpa drama."
+    },
+    {
+     "texto": "Ikut teriak bareng dia",
+     "consequencia": "Teriakan dia jadi suara keras mendadak yang melengkapi semuanya."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Ruang ganti j-hope",
+   "narracao": "Kumbangnya dilepas di luar, tanpa lecet sedikit pun. j-hope buang napas kayak orang yang baru kelar tur.",
+   "falas": [
+    "Hari ini kamu harapanku. Padahal harapan itu namaku sendiri, lho."
+   ]
+  },
+  "s05b": {
+   "cenario": "Ruang ganti j-hope",
+   "narracao": "AAAAH! Mereka berdua teriak barengan. RM muncul di pintu, lihat kejadiannya, nangkep kumbangnya pakai gelas dengan super kalem, terus bawa keluar. Untuk pertama kalinya dalam sejarah, nggak ada yang rusak waktu RM nyentuh sesuatu.",
+   "falas": [
+    "Tuh kan? Kadang Dewa Kehancuran juga bisa nyelamatin."
+   ]
+  },
+  "s06": {
+   "cenario": "Di bawah panggung, area platform",
+   "narracao": "Tim produksi nunjukin kejutan konser: malam ini j-hope masuk lewat platform yang naik tinggi banget di atas penonton. Dia lihat ke atas. Tinggi banget. Dia takut ketinggian.",
+   "escolhas": [
+    {
+     "texto": "Ingetin dia kalau dulu dia pernah bungee jumping dari menara 63 m di Run BTS! tahun 2015, padahal takut setengah mati",
+     "consequencia": "Dia inget kalau dia pernah ngalahin hal yang lebih besar."
+    },
+    {
+     "texto": "Saranin dia lihat ke ARMY, bukan ke bawah",
+     "consequencia": "Saran bagus; dia mutusin buat nyoba."
+    },
+    {
+     "texto": "Bilang: 'Santai, nggak tinggi-tinggi amat kok, cuma sekitar 20 meter'",
+     "consequencia": "Mukanya pucat kayak kartun dan dia pergi tes sendirian. Dia nggak lihat gimana hasilnya."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Di bawah panggung",
+   "narracao": "j-hope ketawa dan membusungkan dada. Kalau 63 meter bungee aja udah pernah, platform mah gampang. Dia inget satu wawancara di mana j-hope bilang ARMY itu alasan dia bisa terus maju. j-hope natap tribun seolah udah penuh.",
+   "falas": [
+    "Dari atas sana aku bakal lihat semuanya. Takutnya sepadan."
+   ]
+  },
+  "s07b": {
+   "cenario": "Platform saat uji coba",
+   "narracao": "Pas uji coba, platformnya naik pelan-pelan. Dia pegangan kenceng di pagar, tarik napas, terus lihat ke tribun yang masih kosong. Dia inget j-hope pernah cerita wajib militer ngajarin dia nemuin bahagia di hal-hal kecil. j-hope turun sambil senyum.",
+   "falas": [
+    "Hal kecil hari ini: aku nggak lihat ke bawah!"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 menit sebelum naik",
+   "narracao": "Sebelum naik platform, j-hope minta dia milihin hal pertama yang bakal dia teriakin dari atas. V dengerin semuanya, nahan diri biar nggak ikut nimbrung.",
+   "escolhas": [
+    {
+     "texto": "Jargon andalan: “I'm your hope, you're my hope, I'm j-hope!”",
+     "consequencia": "Klasik tetap klasik. Dia nunjuk ke arahnya: sempurna."
+    },
+    {
+     "texto": "“Halo” yang semangat banget pakai bahasa kota itu",
+     "consequencia": "Gemes. Dia latihan pengucapannya tiga kali."
+    },
+    {
+     "texto": "“AWAS, ADA SERANGGA!”",
+     "consequencia": "V ngakak. j-hope pura-pura nggak denger."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage saat konser",
+   "narracao": "Platformnya naik. Dari atas, j-hope ngebentangin tangan di atas lautan cahaya ungu. Kalaupun dia takut, nggak ada yang bisa lihat."
+  },
+  "f_melhor": {
+   "cenario": "Ruang latihan, setelah konser",
+   "narracao": "Habis konser, ruang latihan berubah jadi pesta. j-hope manggil si anak magang ke tengah lingkaran dan ngenalin dia: “anggota baru keluarga kita”. Dia ngasih surat kecil yang ditulis seharian. j-hope baca, dan inget surat-surat yang dia terima waktu wamil: ARMY beneran naruh hatinya di tiap surat. Sebelum pergi, dia janji: tanggal {aniversario_dia_mes}, ada koreografi spesial ulang tahun.",
+   "falas": [
+    "Keluarga nari bareng. Selamat datang, {apelido}!"
+   ],
+   "final": {
+    "titulo": "Lingkaran Keluarga",
+    "resumo": "Dia jadi bagian keluarga: tempat dijamin di lingkaran dan koreografi ulang tahun yang udah dijanjiin."
+   }
+  },
+  "f_bom": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "j-hope nempelin stiker MANG, kuda kecil bertopeng yang dia gambar, di ID card-nya. MANG berasal dari kata “harapan” dalam bahasa Korea.",
+   "falas": [
+    "Sekarang kamu resmi masuk tim harapan. Termasuk patroli anti-serangga."
+   ],
+   "final": {
+    "titulo": "Patroli Harapan",
+    "resumo": "Dia dapat kepercayaan j-hope dan jabatan resmi sebagai pelindung dari serangga."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Ruang latihan kosong, setelah konser",
+   "narracao": "Dia balik buat ngambil HT yang ketinggalan dan nemuin j-hope sendirian, ngulang gerakan pemanasan tadi pagi. Dia nunjuk tempat kosong di sebelahnya di depan cermin. Satu lagu, cuma satu, terus masing-masing pulang.",
+   "falas": [
+    "Besok pemanasan jam sembilan. Jangan bolos!"
+   ],
+   "final": {
+    "titulo": "Pemanasan Jam Sembilan",
+    "resumo": "Kerjaannya beres; pertemanannya masih pemanasan."
+   }
+  },
+  "f_pior": {
+   "cenario": "Lorong ruang ganti, larut malam",
+   "narracao": "Di tengah hiruk-pikuk akhir konser, dia lihat sesuatu kecil hitam di bahu j-hope dan teriak “SERANGGA!”. Satu lorong langsung lompat. Ternyata cuma potongan confetti. j-hope ketawa sampai harus duduk di lantai.",
+   "falas": [
+    "Ini kaget terbaik sepanjang tur!",
+    "Sekarang kamu ngerti kan penderitaanku!"
+   ],
+   "final": {
+    "titulo": "Alarm Serangga Resmi",
+    "resumo": "Dia jadi alarm paling sensitif sepanjang tur. j-hope sumpah belum pernah merasa sepengertian ini."
+   }
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "titulo": "RM · Ep.1 — The God of Destruction and the Missing Notebook",
+ "logline": "On her first day as a tour intern, {apelido} is assigned to shadow the leader. Between a broken chair, a bike ride and a notebook that vanishes before the show, she learns that leading also means being able to laugh at yourself.",
+ "cenas": {
+  "s01": {
+   "cenario": "Arena service entrance, show-day morning",
+   "narracao": "{apelido}'s first day as an intern on the Arirang World Tour crew. On her badge, a {membro_favorito} sticker she didn't have the heart to take off. The producer hands her the day's mission: shadow RM, the leader. And here he comes, riding his bike up the loading ramp, helmet crooked.",
+   "falas": [
+    "Good morning! Are you the new intern? Nice to meet you, I'm RM. I'm going to keep you busy today, just so you know."
+   ]
+  },
+  "s02": {
+   "cenario": "BTS dressing room, minutes later",
+   "narracao": "RM sits on a folding chair to take off his helmet. CRACK. The chair falls completely apart and he ends up on the floor, surrounded by pieces, looking up with the most innocent face in the world.",
+   "falas": [
+    "...I swear I just sat down."
+   ],
+   "escolhas": [
+    {
+     "texto": "Laugh with him and pull up another chair for him",
+     "consequencia": "He realizes he can be himself around you."
+    },
+    {
+     "texto": "Pretend you didn't see a thing, totally professional",
+     "consequencia": "Polite, but he's left feeling awkward on his own."
+    },
+    {
+     "texto": "Write in the report: 'chair defeated by the leader, 8:02 a.m.'",
+     "consequencia": "He sees the notebook and turns even redder."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "BTS dressing room",
+   "narracao": "They laugh so hard a sound tech peeks through the door. RM says fans already have a name for this: God of Destruction.",
+   "falas": [
+    "I try to be careful, but things just... give up around me.",
+    "What about you? What's your favorite era?",
+    "{era_favorita}.",
+    "Good choice. Every era is a piece of us. You picked a beautiful piece."
+   ]
+  },
+  "s03b": {
+   "cenario": "Dressing room hallway",
+   "narracao": "RM picks up the pieces by himself. Jin walks down the hallway, sees the scene and doesn't even stop.",
+   "falas": [
+    "Another victim? Poor chair.",
+    "It was already weak!",
+    "Well... at least now you know why they call me the God of Destruction."
+   ]
+  },
+  "s04": {
+   "cenario": "Production room, late morning",
+   "narracao": "Soundcheck isn't until 4 p.m. RM has the afternoon free and wants to spend it his way: wherever he is in the world, he looks for a museum or a gallery. Today there's an exhibition near the arena. The intern's mission: get the leader there and back on time.",
+   "falas": [
+    "I don't drive, so... transportation is your call."
+   ],
+   "escolhas": [
+    {
+     "texto": "Plan a bike route through the park to the gallery",
+     "consequencia": "He gives his biggest smile of the day."
+    },
+    {
+     "texto": "Call the production car: schedule is schedule",
+     "consequencia": "Safe and on time; he agrees, a little deflated."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "City park, bike path",
+   "narracao": "Pedaling at an easy pace, RM stops three times: once to look at a tree, once to read a sign, once just to breathe. He tells her he made a song called “Bicycle” as a gift for ARMY for FESTA 2021, and that he wanted it to become everyone's own bike song.",
+   "falas": [
+    "What song would you put on for a bike ride?",
+    "{musica_favorita}.",
+    "Then that's your bike song. Deal."
+   ]
+  },
+  "s05b": {
+   "cenario": "Production van, on the way to the gallery",
+   "narracao": "Stuck in traffic, RM tells her he learned English by watching Friends: first with Korean subtitles, then English ones, then no subtitles at all. Then he turns to her with his teacher face on.",
+   "falas": [
+    "Pop quiz: who was my favorite Friends character?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“Chandler!”",
+     "consequencia": "Correct. 'Passed. You studied.' At the gallery he spends ten silent minutes in front of a painting."
+    },
+    {
+     "texto": "“Joey?”",
+     "consequencia": "He fake-faints onto the seat. 'Way off. Chandler!'"
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Dressing room, one hour before the show",
+   "narracao": "Back at the arena, RM digs through his backpack. The little notebook where he wrote what he wanted to tell ARMY at the end of the show is gone. He laughs nervously and remembers he once even lost his passport on a Bon Voyage trip.",
+   "falas": [
+    "I lose everything. Everything. But I needed that notebook."
+   ],
+   "escolhas": [
+    {
+     "texto": "Calmly retrace his steps since the morning",
+     "consequencia": "You remember a detail nobody else did."
+    },
+    {
+     "texto": "Suggest he speak off the cuff, from the heart",
+     "consequencia": "He likes the idea, but feels unsure."
+    },
+    {
+     "texto": "Run down the hallway yelling 'NOTEBOOK!'",
+     "consequencia": "Half the crew stops to stare. The notebook doesn't turn up and RM decides to speak without it."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Corner of the dressing room, by the pile of pieces",
+   "narracao": "She goes over to the pile of pieces from the chair that broke that morning. At the very bottom, a little crumpled, is the notebook. It fell out of his pocket at the moment of the CRACK.",
+   "falas": [
+    "The chair got its revenge! It hid my notebook!",
+    "You saved the show. Seriously."
+   ]
+  },
+  "s07b": {
+   "cenario": "Dressing room hallway",
+   "narracao": "RM takes a deep breath and leans against the wall. She remembers that at the UN, in 2018, he said maybe he made a mistake yesterday, but yesterday's him was still him. It looks like he's remembering the same thing right now.",
+   "falas": [
+    "Then today I speak without the notebook. The me without a notebook is still me.",
+    "And what if you forget something?",
+    "Then ARMY will remember for me. They always do."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage wings, 10 minutes to showtime",
+   "narracao": "All seven gather in the wings. Before going up, RM turns to the intern: he wants one word from her to put in tonight's speech.",
+   "falas": [
+    "One word. The first one that comes to mind."
+   ],
+   "escolhas": [
+    {
+     "texto": "“Borahae.” And explain it properly: V came up with it in 2016, because purple is the last color of the rainbow",
+     "consequencia": "V hears it, points at you and gives a thumbs-up."
+    },
+    {
+     "texto": "“Thank you.” For everything, for waiting, for coming back",
+     "consequencia": "Simple and sincere. RM writes it on his arm in pen."
+    },
+    {
+     "texto": "“...Potato?”",
+     "consequencia": "RM blinks three times. 'Potato. Okay. I'll make it work.'"
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage during the show",
+   "narracao": "The stadium becomes an ocean of purple light from the ARMY Bombs. From backstage, she sees RM on the big screen. At the end, he speaks to the crowd, and she recognizes the word she gave him."
+  },
+  "f_melhor": {
+   "cenario": "Backstage, after the show",
+   "narracao": "Before leaving, RM calls the intern into the circle of seven. He announces that she saved the day and hands her a new badge: instead of “intern,” it says “{apelido} — Team Bangtan.” In the tour planner, RM writes: “{aniversario_dia_mes}: {apelido}'s birthday. Tell everyone.”",
+   "falas": [
+    "Welcome to the family. The chair didn't make it, but you did."
+   ],
+   "final": {
+    "titulo": "Team Bangtan",
+    "resumo": "She becomes a permanent part of the crew and earns a spot in the circle of seven."
+   }
+  },
+  "f_bom": {
+   "cenario": "Arena exit, night",
+   "narracao": "RM thanks her with a bow and hands her the exhibition flyer, with a note on the back: “Next city, next museum. You pick the route.”",
+   "falas": [
+    "Official outing buddy. You can't say no."
+   ],
+   "final": {
+    "titulo": "Outing buddy",
+    "resumo": "She earns the leader's trust and becomes the tour's official museum companion."
+   }
+  },
+  "f_neutro": {
+   "cenario": "City museum, the next day",
+   "narracao": "The next morning, production sends the intern to drop off a schedule in a museum lobby. There's RM, alone in front of a painting. He raises a hand in a quick hello and goes back to his silence. She wasn't invited, but he remembered her name.",
+   "falas": [
+    "Morning, {apelido}. See you later."
+   ],
+   "final": {
+    "titulo": "Day one, mission accomplished",
+    "resumo": "No big bond yet, but she survived and he remembers her name."
+   }
+  },
+  "f_pior": {
+   "cenario": "Dressing room hallway, late night",
+   "narracao": "Rushing to return a radio, the intern trips on a cable and knocks over a whole row of folding chairs, domino-style. Nobody gets hurt. Just the chairs. RM looks at the scene, bursting with pride.",
+   "falas": [
+    "I have a successor!",
+    "Goddess of Destruction in training!"
+   ],
+   "final": {
+    "titulo": "Heir to destruction",
+    "resumo": "She ends the day with a new nickname and a gentle scolding from production, but the leader loved it."
+   }
+  }
+ }
+}

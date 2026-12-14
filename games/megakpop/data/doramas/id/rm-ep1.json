@@ -1,0 +1,204 @@
+{
+ "titulo": "RM · Ep.1 — Dewa Kehancuran dan Buku Catatan yang Hilang",
+ "logline": "Di hari pertama jadi anak magang tur, {apelido} ditugasin nemenin sang leader. Di antara kursi yang patah, jalan-jalan naik sepeda, dan buku catatan yang hilang sebelum konser, dia sadar jadi leader juga berarti bisa ketawain diri sendiri.",
+ "cenas": {
+  "s01": {
+   "cenario": "Pintu servis arena, pagi hari konser",
+   "narracao": "Hari pertama {apelido} jadi anak magang di kru Arirang World Tour. Di ID card-nya ada stiker {membro_favorito} yang nggak berani dia copot. Produser ngasih misi hari ini: nemenin RM, sang leader. Dan itu dia, datang naik sepeda lewat ramp bongkar muat, helmnya miring.",
+   "falas": [
+    "Pagi! Kamu anak magang baru ya? Salam kenal, aku RM. Hari ini aku bakal ngerepotin kamu, aku kasih tahu dari awal."
+   ]
+  },
+  "s02": {
+   "cenario": "Ruang ganti BTS, beberapa menit kemudian",
+   "narracao": "RM duduk di kursi lipat buat lepas helm. KRAK. Kursinya ambruk total dan dia duduk di lantai, di tengah serpihan, natap ke atas dengan muka paling polos sedunia.",
+   "falas": [
+    "...Sumpah aku cuma duduk."
+   ],
+   "escolhas": [
+    {
+     "texto": "Ikut ketawa dan ambilin kursi lain buat dia",
+     "consequencia": "Dia sadar bisa jadi diri sendiri di dekat kamu."
+    },
+    {
+     "texto": "Pura-pura nggak lihat apa-apa, super profesional",
+     "consequencia": "Sopan, tapi dia jadi malu sendirian."
+    },
+    {
+     "texto": "Catat di laporan: 'kursi dikalahkan leader, 08.02'",
+     "consequencia": "Dia lihat catatannya dan mukanya makin merah."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Ruang ganti BTS",
+   "narracao": "Mereka ketawa sampai teknisi sound ngintip dari pintu. RM cerita fans udah punya nama buat ini: God of Destruction, Dewa Kehancuran.",
+   "falas": [
+    "Aku udah berusaha hati-hati, tapi barang-barang tuh... nyerah aja kalau dekat aku.",
+    "Kalau kamu? Era favoritmu apa?",
+    "{era_favorita}.",
+    "Pilihan bagus. Tiap era itu bagian dari kami. Kamu milih bagian yang indah."
+   ]
+  },
+  "s03b": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "RM mungutin serpihannya sendirian. Jin lewat di lorong, lihat kejadiannya, dan nggak berhenti jalan sama sekali.",
+   "falas": [
+    "Korban lagi? Kasihan kursinya.",
+    "Kursinya emang udah rapuh!",
+    "Yah... setidaknya sekarang kamu tahu kenapa aku dipanggil Dewa Kehancuran."
+   ]
+  },
+  "s04": {
+   "cenario": "Ruang produksi, menjelang siang",
+   "narracao": "Soundcheck baru jam 16.00. RM punya waktu kosong siang ini dan mau pakai dengan caranya: di mana pun dia berada di dunia, dia nyari museum atau galeri. Hari ini ada pameran dekat arena. Misi si anak magang: ngantar dan jemput sang leader tepat waktu.",
+   "falas": [
+    "Aku nggak nyetir, jadi... soal transport kamu yang putusin."
+   ],
+   "escolhas": [
+    {
+     "texto": "Rencanain rute sepeda lewat taman sampai galeri",
+     "consequencia": "Dia senyum paling lebar hari itu."
+    },
+    {
+     "texto": "Panggil mobil produksi: jadwal ya jadwal",
+     "consequencia": "Aman dan tepat waktu; dia setuju, agak lesu."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Taman kota, jalur sepeda",
+   "narracao": "Sambil gowes santai, RM berhenti tiga kali: sekali buat lihat pohon, sekali buat baca papan, sekali cuma buat napas. Dia cerita pernah bikin lagu “Bicycle” sebagai hadiah buat ARMY di FESTA 2021, dan pengin lagu itu jadi lagu sepeda masing-masing orang.",
+   "falas": [
+    "Lagu apa yang bakal kamu puter buat gowes?",
+    "{musica_favorita}.",
+    "Berarti itu lagu sepedamu. Deal."
+   ]
+  },
+  "s05b": {
+   "cenario": "Van produksi, menuju galeri",
+   "narracao": "Di tengah macet, RM cerita dia belajar bahasa Inggris dari nonton Friends: awalnya pakai subtitle Korea, terus subtitle Inggris, terus tanpa subtitle sama sekali. Terus dia noleh ke arahnya dengan muka guru.",
+   "falas": [
+    "Soal ujian: karakter Friends favoritku siapa?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“Chandler!”",
+     "consequencia": "Benar. 'Lulus. Kamu belajar ya.' Di galeri dia diam sepuluh menit di depan satu lukisan."
+    },
+    {
+     "texto": "“Joey?”",
+     "consequencia": "Dia pura-pura pingsan di jok. 'Salah total. Chandler!'"
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Ruang ganti, sejam sebelum konser",
+   "narracao": "Balik ke arena, RM ngobrak-abrik ranselnya. Buku catatan kecil tempat dia nulis apa yang mau dia omongin ke ARMY di akhir konser hilang. Dia ketawa gugup dan inget pernah ngilangin paspor juga waktu trip Bon Voyage.",
+   "falas": [
+    "Aku ngilangin semuanya. Semuanya. Tapi buku ini aku butuh banget."
+   ],
+   "escolhas": [
+    {
+     "texto": "Telusuri pelan-pelan jalur yang dia lewatin sejak pagi",
+     "consequencia": "Kamu inget satu detail yang nggak diinget siapa pun."
+    },
+    {
+     "texto": "Saranin dia ngomong spontan aja, dari hati",
+     "consequencia": "Dia suka idenya, tapi jadi ragu."
+    },
+    {
+     "texto": "Lari di lorong sambil teriak 'BUKU CATATAN!'",
+     "consequencia": "Setengah kru berhenti dan nengok. Bukunya nggak ketemu dan RM mutusin ngomong tanpa itu."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Pojok ruang ganti, dekat tumpukan serpihan",
+   "narracao": "Dia ngecek tumpukan serpihan kursi yang patah tadi pagi. Di paling bawah, agak lecek, ada buku catatannya. Jatuh dari saku RM pas KRAK tadi.",
+   "falas": [
+    "Kursinya balas dendam! Dia nyembunyiin bukuku!",
+    "Kamu nyelamatin konsernya. Serius."
+   ]
+  },
+  "s07b": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "RM tarik napas dalam-dalam dan nyender ke dinding. Dia inget, di PBB tahun 2018, RM pernah bilang mungkin kemarin dia salah, tapi dirinya yang kemarin tetaplah dirinya. Kayaknya RM lagi inget hal yang sama sekarang.",
+   "falas": [
+    "Berarti hari ini aku ngomong tanpa catatan. Aku yang tanpa catatan juga tetap aku.",
+    "Kalau kamu lupa sesuatu gimana?",
+    "Ya ARMY yang inget buat aku. Mereka selalu inget."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, sisi panggung, 10 menit sebelum naik",
+   "narracao": "Bertujuh kumpul di backstage. Sebelum naik, RM noleh ke si anak magang: dia mau satu kata darinya buat dimasukin ke ment malam ini.",
+   "falas": [
+    "Satu kata. Yang pertama kepikiran."
+   ],
+   "escolhas": [
+    {
+     "texto": "“Borahae.” Terus jelasin dengan rapi: V yang nyiptain tahun 2016, karena ungu itu warna terakhir pelangi",
+     "consequencia": "V dengerin, nunjuk ke kamu, dan ngasih jempol."
+    },
+    {
+     "texto": "“Makasih.” Buat semuanya, buat nunggu, buat kembali",
+     "consequencia": "Simpel dan tulus. RM nulis di lengannya pakai pulpen."
+    },
+    {
+     "texto": "“...Kentang?”",
+     "consequencia": "RM kedip tiga kali. 'Kentang. Oke. Nanti aku atur.'"
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage saat konser",
+   "narracao": "Stadion berubah jadi lautan cahaya ungu dari ARMY Bomb. Dari backstage, dia lihat RM di layar besar. Di akhir, RM ngomong ke penonton, dan dia ngenalin kata yang dia kasih."
+  },
+  "f_melhor": {
+   "cenario": "Backstage, setelah konser",
+   "narracao": "Sebelum pulang, RM manggil si anak magang ke lingkaran bertujuh. Dia ngumumin kalau dia udah nyelamatin hari ini dan ngasih ID card baru: bukan “anak magang” lagi, tapi “{apelido} — tim Bangtan”. Di agenda tur, RM nulis: “{aniversario_dia_mes}: ulang tahun {apelido}. Kasih tahu semua orang.”",
+   "falas": [
+    "Selamat datang di keluarga. Kursinya nggak lolos, tapi kamu lolos."
+   ],
+   "final": {
+    "titulo": "Tim Bangtan",
+    "resumo": "Dia jadi bagian tetap tim dan dapat tempat di lingkaran bertujuh."
+   }
+  },
+  "f_bom": {
+   "cenario": "Pintu keluar arena, malam",
+   "narracao": "RM berterima kasih sambil membungkuk dan ngasih brosur pameran, dengan pesan di baliknya: “Kota berikutnya, museum berikutnya. Kamu yang pilih rutenya.”",
+   "falas": [
+    "Partner jalan-jalan resmi. Nggak boleh nolak."
+   ],
+   "final": {
+    "titulo": "Partner Jalan-Jalan",
+    "resumo": "Dia dapat kepercayaan sang leader dan jadi teman museum resmi selama tur."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Museum kota, keesokan harinya",
+   "narracao": "Besok paginya, produksi nyuruh si anak magang nganterin jadwal ke lobi museum. Di sana ada RM, sendirian di depan sebuah lukisan. Dia angkat tangan nyapa sebentar terus balik diam. Dia nggak diundang, tapi RM inget namanya.",
+   "falas": [
+    "Pagi, {apelido}. Sampai nanti."
+   ],
+   "final": {
+    "titulo": "Hari Pertama, Misi Selesai",
+    "resumo": "Belum ada ikatan besar, tapi dia berhasil bertahan dan RM inget namanya."
+   }
+  },
+  "f_pior": {
+   "cenario": "Lorong ruang ganti, larut malam",
+   "narracao": "Sambil lari buat balikin HT, si anak magang kesandung kabel dan ngejatuhin, efek domino, satu barisan penuh kursi lipat. Nggak ada yang luka. Cuma kursinya. RM lihat kejadiannya, terharu penuh bangga.",
+   "falas": [
+    "Aku punya penerus!",
+    "Dewi Kehancuran dalam pelatihan!"
+   ],
+   "final": {
+    "titulo": "Pewaris Kehancuran",
+    "resumo": "Dia nutup hari dengan julukan baru dan teguran ringan dari produksi, tapi sang leader suka banget."
+   }
+  }
+ }
+}

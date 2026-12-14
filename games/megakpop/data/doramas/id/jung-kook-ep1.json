@@ -1,0 +1,190 @@
+{
+ "titulo": "Jung Kook · Ep.1 — Kamera di Tangan, Golden Maknae",
+ "logline": "{apelido} jadi asisten kamera Jung Kook, yang mutusin buat ngerekam dan ngedit video behind the scenes konser. Di tengah jalan: duel gelas, memory card penuh, dan kenangan kenapa dia milih keluarga ini.",
+ "cenas": {
+  "s01": {
+   "cenario": "Lorong ruang ganti, pagi",
+   "narracao": "Hari pertama {apelido} di kru tur, stiker {membro_favorito} nempel di ID card. Hari ini dia nemenin Jung Kook, si maknae. Dia muncul bawa kamera genggam dan tripod dikepit, penuh tekad.",
+   "falas": [
+    "Hari ini aku mau ngerekam dan ngedit video behind the scenes. Kayak waktu G.C.F in Tokyo. Dan kamu jadi asisten kameraku."
+   ]
+  },
+  "s02": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "Dia nyodorin kamera buat dipegangin sementara dia benerin tripod.",
+   "falas": [
+    "Siap?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Ambil kameranya dan langsung minta diajarin framing",
+     "consequencia": "Dia suka banget ngajarin dan langsung semangat."
+    },
+    {
+     "texto": "Ambil kameranya... kebalik",
+     "consequencia": "Dia ketawa, tapi agak khawatir sama videonya."
+    },
+    {
+     "texto": "Bilang lebih suka jauh dari kamera terus ngilang di lorong",
+     "consequencia": "Dia ditinggal sendirian sama kamera dan tripod miring."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "Jung Kook nunjukin cara framing: sepertiga lantai, dua pertiga orang, jangan pernah motong kepala. Dia serius; ini videonya.",
+   "falas": [
+    "Sekarang musiknya. Lagu apa yang bakal kamu pasang buat pembukaan?",
+    "{musica_favorita}.",
+    "Disetujui sama editor kepala. Yaitu aku."
+   ]
+  },
+  "s03b": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "Sebelum ada yang sempat ngerekam apa pun, Jimin lompat ke depan lensa sambil bikin muka aneh. Jung Kook nyoba ngeluarin dia dari frame dan mereka rebutan tripod sambil bercanda.",
+   "falas": [
+    "Busanz masuk video! Busanz masuk video!",
+    "Hyung, ini dokumenter serius! Anak magang, putusin: dia tetap atau keluar?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“Tetap. Busanz bikin video makin rame.”",
+     "consequencia": "Duo Busan bikin pembukaan yang kacau tapi keren."
+    },
+    {
+     "texto": "“Keluar. Dokumenter serius.”",
+     "consequencia": "Jimin keluar sambil drama; JK bingung dia menang atau nggak."
+    }
+   ]
+  },
+  "s04": {
+   "cenario": "Ruang ganti BTS",
+   "narracao": "Buat videonya, Jung Kook bikin tantangan: nyusun gelas plastik jadi piramida, lawan waktu. Dia ngingetin kalau dia nggak pernah kalah.",
+   "falas": [
+    "Golden Maknae. Pernah denger?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Main serius",
+     "consequencia": "Duel beneran, persis kayak yang dia suka."
+    },
+    {
+     "texto": "Sengaja ngalah",
+     "consequencia": "Dia pikir itu baik. Jung Kook nyadar."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Ruang ganti BTS",
+   "narracao": "Di ronde ketiga, piramidanya duluan jadi. Jung Kook lihat gelasnya, terus lihat dia, terus lihat kamera. RM, orang pertama yang manggil JK Golden Maknae, berhenti di pintu. Dia inget JK sendiri pernah bilang di wawancara kalau dia berusaha keras buat dapetin “golden” itu.",
+   "falas": [
+    "Kayaknya hari ini julukannya harus dioper.",
+    "Nggak! Revans! Ini soal harga diri!"
+   ]
+  },
+  "s05b": {
+   "cenario": "Ruang ganti BTS",
+   "narracao": "Dia menang. Tapi dia diam ngelihatin piramida si anak magang, yang setengah jadi dengan cara yang mencurigakan.",
+   "falas": [
+    "Kamu sengaja ngalah ya? Nggak seru. Besok main serius."
+   ]
+  },
+  "s06": {
+   "cenario": "Backstage, dua jam sebelum konser",
+   "narracao": "Bip. Di layar: “Memory card penuh.” Padahal momen terbaik hari ini belum direkam: bertujuh kumpul sebelum naik panggung.",
+   "escolhas": [
+    {
+     "texto": "Duduk bareng dan hapus take yang dobel aja, milih sama-sama",
+     "consequencia": "Agak lama, tapi nggak ada yang penting hilang."
+    },
+    {
+     "texto": "Nawarin HP sendiri buat ngerekam sisanya",
+     "consequencia": "Beres, tapi gambarnya nggak nyambung sama yang lain."
+    },
+    {
+     "texto": "Hapus semuanya sekaligus biar lega",
+     "consequencia": "Hening. Video seharian lenyap. Dia tarik napas dan cuma bilang: 'Ya udah, versi dua.'"
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Backstage",
+   "narracao": "Pas ngecek ulang take-nya, muncul potongan RM ketawa di belakang. Jung Kook pause dan cerita dia milih masuk Big Hit setelah lihat RM. Kalau dia latihan dance di Los Angeles waktu masih remaja. Kalau semuanya dimulai dari satu pilihan kecil.",
+   "falas": [
+    "Kadang aku lupa dulu aku cuma anak Busan yang bawa kamera. Sekarang aku punya enam kakak dan seluruh ARMY."
+   ]
+  },
+  "s07b": {
+   "cenario": "Backstage",
+   "narracao": "Yang hilang ya udah hilang. Jung Kook tarik napas, lihat ke kamera, dan bukannya marah, dia malah ketawa.",
+   "falas": [
+    "Oke. Pembukaan baru: “Behind the scenes, versi dua, karena versi satu hilang secara misterius.”"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 menit sebelum naik",
+   "narracao": "Rekaman terakhir sebelum panggung: kalimat penutup video. Jung Kook minta saran. SUGA, di sebelahnya, dengerin tanpa gerak.",
+   "escolhas": [
+    {
+     "texto": "Sesuatu tentang kangen ARMY, sesuai semangat pesan Tahun Baru yang dia tulis",
+     "consequencia": "Dia mikir sedetik dan ngerekam pakai kata-katanya sendiri. SUGA ngangguk setuju."
+    },
+    {
+     "texto": "“Sampai jumpa di video berikutnya!”",
+     "consequencia": "Klasik. Dia rekam, tapi minta opsi kedua buat lain kali."
+    },
+    {
+     "texto": "“COOKY lebih gemes dari CHIMMY”",
+     "consequencia": "Dari ujung lorong kedengeran Jimin teriak 'HAH?!'"
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage saat konser",
+   "narracao": "Konser dimulai. Dia ngerekam dari backstage, tangan mantap, sementara Jung Kook nari di depan lautan ungu."
+  },
+  "f_melhor": {
+   "cenario": "Ruang edit dadakan, setelah konser",
+   "narracao": "Bertujuh desak-desakan di depan laptop buat nonton potongan pertama. Di akhir, kredit muncul: “Sutradara dan editor: Jung Kook. Kamera: {apelido}, keluarga kami.” Jung Kook juga ngumumin tanggal {aniversario_dia_mes} bakal ada video spesial ulang tahun.",
+   "falas": [
+    "Sekarang kamu tim. Tim beneran.",
+    "Tapi COOKY tetap nggak lebih gemes dari CHIMMY."
+   ],
+   "final": {
+    "titulo": "Kredit Akhir",
+    "resumo": "Dia jadi keluarga, dengan namanya di kredit video Golden Maknae."
+   }
+  },
+  "f_bom": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "Jung Kook ngasih dia tali kamera dengan gantungan COOKY, kelinci yang dia gambar, yang namanya dari panggilan Kookie.",
+   "falas": [
+    "Asisten resmi. Besok: revans gelas."
+   ],
+   "final": {
+    "titulo": "Asisten Kamera Resmi",
+    "resumo": "Dia dapat kepercayaan si maknae dan jadwal revans."
+   }
+  },
+  "f_neutro": {
+   "cenario": "HP si fans, keesokan harinya",
+   "narracao": "Videonya rilis besoknya. Dia nonton sepuluh kali. Dia muncul dua detik, dari belakang, megangin tripod. Di kolom komentar kru, JK cuma ninggalin satu emoji kelinci dan “asisten misterius”.",
+   "final": {
+    "titulo": "Dua Detik Terkenal",
+    "resumo": "Harinya beres; pertemanannya masih di take pertama."
+   }
+  },
+  "f_pior": {
+   "cenario": "Ruang edit dadakan, larut malam",
+   "narracao": "Pas mindahin file dari kamera, Jung Kook nemuin file empat puluh menit. Isinya sepatu si anak magang. Sebelum konser, dia naruh kamera cadangan di kursi buat ngiket tali sepatu dan lupa kameranya masih ngerekam, ngarah ke kakinya sendiri. V lihat filenya dan nyatakan itu sinema.",
+   "falas": [
+    "Empat puluh menit sepatu. Ini seni kontemporer.",
+    "Aku rilis jadi bonus: “Film Sepatu”."
+   ],
+   "final": {
+    "titulo": "Film Sepatu",
+    "resumo": "Dia nggak sengaja jadi sutradara video paling aneh sepanjang tur, dan mereka suka banget."
+   }
+  }
+ }
+}

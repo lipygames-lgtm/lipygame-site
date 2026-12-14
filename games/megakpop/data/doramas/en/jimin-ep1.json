@@ -1,0 +1,195 @@
+{
+ "titulo": "Jimin · Ep.1 — The Suitcase, the Promise and the High Note",
+ "logline": "{apelido} starts her day chasing down the suitcase Jimin left in the van. By nightfall, she'll help him face a new note and pick what to say to ARMY.",
+ "cenas": {
+  "s01": {
+   "cenario": "Arena parking lot, morning",
+   "narracao": "{apelido}'s first day on the tour crew, a {membro_favorito} sticker on her badge. Today she's with Jimin. The crew van drops him and Jung Kook off at the door and drives away. Jimin yawns, stretches, looks down at his empty hands. And stops.",
+   "falas": [
+    "...Where's my suitcase?",
+    "Hyung. Again?"
+   ]
+  },
+  "s02": {
+   "cenario": "Arena parking lot",
+   "narracao": "His stage kit is inside that suitcase. The van has already turned the corner.",
+   "escolhas": [
+    {
+     "texto": "Call the driver right away on the production radio",
+     "consequencia": "Quick thinking: the van turns right around."
+    },
+    {
+     "texto": "Run after the van",
+     "consequencia": "Lots of heart, not much chance. But he loves the courage."
+    },
+    {
+     "texto": "Say 'it happens to everyone' and wait",
+     "consequencia": "The suitcase only shows up two hours later, by taxi. Jimin spends the morning in borrowed clothes."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Arena parking lot",
+   "narracao": "Five minutes later, the van comes back and the driver hands the suitcase through the window. Jimin hugs it like a trophy and says this has happened before: on Bon Voyage, he left his suitcase on the airport bus, and RM was the one who saved it.",
+   "falas": [
+    "That time it was RM. Today it was you. I'm collecting rescuers.",
+    "Tell me, what song of ours would you play right now to celebrate?",
+    "{musica_favorita}.",
+    "Nice! That's the rescue soundtrack."
+   ]
+  },
+  "s03b": {
+   "cenario": "Arena parking lot",
+   "narracao": "Just when all seems lost, RM appears at the service door rolling a suitcase. Jimin's suitcase. He was in the same van and noticed it got left behind.",
+   "falas": [
+    "I have experience rescuing Jimin's suitcases.",
+    "Since Bon Voyage! It's tradition!",
+    "I swear I've grown up. The suitcase just hasn't."
+   ]
+  },
+  "s04": {
+   "cenario": "Jimin's dressing room",
+   "narracao": "Inside the suitcase, among the stage outfits, is a yellow hoodie just like CHIMMY's, the puppy he designed for BT21. The name came from his nickname, Chim Chim. The show is hours away and he has to choose: warm up his voice or rest.",
+   "falas": [
+    "What do you think? You're my assistant today."
+   ],
+   "escolhas": [
+    {
+     "texto": "Vocal warm-up: she holds the timer and the water bottle",
+     "consequencia": "He feels more confident for tonight."
+    },
+    {
+     "texto": "Let him nap for fifteen minutes",
+     "consequencia": "He gets some rest, but practice gets pushed back."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Jimin's dressing room",
+   "narracao": "Between exercises, Jimin tells her that when he started writing “Promise,” the song was him scolding himself. Over time, it became the opposite: a comfort.",
+   "falas": [
+    "Which era do you love most?",
+    "{era_favorita}.",
+    "Every era has a version of me I had to learn to embrace. Thank you for loving that one."
+   ]
+  },
+  "s05b": {
+   "cenario": "Jimin's dressing room",
+   "narracao": "Jimin dozes off on the couch. V tiptoes in, covers his friend with the yellow hoodie and signals her to stay quiet. They're both '95 liners, and V once wrote in a book that Jimin became someone he can't live without. The timer hits 15 minutes.",
+   "escolhas": [
+    {
+     "texto": "Gently wake Jimin up at the agreed time",
+     "consequencia": "He wakes up rested and right on time."
+    },
+    {
+     "texto": "Let him sleep a little longer, he looks so tired",
+     "consequencia": "He wakes up late and has to sprint to soundcheck."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Hallway near the stage, two hours before",
+   "narracao": "At soundcheck, a new note in tonight's arrangement isn't coming out the way he wants. Jimin paces up and down the hallway.",
+   "falas": [
+    "What if I mess up right in front of everyone?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Remind him he was the fastest trainee in the group: he debuted after six months of training",
+     "consequencia": "He remembers who he is."
+    },
+    {
+     "texto": "Suggest he sing the note right there, just for her",
+     "consequencia": "Practice helps. And he's not alone."
+    },
+    {
+     "texto": "Say: 'Relax, nobody will notice if you mess up'",
+     "consequencia": "He gives an awkward smile. Not exactly what he wanted to hear."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Hallway near the stage",
+   "narracao": "Jimin stops pacing. He remembers the boy from Busan who debuted after just six months of training and always named Rain as his inspiration. He smiles, adjusts his in-ear and sings the note. Perfect.",
+   "falas": [
+    "That six-months kid would be proud right now."
+   ]
+  },
+  "s07b": {
+   "cenario": "Hallway near the stage",
+   "narracao": "Jimin tries the note once. Twice. On the third try, Jung Kook pops up out of nowhere and harmonizes with him. The two Busan boys, who Koreans call “Busanz,” finish the line laughing.",
+   "falas": [
+    "Busanz never sing alone.",
+    "Got it!"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutes to showtime",
+   "narracao": "Jimin will talk to ARMY at the end of the show and wants to start with something real. He asks for help. Jin walks by behind them, ready to chime in.",
+   "escolhas": [
+    {
+     "texto": "Thank ARMY for waiting, like he did the day he was discharged",
+     "consequencia": "His eyes light up: that's exactly it. He picks the words himself."
+    },
+    {
+     "texto": "Talk about CHIMMY and the yellow hoodie",
+     "consequencia": "Cute. He promises to show the hoodie on stage."
+    },
+    {
+     "texto": "“Tell one of Jin's jokes”",
+     "consequencia": "Jin applauds. Jimin panics."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage during the show",
+   "narracao": "The new note lands during the show. The stadium screams. From backstage, she sees Jimin on the big screen flash his eye smile."
+  },
+  "f_melhor": {
+   "cenario": "Backstage, after the show",
+   "narracao": "At the end of the night, Jimin hands the intern the show's setlist, signed by all seven. At the bottom, in his handwriting: “Thank you for taking care of me today, {apelido}. You're family now. And in charge of the suitcases.”",
+   "falas": [
+    "Welcome. You're officially part of the crew.",
+    "And official guardian of hyung's suitcases!"
+   ],
+   "final": {
+    "titulo": "Family (and suitcase duty)",
+    "resumo": "She becomes part of the crew and gets a setlist signed by all seven."
+   }
+  },
+  "f_bom": {
+   "cenario": "Dressing room hallway",
+   "narracao": "Jimin pulls a CHIMMY keychain out of his pocket and clips it onto her badge.",
+   "falas": [
+    "Tomorrow you check that my suitcase made it into the van. Deal?"
+   ],
+   "final": {
+    "titulo": "Suitcase guardian",
+    "resumo": "She earns Jimin's trust and a very important job: checking on his suitcase."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Crew autograph line, after the show",
+   "narracao": "The crew lines up to get the signed tour poster. When it's her turn, Jimin remembers her face but not her name, and apologizes three times. He writes “To the suitcase rescuer?” with a giant question mark.",
+   "falas": [
+    "I'll memorize your name tomorrow. Promise!"
+   ],
+   "final": {
+    "titulo": "The suitcase rescuer?",
+    "resumo": "The day ended well; the friendship is just getting started."
+   }
+  },
+  "f_pior": {
+   "cenario": "Parking lot, late night",
+   "narracao": "The crew van drives off. She looks down at her empty hands. Her backpack is still inside. Jimin, standing next to her, takes two seconds to get it and then bursts out laughing.",
+   "falas": [
+    "Now I'M the rescuer! Driver, come back!",
+    "Intern's Bon Voyage, episode one!"
+   ],
+   "final": {
+    "titulo": "The intern's Bon Voyage",
+    "resumo": "She forgets her own backpack, and Jimin finally gets his chance to rescue someone."
+   }
+  }
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "titulo": "Jin · Ep.1 — El atún que casi se desinfla",
+ "logline": "A {apelido} la asignan para ayudar a Jin, el mayor, a preparar una sorpresa para ARMY. Hay chistes de tío, un atún inflable gigante y una ponchadura en el peor momento posible.",
+ "cenas": {
+  "s01": {
+   "cenario": "Cocina del catering de la arena, mañana",
+   "narracao": "Primer día de {apelido} en el equipo de la gira, con gafete y calcomanía de {membro_favorito} incluidos. La misión: acompañar a Jin. Lo encuentra con delantal, revolviendo una olla enorme de ramyeon para el equipo técnico.",
+   "falas": [
+    "¡Buenos días! Acércate. Sí, el Worldwide Handsome también cocina.",
+    "Prueba. Cuidado, que está caliente."
+   ]
+  },
+  "s02": {
+   "cenario": "Cocina del catering",
+   "narracao": "Mientras sirve, Jin se aclara la garganta y pone una cara demasiado seria para ser verdad.",
+   "falas": [
+    "Pregunta: ¿qué obtienes si juntas sashimi con pato?",
+    "¡Un TORNADO! Porque en coreano hoe es sashimi, ori es pato, ¡y hoeori es tornado!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Carcajearte de verdad, de esas que duelen la panza",
+     "consequencia": "Él queda radiante: público conquistado."
+    },
+    {
+     "texto": "Dar una sonrisita educada",
+     "consequencia": "Se da cuenta de que el chiste no pegó al 100%."
+    },
+    {
+     "texto": "Responder seria: 'Técnicamente sería pato crudo'",
+     "consequencia": "Se lleva la mano al pecho, ofendidísimo."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Cocina del catering",
+   "narracao": "Jin se ríe de su propio chiste más fuerte que ella. Explica que lo hace a propósito: lo que más lo hace reír es ver a los demás reír.",
+   "falas": [
+    "Eres un público excelente. ¿Cuándo es tu cumpleaños?",
+    "{aniversario_dia_mes}.",
+    "Anotado. Ese día hay comida especial en el catering. Orden del mayor."
+   ]
+  },
+  "s03b": {
+   "cenario": "Pasillo del catering",
+   "narracao": "Silencio. SUGA pasa detrás de ellos con un plato de ramyeon, oye el final del chiste, no cambia la expresión y sigue caminando.",
+   "falas": [
+    "Se rio por dentro. Lo conozco. Ya fuimos a pescar juntos, sé leer ese silencio.",
+    "Está bien. Antes de que acabe el día te hago reír."
+   ]
+  },
+  "s04": {
+   "cenario": "Bodega de escenografía",
+   "narracao": "Jin revela el plan secreto del día. En la gira Wings preparaba “eventos del corazón” para ARMY, y hoy quiere repetir la idea: en pleno show, un atún inflable gigante va a aparecer en la pantalla del backstage para el bailecito de “Super Tuna”, la canción que hizo como pretexto para ir a pescar con el productor, en unos cinco minutos, en un barco.",
+   "falas": [
+    "Necesito una ayudante. Elige tu función."
+   ],
+   "escolhas": [
+    {
+     "texto": "Ensayar el bailecito de “Super Tuna” con él",
+     "consequencia": "Se vuelve el profe de baile más animado del mundo."
+    },
+    {
+     "texto": "Encargarte de la logística del atún: aire, cinta y transporte",
+     "consequencia": "A ella le toca el trabajo pesado y a él la parte divertida."
+    },
+    {
+     "texto": "Quedarte probando el ramyeon y echando porras de lejos",
+     "consequencia": "Comes muy bien. Jin ensaya e infla todo solo."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "Jin enseña los pasos en el pasillo, moviendo los brazos como aletas. j-hope pasa, se detiene, observa dos segundos y se une al ensayo sin que nadie se lo pida.",
+   "falas": [
+    "¿Hay baile y nadie me invitó?",
+    "Alumna nueva, profesor invitado. Aprobado."
+   ]
+  },
+  "s05b": {
+   "cenario": "Bodega de escenografía, aire acondicionado al máximo",
+   "narracao": "La bodega está helada. Jin desaparece un minuto y regresa con una chamarra acolchada enorme.",
+   "falas": [
+    "Hoy soy RJ. ¿Sabías que siempre anda con parka porque le da frío rápido? Yo lo diseñé, yo sé.",
+    "Ahora sí: ¿cómo inflamos este atún?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Usar la bomba de aire, con método",
+     "consequencia": "En diez minutos el atún está de pie."
+    },
+    {
+     "texto": "Intentar inflarlo soplando, para ganar tiempo",
+     "consequencia": "Te mareas como en caricatura; Jin termina con la bomba, muerto de risa."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Bodega de escenografía, una hora antes del show",
+   "narracao": "PFFFFSSSS. El atún se desinfla despacio, como un suspiro triste. A su lado, RM sostiene unas tijeras que solo agarró para abrir una caja.",
+   "falas": [
+    "Yo... lo toqué. Solo lo toqué.",
+    "¡El Dios de la Destrucción ataca a mi atún! ¡El día del evento!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Encontrar la ponchadura y parcharla con cinta, calma y aire",
+     "consequencia": "Trabajo en equipo: el atún vuelve a la vida."
+    },
+    {
+     "texto": "Proponer un plan B: corazones de papel hechos por el equipo",
+     "consequencia": "No es el atún, pero tiene corazón."
+    },
+    {
+     "texto": "Decir en voz alta: '¡La culpa es de RM!'",
+     "consequencia": "Es verdad, pero RM se pone tan triste que nadie se ríe."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Bodega de escenografía",
+   "narracao": "Cinta plateada, un poco de aire y el atún se levanta de nuevo, majestuoso. RM aplaude de lejos, sin tocar nada.",
+   "falas": [
+    "¡Worldwide Handsome y worldwide parche! ¡Qué equipo!",
+    "Yo me quedo de este lado de la sala, por seguridad."
+   ]
+  },
+  "s07b": {
+   "cenario": "Sala de producción",
+   "narracao": "El equipo recorta corazones de papel en ronda. Jin cuenta que “The Astronaut” la hizo llena de gratitud y cariño por ARMY, y que todo evento del corazón es eso también: una forma de decir gracias.",
+   "falas": [
+    "El atún era el chiste. El corazón es lo que importa. Pero el atún estaba buenísimo."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutos antes de salir",
+   "narracao": "En el backstage, Jin le pregunta a la practicante cómo cerrar su discurso de hoy. Jung Kook, a su lado, ya pone cara de que va a sufrir con la respuesta.",
+   "falas": [
+    "¿Chiste o no chiste? Decide mi destino."
+   ],
+   "escolhas": [
+    {
+     "texto": "Dejar que cuente el del tornado y prometer sostener un cartel que diga 'RÍANSE'",
+     "consequencia": "Se emociona: alguien entendió la misión."
+    },
+    {
+     "texto": "Sugerir un chiste tuyo, inventado en el momento",
+     "consequencia": "Se ríe por educación y promete mejorar tu chiste."
+    },
+    {
+     "texto": "Sugerir que hoy no cuente ningún chiste",
+     "consequencia": "Jin finge desmayarse en los brazos de nadie."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage durante el show",
+   "narracao": "Todo el estadio canta. A la hora de la sorpresa, la pantalla muestra lo que preparó el equipo, y ARMY responde con un mar de luz morada."
+  },
+  "f_melhor": {
+   "cenario": "Catering, después del show",
+   "narracao": "Jin reúne a los siete y al equipo alrededor de la olla de ramyeon de madrugada. Antes de servir, golpea la olla con el cucharón y anuncia: de ahora en adelante, {apelido} tiene lugar fijo en la mesa de la familia. El primer plato es para ella.",
+   "falas": [
+    "Regla del mayor: quien salva mi evento come primero."
+   ],
+   "final": {
+    "titulo": "Lugar fijo en la mesa",
+    "resumo": "Se vuelve de la familia: lugar asegurado en la mesa y en el corazón del equipo."
+   }
+  },
+  "f_bom": {
+   "cenario": "Salida del catering",
+   "narracao": "Jin le entrega un gafete extra, hecho a mano con pluma rosa: “Asistente oficial de chistes”.",
+   "falas": [
+    "Mañana pruebo tres chistes nuevos contigo. Prepara el corazón."
+   ],
+   "final": {
+    "titulo": "Asistente oficial de chistes",
+    "resumo": "Se convierte en la conejilla de Indias favorita de los chistes de Jin."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Catering, al día siguiente",
+   "narracao": "En el desayuno del día siguiente, Jin aparece con una libretita y prueba un chiste nuevo en la fila del catering. Cuando ella se ríe, anota algo y sigue caminando. Nadie sabe qué escribió.",
+   "falas": [
+    "Investigación de campo. Gracias por tu colaboración."
+   ],
+   "final": {
+    "titulo": "Investigación de campo",
+    "resumo": "Cumplió con el día; la amistad todavía se está calentando."
+   }
+  },
+  "f_pior": {
+   "cenario": "Pasillo de servicio, durante el cierre",
+   "narracao": "Al fondo de la bodega todavía había un disfraz de atún, el respaldo del plan original. En el ajetreo del final del show, alguien tiene que llevarlo al camión, y ella decide que puesto es más rápido. La cámara de backstage graba un atún gigante caminando solo por el pasillo.",
+   "falas": [
+    "¡EL ATÚN TIENE PIERNAS!",
+    "Le tengo miedo a muchas cosas, ¡pero a esto más!"
+   ],
+   "final": {
+    "titulo": "La practicante-atún",
+    "resumo": "Se vuelve meme interno del equipo, pero Jin jura que fue el mejor momento del día."
+   }
+  }
+ }
+}

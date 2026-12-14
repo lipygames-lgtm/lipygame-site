@@ -1,0 +1,191 @@
+{
+ "titulo": "j-hope · Ep.1 — Esperanza en las alturas",
+ "logline": "{apelido} va a acompañar a j-hope, la energía en persona. Solo que hoy hay un insecto en el camerino y una plataforma demasiado alta en el show, y el hombre-sol les tiene miedo a los dos.",
+ "cenas": {
+  "s01": {
+   "cenario": "Sala de ensayo de la arena, mañana",
+   "narracao": "Primer día de {apelido} como practicante de la gira, con una calcomanía de {membro_favorito} en el gafete. Hoy le toca acompañar a j-hope. Ni siquiera tiene que buscarlo: su voz llega primero, saludando al equipo igual que cuando abre los shows.",
+   "falas": [
+    "I'm your hope, you're my hope, I'm j-hope! ¡Buenos días, equipo! ¡Buenos días, practicante nueva!"
+   ]
+  },
+  "s02": {
+   "cenario": "Sala de ensayo",
+   "narracao": "Pone música y empieza el calentamiento con todo el equipo en ronda. Y entonces la mira directo a ella.",
+   "falas": [
+    "¡La practicante también calienta! ¡Ven!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Entrar a la ronda aunque no sepas bailar",
+     "consequencia": "Él celebra como si fuera un estadio lleno."
+    },
+    {
+     "texto": "Aplaudir al ritmo, desde afuera",
+     "consequencia": "Ayuda al ambiente, pero él sigue llamándote."
+    },
+    {
+     "texto": "Decir que vas a grabar en vez de bailar",
+     "consequencia": "Él hace un puchero de decepción súper exagerado."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Sala de ensayo",
+   "narracao": "Le enseña un paso básico de street dance, despacito, contando con los dedos. Le cuenta que empezó en un grupo underground llamado Neuron, después de años de clases, y que la calle es la raíz de todo para él.",
+   "falas": [
+    "¿Cuál es la era que más amas?",
+    "{era_favorita}.",
+    "¡Entonces ahora vas a crear un paso en su honor!"
+   ],
+   "escolhas": [
+    {
+     "texto": "Crear un paso desde cero, aunque salga chueco",
+     "consequencia": "Él copia su paso y le pone nombre: 'el paso de la practicante'."
+    },
+    {
+     "texto": "Copiar un paso famoso de esa era y listo",
+     "consequencia": "Él aplaude, pero quería ver el tuyo."
+    }
+   ]
+  },
+  "s03b": {
+   "cenario": "Sala de ensayo",
+   "narracao": "Jimin entra en pleno calentamiento y lo jalan a la ronda al instante. Los dos bailan juntos mientras el equipo acompaña con palmas.",
+   "falas": [
+    "Aquí todo el mundo baila. ¡Hasta quien aplaude está bailando con las manos!",
+    "Eso se lo dice a todos. Y funciona."
+   ]
+  },
+  "s04": {
+   "cenario": "Camerino de j-hope",
+   "narracao": "En el camerino, un escarabajo aterriza justo en medio del espejo. j-hope se congela. Ya ha contado que les tiene miedo a los insectos, a las alturas y a los ruidos repentinos. Ahora está inmóvil, sosteniendo una brocha de maquillaje como si fuera una espada.",
+   "falas": [
+    "No. Te. Muevas."
+   ],
+   "escolhas": [
+    {
+     "texto": "Agarrar un vaso y un papel y sacar al escarabajo, con calma",
+     "consequencia": "Misión cumplida sin ningún susto."
+    },
+    {
+     "texto": "Gritar junto con él",
+     "consequencia": "Su grito es justo el ruido repentino que faltaba."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Camerino de j-hope",
+   "narracao": "Sueltan al escarabajo afuera, sin un rasguño. j-hope suelta el aire como quien acaba de terminar una gira.",
+   "falas": [
+    "Hoy tú fuiste mi esperanza. Y mira que esperanza es mi nombre."
+   ]
+  },
+  "s05b": {
+   "cenario": "Camerino de j-hope",
+   "narracao": "¡AAAAH! Los dos gritan al mismo tiempo. RM aparece en la puerta, ve la escena, atrapa al escarabajo con un vaso con toda la calma del mundo y lo saca. Por primera vez en la historia, nada se rompe cuando RM toca algo.",
+   "falas": [
+    "¿Ves? A veces el Dios de la Destrucción también salva."
+   ]
+  },
+  "s06": {
+   "cenario": "Debajo del escenario, zona de la plataforma",
+   "narracao": "Producción muestra la novedad del show: hoy j-hope entra en una plataforma que sube muy alto sobre el público. Él mira hacia arriba. Altísimo. Y les tiene miedo a las alturas.",
+   "escolhas": [
+    {
+     "texto": "Recordarle que ya saltó en bungee desde una torre de 63 m en un Run BTS! de 2015, muerto de miedo",
+     "consequencia": "Él recuerda que ya venció algo más grande."
+    },
+    {
+     "texto": "Sugerirle que mire a ARMY, no hacia abajo",
+     "consequencia": "Buen consejo; decide probar."
+    },
+    {
+     "texto": "Decir: 'Tranqui, ni es tan alto, unos 20 metros nada más'",
+     "consequencia": "Se pone pálido como en caricatura y va solo a hacer la prueba. Ella no ve cómo le fue."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Debajo del escenario",
+   "narracao": "j-hope se ríe y saca el pecho. Si ya enfrentó 63 metros de bungee, una plataforma es pan comido. Ella recuerda una entrevista en la que él dijo que ARMY es la razón por la que puede seguir adelante. Él mira las gradas como si ya estuvieran llenas.",
+   "falas": [
+    "Desde allá arriba voy a ver a todos. Vale la pena el miedo."
+   ]
+  },
+  "s07b": {
+   "cenario": "Plataforma en prueba",
+   "narracao": "En la prueba, la plataforma sube despacio. Él se agarra fuerte del barandal, respira y mira las gradas todavía vacías. Ella recuerda que él contó que el servicio militar le enseñó a encontrar felicidad en las cosas pequeñas. Baja sonriendo.",
+   "falas": [
+    "Cosa pequeña de hoy: ¡no miré hacia abajo!"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutos antes de salir",
+   "narracao": "Antes de subir a la plataforma, j-hope le pide que elija lo primero que va a gritar desde arriba. V escucha todo, aguantándose las ganas de opinar.",
+   "escolhas": [
+    {
+     "texto": "La frase de siempre: “I'm your hope, you're my hope, I'm j-hope!”",
+     "consequencia": "Lo clásico es clásico. Él la señala: perfecto."
+    },
+    {
+     "texto": "Un “Hola” bien animado en el idioma de la ciudad",
+     "consequencia": "Qué tierno. Practica la pronunciación tres veces."
+    },
+    {
+     "texto": "“¡CUIDADO, UN INSECTO!”",
+     "consequencia": "V se muere de risa. j-hope finge que no escuchó."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage durante el show",
+   "narracao": "La plataforma sube. Desde lo alto, j-hope abre los brazos sobre un mar de luz morada. Si tiene miedo, nadie lo nota."
+  },
+  "f_melhor": {
+   "cenario": "Sala de ensayo, después del show",
+   "narracao": "Después del show, la sala de ensayo se vuelve fiesta. j-hope llama a la practicante al centro de la ronda y la presenta: “la nueva integrante de la familia”. Ella le da una notita que escribió durante el día. Él la lee y recuerda las cartas que recibió en el servicio: ARMY de verdad pone el corazón en sus cartas. Antes de irse, promete: el {aniversario_dia_mes} habrá coreografía especial de cumpleaños.",
+   "falas": [
+    "La familia baila junta. ¡Bienvenida, {apelido}!"
+   ],
+   "final": {
+    "titulo": "La ronda de la familia",
+    "resumo": "Ella pasa a ser parte de la familia: lugar asegurado en la ronda y coreografía de cumpleaños prometida."
+   }
+  },
+  "f_bom": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "j-hope le pega en el gafete una calcomanía de MANG, el caballito enmascarado que él diseñó. MANG viene de “esperanza” en coreano.",
+   "falas": [
+    "Ahora eres oficialmente del equipo de la esperanza. Patrulla antiinsectos incluida."
+   ],
+   "final": {
+    "titulo": "Patrulla de la esperanza",
+    "resumo": "Se gana la confianza de j-hope y el puesto de protectora oficial contra insectos."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Sala de ensayo vacía, después del show",
+   "narracao": "Regresa por el radio que olvidó y encuentra a j-hope solo, repitiendo el paso del calentamiento de la mañana. Él señala el espacio a su lado frente al espejo. Una canción, solo una, y cada quien se va por su lado.",
+   "falas": [
+    "Mañana, calentamiento a las nueve. ¡No faltes!"
+   ],
+   "final": {
+    "titulo": "Calentamiento a las nueve",
+    "resumo": "Hizo su trabajo; la amistad todavía está calentando."
+   }
+  },
+  "f_pior": {
+   "cenario": "Pasillo de los camerinos, final de la noche",
+   "narracao": "En el ajetreo del final del show, ve una cosita negra en el hombro de j-hope y grita “¡INSECTO!”. Todo el pasillo pega un brinco. Era un pedacito de confeti. j-hope se ríe tanto que tiene que sentarse en el piso.",
+   "falas": [
+    "¡Fue el mejor susto de la gira!",
+    "¡Ahora entiendes mi sufrimiento!"
+   ],
+   "final": {
+    "titulo": "Alarma antiinsectos oficial",
+    "resumo": "Se convierte en la alarma más sensible de la gira. j-hope jura que nunca se sintió tan comprendido."
+   }
+  }
+ }
+}

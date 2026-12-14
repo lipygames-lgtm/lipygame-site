@@ -1,0 +1,179 @@
+{
+ "titulo": "SUGA · Ep.1 — The Studio of Silence",
+ "logline": "{apelido} is assigned to the makeshift studio where SUGA is fine-tuning the show's sounds. He barely talks, and she has to learn to hear what goes unsaid. Careful with the milk.",
+ "cenas": {
+  "s01": {
+   "cenario": "Tech room turned studio, morning",
+   "narracao": "{apelido}'s first day on the tour crew. The producer points to a door at the end of the hallway: “Today you're supporting SUGA. He's working on the opening sounds. Talk less, listen more.” Through the crack, she sees a keyboard, two monitors and someone in a cap and headphones, completely still."
+  },
+  "s02": {
+   "cenario": "Studio door",
+   "narracao": "He's in the middle of an idea. You can tell by the way his foot keeps the beat.",
+   "escolhas": [
+    {
+     "texto": "Knock softly and wait for him to take off his headphones",
+     "consequencia": "He notices the care and waves her in."
+    },
+    {
+     "texto": "Leave a note on the door: 'I'm right outside if you need me'",
+     "consequencia": "He reads it later, but the morning goes by without a word."
+    },
+    {
+     "texto": "Walk in talking: 'Hi! I'm the new intern! So nice to meet you! Can I help?'",
+     "consequencia": "He pauses the music, looks up, and only says: 'Snack. Later.' The morning ends right there."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Makeshift studio",
+   "narracao": "SUGA takes off his headphones, nods and points to a chair. He plays eight seconds of a beat and looks at her, waiting. The crew says he has over 160 credits as a songwriter and producer. He asks just one thing.",
+   "falas": [
+    "Favorite song?",
+    "{musica_favorita}.",
+    "Hm. Good."
+   ]
+  },
+  "s03b": {
+   "cenario": "Studio hallway",
+   "narracao": "The door stays shut. Instead, j-hope shows up and walks into the studio without knocking, with the energy of an entire concert. SUGA doesn't even flinch: he seems used to it. Through the crack, she sees SUGA point at j-hope and then at her, as if to say “learn from him, but not too much.”",
+   "falas": [
+    "Morning, studio! Morning, intern! Has he said anything yet? No? Normal!"
+   ]
+  },
+  "s04": {
+   "cenario": "Crew snack table",
+   "narracao": "Snack time. She needs to bring something to the studio. On the table: cookies with a glass of milk, or a really spicy Korean snack.",
+   "escolhas": [
+    {
+     "texto": "Bring the spicy one",
+     "consequencia": "Spot on: he eats without saying a word, which is a compliment."
+    },
+    {
+     "texto": "Bring cookies with milk",
+     "consequencia": "She remembers who SHOOKY is a little too late."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Makeshift studio",
+   "narracao": "SUGA eats in silence, satisfied. Jung Kook shows up, drawn by the smell. On In the SOOP in 2020, the two showed they can cook, and apparently they can also fight over food. There's one single piece left in the bowl.",
+   "falas": [
+    "Hyung, next time let's cook for the whole crew.",
+    "Hm. Maybe. If you do the dishes."
+   ],
+   "escolhas": [
+    {
+     "texto": "Leave the last piece for SUGA",
+     "consequencia": "He accepts with the tiniest nod. Coming from him, that's basically a standing ovation."
+    },
+    {
+     "texto": "Leave the last piece for Jung Kook",
+     "consequencia": "JK celebrates. SUGA stares at the empty bowl for a long few seconds."
+    }
+   ]
+  },
+  "s05b": {
+   "cenario": "Makeshift studio",
+   "narracao": "SUGA looks at the milk. Then at her. Then, very slowly, he points at the SHOOKY keychain hanging from his backpack: the little cookie he designed, who hates milk.",
+   "falas": [
+    "...Seriously?"
+   ]
+  },
+  "s06": {
+   "cenario": "Makeshift studio, two hours before the show",
+   "narracao": "The screen freezes. The show's intro file won't open. SUGA crosses his arms and stares at the computer without blinking.",
+   "falas": [
+    "It doesn't like me. The computer."
+   ],
+   "escolhas": [
+    {
+     "texto": "Look for the backup on the crew's USB drive",
+     "consequencia": "She follows production protocol and finds it."
+    },
+    {
+     "texto": "Hum the part she heard that morning to help rebuild it",
+     "consequencia": "She remembers it perfectly. He raises an eyebrow, impressed."
+    },
+    {
+     "texto": "Turn the computer off and on again, over and over",
+     "consequencia": "The computer gives up for good."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Makeshift studio",
+   "narracao": "The file opens. SUGA slowly lets out a breath. Without a word, he grabs his phone and shows her a photo: Holly, his poodle, draped around his neck like a scarf, just like the video he posted in 2022. It's his way of saying thanks.",
+   "falas": [
+    "Thanks."
+   ]
+  },
+  "s07b": {
+   "cenario": "Makeshift studio",
+   "narracao": "No way around it: they'll have to redo the part. SUGA picks up a guitar from the corner. He started learning a few years ago and already played for ARMY on a livestream in 2020. Note by note, the intro comes back to life."
+  },
+  "s08": {
+   "cenario": "Makeshift studio, 30 minutes before the show",
+   "narracao": "The intro has two versions. SUGA plays A, then B, and looks at her. The question is in his eyes.",
+   "falas": [
+    "A or B. Don't overthink it."
+   ],
+   "escolhas": [
+    {
+     "texto": "Pick B and explain why in one sentence",
+     "consequencia": "He nods. B goes into the show."
+    },
+    {
+     "texto": "Say they're both perfect",
+     "consequencia": "True, but not helpful. He picks on his own."
+    },
+    {
+     "texto": "Ask to hear version C",
+     "consequencia": "There is no version C. He stays silent for three seconds."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Sound desk in the middle of the crowd, during the show",
+   "narracao": "The lights go out and the intro echoes through the stadium. ARMY screams before the first note even ends. Up on stage, SUGA glances once toward the sound desk."
+  },
+  "f_melhor": {
+   "cenario": "Makeshift studio, after the show",
+   "narracao": "All seven squeeze into the tiny studio. SUGA opens the intro file and shows the session name: “intro_{apelido}”. RM explains that's how he says “you're part of the crew.” Someone mentions that every March 9 he quietly makes donations; it's the same way: caring without making a fuss. SUGA just nods. She gets it.",
+   "final": {
+    "titulo": "intro_{apelido}",
+    "resumo": "She joins the family in the most SUGA way possible: with her name on the show file."
+   }
+  },
+  "f_bom": {
+   "cenario": "Studio hallway, night",
+   "narracao": "On the way out, SUGA stops at the studio door and points to a chair inside. Then to the next city's schedule. Translation: “that chair is yours.”",
+   "final": {
+    "titulo": "The studio chair",
+    "resumo": "She becomes the person who understands his silence and gets a permanent seat in the studio."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Sound desk, after the show",
+   "narracao": "During teardown, she finds a sticky note on the crew's USB drive, in SUGA's tiny handwriting: “backup. always.” Underneath, a small doodle of a cookie. It's a scolding and affection at the same time.",
+   "falas": [
+    "Lesson of the day. Free of charge."
+   ],
+   "final": {
+    "titulo": "backup. always.",
+    "resumo": "Day one done; she hasn't figured SUGA out yet, but she got a sticky note from him."
+   }
+  },
+  "f_pior": {
+   "cenario": "Catering, late night",
+   "narracao": "Wanting to make up for the day, she brings a snack to the studio as a gift. In her rush, she grabs the wrong tray: cookies with milk. Again. Jimin sees it and has to hold onto the wall. For the first time all day, SUGA laughs out loud.",
+   "falas": [
+    "You're doing this on purpose.",
+    "SHOOKY has a new nemesis!"
+   ],
+   "final": {
+    "titulo": "SHOOKY's nemesis",
+    "resumo": "She becomes known as the little cookie's rival, but she got the loudest laugh of the tour out of SUGA."
+   }
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "titulo": "RM · Ep.1 — El Dios de la Destrucción y la libreta perdida",
+ "logline": "En su primer día como practicante de la gira, a {apelido} la asignan para acompañar al líder. Entre una silla rota, un paseo en bicicleta y una libreta que desaparece antes del show, descubre que liderar también es saber reírse de uno mismo.",
+ "cenas": {
+  "s01": {
+   "cenario": "Entrada de servicio de la arena, mañana de show",
+   "narracao": "Primer día de {apelido} como practicante del equipo del Arirang World Tour. En el gafete, una calcomanía de {membro_favorito} que no se atrevió a quitar. La productora le da la misión del día: acompañar a RM, el líder. Y ahí viene él, llegando en bicicleta por la rampa de carga, con el casco chueco.",
+   "falas": [
+    "¡Buenos días! ¿Tú eres la practicante nueva? Mucho gusto, soy RM. Hoy te voy a dar trabajo, te aviso."
+   ]
+  },
+  "s02": {
+   "cenario": "Camerino de BTS, minutos después",
+   "narracao": "RM se sienta en una silla plegable para quitarse el casco. CRAC. La silla se desarma completa y él queda sentado en el piso, entre las piezas, mirando hacia arriba con la cara más inocente del mundo.",
+   "falas": [
+    "...Te juro que solo me senté."
+   ],
+   "escolhas": [
+    {
+     "texto": "Reírte con él y acercarle otra silla",
+     "consequencia": "Se da cuenta de que puede ser él mismo contigo."
+    },
+    {
+     "texto": "Fingir que no viste nada, súper profesional",
+     "consequencia": "Educado, pero él se queda apenado solo."
+    },
+    {
+     "texto": "Anotar en el reporte: 'silla derrotada por el líder, 8:02'",
+     "consequencia": "Ve la libreta y se pone todavía más rojo."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Camerino de BTS",
+   "narracao": "Los dos se ríen tanto que un técnico de sonido se asoma por la puerta. RM cuenta que las fans ya tienen un nombre para eso: God of Destruction, el Dios de la Destrucción.",
+   "falas": [
+    "Intento tener cuidado, pero las cosas simplemente... se rinden cerca de mí.",
+    "¿Y tú? ¿Cuál es tu era favorita?",
+    "{era_favorita}.",
+    "Buena elección. Cada era es un pedacito de nosotros. Elegiste un pedacito bonito."
+   ]
+  },
+  "s03b": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "RM recoge las piezas solo. Jin pasa por el pasillo, ve la escena y ni siquiera deja de caminar.",
+   "falas": [
+    "¿Otra víctima? Pobre silla.",
+    "¡Ya estaba débil!",
+    "Bueno... al menos ahora sabes por qué me dicen Dios de la Destrucción."
+   ]
+  },
+  "s04": {
+   "cenario": "Sala de producción, fin de la mañana",
+   "narracao": "La prueba de sonido es hasta las 16:00. RM tiene la tarde libre y quiere usarla a su manera: esté donde esté en el mundo, busca un museo o una galería. Hoy hay una exposición cerca de la arena. La misión de la practicante: llevar y traer al líder a tiempo.",
+   "falas": [
+    "Yo no manejo, así que... el transporte lo decides tú."
+   ],
+   "escolhas": [
+    {
+     "texto": "Planear una ruta en bici por el parque hasta la galería",
+     "consequencia": "Él suelta la sonrisa más grande del día."
+    },
+    {
+     "texto": "Pedir el carro de producción: el horario es el horario",
+     "consequencia": "Seguro y puntual; él acepta, medio desanimado."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Parque de la ciudad, ciclovía",
+   "narracao": "Pedaleando sin prisa, RM se detiene tres veces: una para mirar un árbol, otra para leer un letrero y otra solo para respirar. Cuenta que hizo una canción llamada “Bicycle” como regalo para ARMY en el FESTA de 2021, y que quería que se volviera la canción de bicicleta de cada quien.",
+   "falas": [
+    "¿Qué canción pondrías para pedalear?",
+    "{musica_favorita}.",
+    "Entonces esa es tu canción de bicicleta. Trato hecho."
+   ]
+  },
+  "s05b": {
+   "cenario": "Van de producción, camino a la galería",
+   "narracao": "En el tráfico, RM cuenta que aprendió inglés viendo Friends: primero con subtítulos en coreano, luego en inglés y luego sin subtítulos. Entonces voltea hacia ella con cara de profesor.",
+   "falas": [
+    "Pregunta de examen: ¿cuál era mi personaje favorito de Friends?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“¡Chandler!”",
+     "consequencia": "Correcto. 'Aprobada. Estudiaste.' En la galería se queda diez minutos en silencio frente a un cuadro."
+    },
+    {
+     "texto": "“¿Joey?”",
+     "consequencia": "Finge desmayarse en el asiento. 'Nada que ver. ¡Chandler!'"
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Camerino, una hora antes del show",
+   "narracao": "De vuelta en la arena, RM revuelve la mochila. Desapareció la libretita donde anotó lo que quería decirle a ARMY al final del show. Se ríe de nervios y recuerda que hasta perdió el pasaporte en un viaje de Bon Voyage.",
+   "falas": [
+    "Pierdo todo. Todo. Pero esa libreta la necesitaba."
+   ],
+   "escolhas": [
+    {
+     "texto": "Recorrer con calma su camino desde la mañana",
+     "consequencia": "Recuerdas un detalle que nadie más recordó."
+    },
+    {
+     "texto": "Sugerirle que improvise, desde el corazón",
+     "consequencia": "Le gusta la idea, pero se siente inseguro."
+    },
+    {
+     "texto": "Salir corriendo por el pasillo gritando '¡LIBRETA!'",
+     "consequencia": "Medio equipo se detiene a mirar. La libreta no aparece y RM decide hablar sin ella."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Rincón del camerino, junto a la pila de piezas",
+   "narracao": "Ella va hasta la pila de piezas de la silla rota de la mañana. Hasta abajo, arrugadita, está la libreta. Se le cayó del bolsillo en el momento del CRAC.",
+   "falas": [
+    "¡La silla se vengó! ¡Escondió mi libreta!",
+    "Salvaste el show. En serio."
+   ]
+  },
+  "s07b": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "RM respira hondo y se recarga en la pared. Ella recuerda que, en la ONU, en 2018, él dijo que tal vez se había equivocado ayer, pero que el yo de ayer seguía siendo él. Parece que él está recordando lo mismo ahora.",
+   "falas": [
+    "Entonces hoy hablo sin libreta. El yo sin libreta también soy yo.",
+    "¿Y si se te olvida algo?",
+    "Entonces ARMY lo recuerda por mí. Siempre lo recuerda."
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutos antes de salir",
+   "narracao": "Los siete se reúnen en el backstage. Antes de salir, RM voltea hacia la practicante: quiere una palabra suya para ponerla en su discurso de hoy.",
+   "falas": [
+    "Una palabra. La primera que se te ocurra."
+   ],
+   "escolhas": [
+    {
+     "texto": "“Borahae.” Y explicas bien: V la inventó en 2016, porque el morado es el último color del arcoíris",
+     "consequencia": "V escucha, te señala y levanta el pulgar."
+    },
+    {
+     "texto": "“Gracias.” Por todo, por esperar, por volver",
+     "consequencia": "Simple y sincero. RM lo anota en su brazo con pluma."
+    },
+    {
+     "texto": "“...¿Papa?”",
+     "consequencia": "RM parpadea tres veces. 'Papa. Okey. Ya veré cómo.'"
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage durante el show",
+   "narracao": "El estadio se vuelve un océano de luz morada con las ARMY Bombs. Desde el backstage, ella ve a RM en la pantalla. Al final, él le habla al público, y ella reconoce la palabra que le dio."
+  },
+  "f_melhor": {
+   "cenario": "Backstage, después del show",
+   "narracao": "Antes de irse, RM llama a la practicante al círculo de los siete. Anuncia que ella salvó el día y le entrega un gafete nuevo: en lugar de “practicante”, dice “{apelido} — equipo Bangtan”. En la agenda de la gira, RM escribe: “{aniversario_dia_mes}: cumpleaños de {apelido}. Avisarle a todos.”",
+   "falas": [
+    "Bienvenida a la familia. La silla no lo logró, pero tú sí."
+   ],
+   "final": {
+    "titulo": "Equipo Bangtan",
+    "resumo": "Pasa a ser parte fija del equipo y se gana un lugar en el círculo de los siete."
+   }
+  },
+  "f_bom": {
+   "cenario": "Salida de la arena, noche",
+   "narracao": "RM le agradece con una reverencia y le da el folleto de la exposición, con un mensaje al reverso: “Próxima ciudad, próximo museo. Tú eliges la ruta.”",
+   "falas": [
+    "Compañera oficial de paseos. No puedes decir que no."
+   ],
+   "final": {
+    "titulo": "Compañera de paseos",
+    "resumo": "Se gana la confianza del líder y se vuelve su compañía oficial de museos en la gira."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Museo de la ciudad, al día siguiente",
+   "narracao": "A la mañana siguiente, producción manda a la practicante a entregar un cronograma en el vestíbulo de un museo. Ahí está RM, solo frente a un cuadro. Levanta la mano en un saludo rápido y vuelve al silencio. No la invitaron, pero él recordó su nombre.",
+   "falas": [
+    "Buenos días, {apelido}. Nos vemos más tarde."
+   ],
+   "final": {
+    "titulo": "Primer día, misión cumplida",
+    "resumo": "Todavía sin grandes lazos, pero sobrevivió y él recuerda su nombre."
+   }
+  },
+  "f_pior": {
+   "cenario": "Pasillo de los camerinos, final de la noche",
+   "narracao": "Corriendo a devolver un radio, la practicante se tropieza con un cable y tira, en efecto dominó, una fila entera de sillas plegables. Nadie sale lastimado. Solo las sillas. RM mira la escena, conmovido de orgullo.",
+   "falas": [
+    "¡Tengo una sucesora!",
+    "¡Diosa de la Destrucción en entrenamiento!"
+   ],
+   "final": {
+    "titulo": "La heredera de la destrucción",
+    "resumo": "Termina el día con un apodo nuevo y un regañito de producción, pero al líder le encantó."
+   }
+  }
+ }
+}

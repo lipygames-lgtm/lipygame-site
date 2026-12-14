@@ -1,0 +1,268 @@
+{
+ "rm": {
+  "positiva": {
+   "p1": "Haha, tadi keren banget, {apelido}! Aku suka kerja bareng kamu.",
+   "p2": "Lihat deh... kita bakal cocok. Aku bisa merasakannya.",
+   "p3": "Begitulah cara membangun tim. Aku catat ya, oke?",
+   "p4": "Serius? Cara berpikir yang manis. Aku baru mau bilang hal yang sama!",
+   "p5": "Iya! Hari ini aku belajar sesuatu dari kamu.",
+   "p6": "Mantap, {apelido}. Bahkan God of Destruction pun terkesan."
+  },
+  "neutra": {
+   "n1": "Hmm, menarik... biar aku pikirkan sebentar.",
+   "n2": "Oh, oke. Kita bisa lewat jalan itu juga.",
+   "n3": "Aku paham maksudmu. Itu salah satu jalan, kan?",
+   "n4": "Pilihan yang menarik. Kita lihat ke mana ini membawa kita.",
+   "n5": "Hmm. Aku belum pernah melihatnya dari sisi itu.",
+   "n6": "Oke, oke. Aku percaya sama kamu, ayo jalan."
+  },
+  "negativa": {
+   "g1": "Ha, oke, yang ini memang pantas buatku! Ayo ulang lagi, santai aja.",
+   "g2": "Tidak apa-apa, aku juga sering salah kok. Lanjut yuk.",
+   "g3": "Hehe... yah, setidaknya seru.",
+   "g4": "Bukan yang kuharapkan, tapi aku juga menertawakan diriku sendiri.",
+   "g5": "Ups. Namanya juga terjadi, kita sesuaikan sambil jalan.",
+   "g6": "Itu lucu, ayolah! Tidak ada yang perlu tahu... kecuali seluruh kru."
+  },
+  "ociosa1": {
+   "o1": "Mikirnya keras ya? Boleh kok ikuti kata hatimu.",
+   "o2": "Tidak usah buru-buru, tapi acaranya tidak akan menunggu selamanya, lho.",
+   "o3": "Hmm... aku juga bakal begitu. Keputusan yang berat!",
+   "o4": "Tarik napas. Jawabannya biasanya sudah ada di dalam."
+  },
+  "ociosa2": {
+   "u1": "Masih di situ? Aku sampai sempat peregangan di sini.",
+   "u2": "Lihat, aku mau mulai menghitung peti-peti di arena...",
+   "u3": "Oke, pilih kapan pun kamu mau. Aku tunggu, naik sepeda kalau perlu.",
+   "u4": "Aku bakal menulis puisi di buku catatan sementara kamu berpikir."
+  }
+ },
+ "jin": {
+  "positiva": {
+   "p1": "Luar biasa! Matamu mata seniman, hampir sebagus mataku.",
+   "p2": "Tepuk tangan, dong! Aku sudah tahu kamu punya bakat.",
+   "p3": "Yang itu layak masuk panggung. Dan aku tahu satu-dua hal soal panggung.",
+   "p4": "Suka banget! Nanti kuceritakan saat makan malam sebagai lelucon. Lelucon yang bagus, tentu saja.",
+   "p5": "Sempurna! Sudah kubilang: kru baru memang yang terbaik.",
+   "p6": "Wow. Kamu boleh tetap di tim, tapi gelar worldwide handsome tetap punyaku."
+  },
+  "neutra": {
+   "n1": "Hmm, berani... biar kunilai dengan wajah kritikus.",
+   "n2": "Menarik! Enam setengah dari sepuluh, dengan potensi.",
+   "n3": "Begitu ya. Gayanya beda, tapi patut dihormati.",
+   "n4": "Ehem... oke. Aku pura-pura ini memang sudah kurencanakan dari awal.",
+   "n5": "Bukan pilihan yang bakal kupilih, tapi siapa aku untuk menghakimi? Cuma sedikit.",
+   "n6": "Betul, betul. Penonton menunggu bab-bab berikutnya!"
+  },
+  "negativa": {
+   "g1": "Ups! Tapi tidak apa-apa, karya agung pun mulai dari draf.",
+   "g2": "Hahaha, yang itu masuk koleksi leluconku, dengan penuh sayang.",
+   "g3": "Hampir! Aku juga pernah salah di depan banyak orang. Selamat, tetap ganteng seperti biasa.",
+   "g4": "Hmm. Anggap saja tadi adegan komedi. Tepuk tangan!",
+   "g5": "Santai, kadang di dapur juga ada yang gosong. Dikerok lalu lanjut.",
+   "g6": "Itu lucu! Rahasia kita... dan sekitar lima puluh teknisi."
+  },
+  "ociosa1": {
+   "o1": "Berpikir? Sementara itu aku sudah dapat tiga ide cemerlang.",
+   "o2": "Tirai sebentar lagi naik, lho! Kira-kira saat rambutku sudah siap.",
+   "o3": "Santai, santai. Bahkan tuna pun berpikir sebelum berenang.",
+   "o4": "Boleh kuberi tip? Memilih itu bagian paling indah. Hampir seindah aku."
+  },
+  "ociosa2": {
+   "u1": "Masih di situ? Aku sudah latihan lelucon baru dan sudah lupa.",
+   "u2": "Aku manfaatkan kesempatan untuk berpose demi sejarah. Selesai, silakan pilih sekarang.",
+   "u3": "Kalau kamu makin lama, aku mulai bersenandung. Tidak ada yang mau itu. Atau mau?",
+   "u4": "Aku tunggu. Kesabaranku kesabaran aktor, bertahan sampai akhir bab."
+  }
+ },
+ "suga": {
+  "positiva": {
+   "p1": "...Bagus.",
+   "p2": "Hmm. Aku suka.",
+   "p3": "...Serius? Berhasil.",
+   "p4": "Oke. Kamu hebat, {apelido}.",
+   "p5": "Iya. Itu dia.",
+   "p6": "...Hmpf. Yang ini pun aku tidak akan protes."
+  },
+  "neutra": {
+   "n1": "...Oke.",
+   "n2": "Hmm. Bisa jadi.",
+   "n3": "Oke. Jalan.",
+   "n4": "...A atau B. Kamu memilih salah satunya.",
+   "n5": "Hmm. Cukup baik.",
+   "n6": "Oke, oke. Santai."
+  },
+  "negativa": {
+   "g1": "...Serius?",
+   "g2": "Hmm. Itu sebuah pilihan.",
+   "g3": "...Haha. Oke, itu bagus dengan cara yang salah.",
+   "g4": "Tidak apa-apa. Namanya terjadi. Kita sesuaikan.",
+   "g5": "Bukan akhir dunia. Tarik napas.",
+   "g6": "...Aku pura-pura tidak lihat. Bohong. Aku lihat, tapi tidak apa-apa."
+  },
+  "ociosa1": {
+   "o1": "...Ini lama juga.",
+   "o2": "Tidak perlu setegang itu. Pilih saja.",
+   "o3": "Hmm. Aku ketiduran? Tidak. Cuma menunggu.",
+   "o4": "A atau B. Jangan terlalu dipikirkan."
+  },
+  "ociosa2": {
+   "u1": "...Aku rebahan di sini sebentar. Kabari aku.",
+   "u2": "Aku sempat menyusun satu melodi utuh.",
+   "u3": "Oke. Aku masih di sini. Sayangnya... atau untungnya.",
+   "u4": "...Kamu belum memilih juga? Serius?"
+  }
+ },
+ "j-hope": {
+  "positiva": {
+   "p1": "Yeay! Itu keren banget, {apelido}! Energinya meledak!",
+   "p2": "Iya, iya! Senyum ini tidak mau pergi dari wajahku!",
+   "p3": "Pilihan yang luar biasa! Harinya jadi sepuluh kali lebih cerah!",
+   "p4": "Sudah kuduga! Kamu punya bakat membawa harapan untuk kru!",
+   "p5": "Aaah, suka banget! Ayo, bareng-bareng, tenaga penuh!",
+   "p6": "Berikan energi itu padaku! Hari ini kita bersinar!"
+  },
+  "neutra": {
+   "n1": "Ooh, menarik! Kita lihat bagaimana jadinya!",
+   "n2": "Hmm, oke! Kita bisa membuatnya berhasil, kan?",
+   "n3": "Keren! Satu langkah demi satu langkah, aman!",
+   "n4": "Hmm! Tidak menyangka yang itu... tapi ayo tetap jalan!",
+   "n5": "Oke, oke! Tanpa panik, tanpa drama, hanya ritme!",
+   "n6": "Aaah, bagus! Aku penasaran apa selanjutnya!"
+  },
+  "negativa": {
+   "g1": "Ups! Hahaha, tidak apa-apa, kita bangkit lagi!",
+   "g2": "Aduh! Tidak masalah, tersandung pun bisa jadi langkah dance!",
+   "g3": "Aduh... yah, setidaknya seru, kan?",
+   "g4": "Santai, santai! Tarik napas, kita coba lagi dengan energi lebih!",
+   "g5": "Hmm, bukan yang itu! Tapi aku suka keberanianmu!",
+   "g6": "Uuuh! Tidak apa-apa! Yang penting kita tertawa bareng!"
+  },
+  "ociosa1": {
+   "o1": "Mikir ya? Ayo, aku sudah semangat banget di sini!",
+   "o2": "Hai, hai! Aku menyemangatimu dari sini, lho!",
+   "o3": "Pikirkan baik-baik! Tanpa tekanan, cuma sedikit buru-buru!",
+   "o4": "Aku joget sebentar sambil menunggu. Selesai!"
+  },
+  "ociosa2": {
+   "u1": "Masih berpikir? Aku sudah pemanasan tiga kali, hahaha!",
+   "u2": "Aku bahkan sudah mulai memikirkan langkah-langkah koreografi berikutnya!",
+   "u3": "Halooo! Ada orang? Aku di sini, loncat-loncat menunggu!",
+   "u4": "Oke, aku hitung sampai sepuluh... satu, dua, tiga... ups, lupa hitungan!"
+  }
+ },
+ "jimin": {
+  "positiva": {
+   "p1": "Aaah, manis banget! Aku jadi terharu, serius!",
+   "p2": "Terima kasih, {apelido}! Untuk membuatku bahagia itu butuh sedikit saja, lihat.",
+   "p3": "Wow, kamu baik sekali. Mataku sampai hilang saking banyak tersenyum.",
+   "p4": "Aku... aku suka banget yang itu. Terima kasih sudah memikirkanku!",
+   "p5": "Ah, aku mau menangis bahagia. Stop!",
+   "p6": "Aku senang sekali kamu ada di sini hari ini!"
+  },
+  "neutra": {
+   "n1": "Hmm... oke, paham! Kayaknya bakal berhasil.",
+   "n2": "Oh, oke! Aku coba mengikuti, ya?",
+   "n3": "Menarik... biar aku pikirkan baik-baik.",
+   "n4": "Oke! Aku percaya sama kamu, walau masih agak gugup.",
+   "n5": "Hmm, aku tidak yakin... tapi kita coba, ya?",
+   "n6": "Tidak apa-apa! Kita lihat bagaimana jadinya."
+  },
+  "negativa": {
+   "g1": "Aah... oke! Aku juga sering salah, jangan khawatir.",
+   "g2": "Hehe, tidak apa-apa! Aku pernah bahkan lupa kopernya. Aku selamat.",
+   "g3": "Oh... yah, tertawa membantu. Ayo tertawa bareng!",
+   "g4": "Santai, bukan apa-apa! Aku yang paling pertama tersandung di sini.",
+   "g5": "Hmm, kuanggap itu lelucon. Janji!",
+   "g6": "Duh, gugup banget! Tapi tidak apa-apa, tidak apa-apa!"
+  },
+  "ociosa1": {
+   "o1": "Kamu banyak berpikir ya? Tidak apa-apa, aku menunggu dengan sabar.",
+   "o2": "Um... tidak perlu buru-buru, oke? Mungkin sedikit saja.",
+   "o3": "Aku juga gugup kalau menunggu, haha!",
+   "o4": "Pelan-pelan saja. Aku di sini, melihat jam."
+  },
+  "ociosa2": {
+   "u1": "Masih berpikir? Aku sudah latihan pernapasan dua kali!",
+   "u2": "Kalau aku diam, apa waktu lebih cepat berlalu? Mencoba...",
+   "u3": "Aku jadi ngantuk di sini... semenit saja, mata terpejam.",
+   "u4": "Aku janji tidak tertawa kalau kamu salah pilih. Cuma sedikit."
+  }
+ },
+ "v": {
+  "positiva": {
+   "p1": "Pilihan yang indah. Cocok dengan cahaya saat ini.",
+   "p2": "Hmm... terdengar seperti jazz. Aku suka, {apelido}.",
+   "p3": "Bagus. Harinya jadi lebih berwarna, tahu?",
+   "p4": "Matamu jeli. Aku bakal memotret sekarang.",
+   "p5": "Ahh, sempurna. Akor yang tepat di waktu yang tepat.",
+   "p6": "Keren banget! Itu kejutan paling manis hari ini."
+  },
+  "neutra": {
+   "n1": "Hmm... menarik. Seperti nada yang sedikit fals tapi tetap pas.",
+   "n2": "Oke. Kita lihat jadi lagu apa ini.",
+   "n3": "Begitu ya. Itu sebuah jalan, dan jalan tetaplah jalan.",
+   "n4": "Hmm, penasaran. Aku tadi mau memikirkan hal lain, tapi tidak apa-apa.",
+   "n5": "Oke. Tanpa buru-buru, tanpa drama. Hanya angin.",
+   "n6": "Biar kulihat dari sudut lain. Nah, tidak apa-apa."
+  },
+  "negativa": {
+   "g1": "Ups. Namanya terjadi, saksofon pun kadang fals.",
+   "g2": "Hahaha, itu tak terduga. Aku suka yang tak terduga.",
+   "g3": "Hmm. Fotonya jadi buram, tapi punya pesona.",
+   "g4": "Tidak apa-apa. Besok matahari terbit lagi, dan kita juga.",
+   "g5": "Itu... beda. Aku menghormatinya.",
+   "g6": "Oh, tidak berhasil. Tapi jadi cerita yang bagus."
+  },
+  "ociosa1": {
+   "o1": "Banyak berpikir ya? Sementara itu aku memandangi awan.",
+   "o2": "Santai. Tapi jam itu agak tukang gosip, tahu?",
+   "o3": "Ahh... aku sudah menghitung enam burung di sini. Sekarang kamu boleh memilih.",
+   "o4": "Hmm. Hening juga musik. Tapi cukup sampai di sini."
+  },
+  "ociosa2": {
+   "u1": "Aku hampir tertidur dengan mata terbuka. Bakat.",
+   "u2": "Kalau kamu makin lama, aku akan memotret wajah berpikirmu.",
+   "u3": "Aku sedang menciptakan melodi khusus untuk penantian ini. Makin bagus.",
+   "u4": "Hah... Bumi memanggil {apelido}? Aku di sini, cuma lagi berfilsafat."
+  }
+ },
+ "jung-kook": {
+  "positiva": {
+   "p1": "Mantap! Yang itu dapat satu poin, {apelido}, aku menghitung!",
+   "p2": "Wow, mainnya bagus! Aku harus berusaha lebih keras untuk mengalahkanmu.",
+   "p3": "Iya! Tim pemenang, kamu dan aku!",
+   "p4": "Hahaha, aku dikalahkan. Cuma kali ini, ya?",
+   "p5": "Suka! Sekarang aku mau rematch, tapi aku suka.",
+   "p6": "Sempurna! Aku berharap jawaban itu."
+  },
+  "neutra": {
+   "n1": "Hmm... oke, kuterima. Tapi bisa lebih baik, tahu?",
+   "n2": "Oke, langkah aman. Aku bakal lebih berani.",
+   "n3": "Menarik. Kita lihat bagaimana di ronde berikutnya.",
+   "n4": "Oke. Seri secara teknis. Permainan berlanjut.",
+   "n5": "Hmm, tidak menyangka. Tapi berhasil, ayo.",
+   "n6": "Keren, keren. Aku mengawasimu."
+  },
+  "negativa": {
+   "g1": "Hahaha, yang itu akan kuingat! Bercanda, semuanya aman.",
+   "g2": "Wah, nyaris! Rematch lain kali.",
+   "g3": "Oh, meleset dari sasaran! Tapi aku juga sering meleset, tenang saja.",
+   "g4": "Santai, santai, tertawa boleh kok. Kita coba lagi.",
+   "g5": "Hmm. Bukan yang terbaik, tapi seru. Setengah poin.",
+   "g6": "Ups! Aku pura-pura kameranya mati."
+  },
+  "ociosa1": {
+   "o1": "Banyak berpikir ya? Aku sudah memilihkan untukmu. Bercanda!",
+   "o2": "Ayo, ayo! Aku tidak jago menunggu, tahu?",
+   "o3": "Hmm... aku sudah menghitung mundur sampai nol. Dua kali.",
+   "o4": "Kalau ini game, kamu sudah kalah karena waktu habis!"
+  },
+  "ociosa2": {
+   "u1": "Sementara itu aku latihan beberapa langkah dance. Kabari aku!",
+   "u2": "Masih di situ? Aku menyerah mengalahkanmu dalam hal kesabaran.",
+   "u3": "Aku mulai lapar. Awasi ya, oke.",
+   "u4": "Oke, aku ambil air dulu. Pas aku balik, kamu sudah memilih, kan?"
+  }
+ }
+}

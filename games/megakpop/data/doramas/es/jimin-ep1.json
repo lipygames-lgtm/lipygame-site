@@ -1,0 +1,195 @@
+{
+ "titulo": "Jimin · Ep.1 — La maleta, la promesa y la nota alta",
+ "logline": "{apelido} empieza el día corriendo detrás de la maleta que Jimin olvidó en la van. Para la noche, lo habrá ayudado a enfrentar una nota nueva y a elegir qué decirle a ARMY.",
+ "cenas": {
+  "s01": {
+   "cenario": "Estacionamiento de la arena, mañana",
+   "narracao": "Primer día de {apelido} en el equipo de la gira, con una calcomanía de {membro_favorito} en el gafete. Hoy le toca acompañar a Jimin. La van del equipo lo deja a él y a Jung Kook en la puerta y se va. Jimin bosteza, se estira, se mira las manos vacías. Y se detiene.",
+   "falas": [
+    "...¿Y mi maleta?",
+    "Hyung. ¿Otra vez?"
+   ]
+  },
+  "s02": {
+   "cenario": "Estacionamiento de la arena",
+   "narracao": "Dentro de la maleta está su kit de escenario. La van ya dio vuelta en la esquina.",
+   "escolhas": [
+    {
+     "texto": "Llamar de inmediato al chofer por el radio de producción",
+     "consequencia": "Rápida y lista: la van se da la vuelta."
+    },
+    {
+     "texto": "Salir corriendo detrás de la van",
+     "consequencia": "Muchas ganas, pocas probabilidades. Pero a él le encanta tu valentía."
+    },
+    {
+     "texto": "Decir 'le pasa a cualquiera' y esperar",
+     "consequencia": "La maleta llega dos horas después, en taxi. Jimin pasa la mañana con ropa prestada."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Estacionamiento de la arena",
+   "narracao": "Cinco minutos después, la van regresa y el chofer le pasa la maleta por la ventana. Jimin abraza la maleta como si fuera un trofeo y cuenta que ya vivió esto antes: en Bon Voyage olvidó la maleta en el bus del aeropuerto, y quien lo salvó fue RM.",
+   "falas": [
+    "Esa vez fue RM. Hoy fuiste tú. Estoy haciendo una colección de salvadores.",
+    "Dime, ¿qué canción nuestra pondrías ahorita para celebrar?",
+    "{musica_favorita}.",
+    "¡Buenísima! Va a ser el soundtrack del rescate."
+   ]
+  },
+  "s03b": {
+   "cenario": "Estacionamiento de la arena",
+   "narracao": "Cuando todo parece perdido, RM aparece en la puerta de servicio jalando una maleta. La maleta de Jimin. Había venido en la misma van y vio que se había quedado.",
+   "falas": [
+    "Tengo experiencia salvando maletas de Jimin.",
+    "¡Desde Bon Voyage! ¡Es tradición!",
+    "Te juro que yo crecí. La maleta, no."
+   ]
+  },
+  "s04": {
+   "cenario": "Camerino de Jimin",
+   "narracao": "Dentro de la maleta, entre la ropa de escenario, hay una sudadera amarilla idéntica a la de CHIMMY, el perrito que él diseñó para BT21. El nombre viene de su apodo, Chim Chim. Faltan horas para el show y tiene que elegir: calentar la voz o descansar.",
+   "falas": [
+    "¿Tú qué opinas? Hoy eres mi asistente."
+   ],
+   "escolhas": [
+    {
+     "texto": "Calentamiento vocal: tú sostienes el cronómetro y la botellita de agua",
+     "consequencia": "Él se siente más seguro para la noche."
+    },
+    {
+     "texto": "Dejarlo tomar una siesta de quince minutos",
+     "consequencia": "Descansa, pero el ensayo queda para después."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Camerino de Jimin",
+   "narracao": "Entre un ejercicio y otro, Jimin cuenta que, cuando empezó a escribir “Promise”, la canción era un regaño para sí mismo. Con el tiempo se volvió lo contrario: un consuelo.",
+   "falas": [
+    "¿Cuál es la era que más amas?",
+    "{era_favorita}.",
+    "Cada era tiene una versión mía que tuve que abrazar. Gracias por querer esa."
+   ]
+  },
+  "s05b": {
+   "cenario": "Camerino de Jimin",
+   "narracao": "Jimin se queda dormido en el sofá. V entra de puntitas, tapa a su amigo con la sudadera amarilla y le hace seña de silencio. Los dos son del 95, y V ya escribió en un libro que Jimin se volvió alguien sin quien no puede vivir. El cronómetro marca 15 minutos.",
+   "escolhas": [
+    {
+     "texto": "Despertar a Jimin a la hora acordada, con calma",
+     "consequencia": "Se despierta descansado y a tiempo."
+    },
+    {
+     "texto": "Dejarlo dormir más, se ve tan cansado",
+     "consequencia": "Se despierta tarde y sale corriendo a la prueba de sonido."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Pasillo cerca del escenario, dos horas antes",
+   "narracao": "En la prueba de sonido, una nota nueva del arreglo de hoy no sale como él quería. Jimin camina de un lado a otro del pasillo.",
+   "falas": [
+    "¿Y si me equivoco justo frente a todos?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Recordarle que fue el trainee más rápido del grupo: debutó con seis meses de entrenamiento",
+     "consequencia": "Él recuerda quién es."
+    },
+    {
+     "texto": "Sugerirle que cante la nota ahí mismo, solo para ti",
+     "consequencia": "Ensayar ayuda. Y no se queda solo."
+    },
+    {
+     "texto": "Decir: 'Tranqui, nadie se va a dar cuenta si fallas'",
+     "consequencia": "Sonríe a medias. No era justo lo que quería escuchar."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Pasillo cerca del escenario",
+   "narracao": "Jimin deja de caminar. Recuerda al chico de Busan que debutó tras solo seis meses de entrenamiento y que siempre nombró a Rain como inspiración. Sonríe, se acomoda el in-ear y canta la nota. Sale perfecta.",
+   "falas": [
+    "Ese chico de seis meses estaría orgulloso ahora."
+   ]
+  },
+  "s07b": {
+   "cenario": "Pasillo cerca del escenario",
+   "narracao": "Jimin intenta la nota una vez. Dos. A la tercera, Jung Kook aparece de la nada y le hace la armonía. Los dos de Busan, a quienes los coreanos llaman “Busanz”, terminan la frase riéndose.",
+   "falas": [
+    "Busanz nunca canta solo.",
+    "¡Ahora sí!"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutos antes de salir",
+   "narracao": "Jimin va a hablarle a ARMY al final del show y quiere empezar con algo sincero. Te pide ayuda. Jin pasa por detrás, listo para opinar.",
+   "escolhas": [
+    {
+     "texto": "Agradecerle a ARMY por la espera, como hizo el día que terminó el servicio",
+     "consequencia": "Le brillan los ojos: es exactamente eso. Elige las palabras él solo."
+    },
+    {
+     "texto": "Hablar de CHIMMY y de la sudadera amarilla",
+     "consequencia": "Qué tierno. Promete mostrar la sudadera en el escenario."
+    },
+    {
+     "texto": "“Cuenta un chiste de Jin”",
+     "consequencia": "Jin aplaude. Jimin entra en pánico."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage durante el show",
+   "narracao": "La nota nueva sale en el show. El estadio grita. Desde el backstage, ella ve en la pantalla a Jimin sonreír con los ojitos cerrados."
+  },
+  "f_melhor": {
+   "cenario": "Backstage, después del show",
+   "narracao": "Al final de la noche, Jimin le entrega a la practicante el setlist del show, firmado por los siete. Abajo, con su letra: “Gracias por cuidarme hoy, {apelido}. Ahora eres de la familia. Y de las maletas.”",
+   "falas": [
+    "Bienvenida. Eres oficialmente del equipo.",
+    "¡Y guardiana oficial de las maletas del hyung!"
+   ],
+   "final": {
+    "titulo": "De la familia (y de las maletas)",
+    "resumo": "Pasa a ser parte del equipo y gana un setlist firmado por los siete."
+   }
+  },
+  "f_bom": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "Jimin saca un llavero de CHIMMY del bolsillo y se lo engancha en el gafete.",
+   "falas": [
+    "Mañana revisas que mi maleta se suba a la van. ¿Trato?"
+   ],
+   "final": {
+    "titulo": "Guardiana de las maletas",
+    "resumo": "Se gana la confianza de Jimin y una misión importantísima: revisar su maleta."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Fila de autógrafos del equipo, después del show",
+   "narracao": "El equipo hace fila para recibir el póster de la gira autografiado. Cuando llega su turno, Jimin recuerda su cara pero no su nombre, y pide perdón tres veces. Escribe “¿Para la salvadora de la maleta?” con un signo de interrogación enorme.",
+   "falas": [
+    "Mañana me aprendo tu nombre. ¡Lo prometo!"
+   ],
+   "final": {
+    "titulo": "¿La salvadora de la maleta?",
+    "resumo": "El día terminó bien; la amistad apenas está empezando."
+   }
+  },
+  "f_pior": {
+   "cenario": "Estacionamiento, final de la noche",
+   "narracao": "La van del equipo se va. Ella se mira las manos vacías. Su mochila se quedó adentro. Jimin, que estaba a su lado, tarda dos segundos en entender y luego explota de risa.",
+   "falas": [
+    "¡Ahora YO soy el salvador! ¡Chofer, regrese!",
+    "¡Bon Voyage de la practicante, episodio uno!"
+   ],
+   "final": {
+    "titulo": "Bon Voyage de la practicante",
+    "resumo": "Olvida su propia mochila, y Jimin por fin tiene la oportunidad de salvar a alguien."
+   }
+  }
+ }
+}

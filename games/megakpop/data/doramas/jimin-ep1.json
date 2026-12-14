@@ -1,0 +1,557 @@
+{
+  "id": "jimin-ep1",
+  "titulo": "Jimin · Ep.1 — A mala, a promessa e a nota alta",
+  "protagonista": "Jimin",
+  "era_da_historia": "ARIRANG — Arirang World Tour (2026–2027)",
+  "logline": "{apelido} começa o dia correndo atrás da mala que o Jimin esqueceu na van. Até a noite, vai ajudá-lo a encarar uma nota nova e a escolher o que dizer para a ARMY.",
+  "variaveis": {
+    "apelido": "ARMY",
+    "membro_favorito": "BTS",
+    "era_favorita": "ARIRANG",
+    "musica_favorita": "Spring Day",
+    "aniversario_dia_mes": "13/06",
+    "amizade": 0
+  },
+  "regra_finais": "Ao chegar na cena-roteador, vai para o primeiro final cujo mínimo de amizade foi atingido.",
+  "inicio": "s01",
+  "cenas": [
+    {
+      "id": "s01",
+      "cenario": "Estacionamento da arena, manhã",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "sonolento"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Primeiro dia de {apelido} na equipe da turnê, adesivo de {membro_favorito} no crachá. Hoje ela acompanha o Jimin. A van da equipe deixa ele e o Jung Kook na porta e vai embora. Jimin boceja, se espreguiça, olha para as próprias mãos vazias. E para.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "...Cadê a minha mala?"
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Hyung. De novo?"
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido",
+        "membro_favorito"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: estacionamento ao amanhecer; van indo embora ao fundo; Jimin sonolento de moletom com as mãos vazias; Jung Kook feliz ao lado segurando a própria mochila e prendendo o riso.",
+      "proximo": "s02"
+    },
+    {
+      "id": "s02",
+      "cenario": "Estacionamento da arena",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "preocupado"
+        }
+      ],
+      "narracao": "Lá dentro da mala está o kit de palco dele. A van já virou a esquina.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin preocupado com as mãos na cabeça, olhando para a câmera; ao fundo, a van virando a esquina com uma mala aparecendo pela janela de trás.",
+      "escolhas": [
+        {
+          "texto": "Ligar na hora para o motorista pelo rádio da produção",
+          "vai_para": "s03a",
+          "amizade": 2,
+          "consequencia": "Rápida e esperta: a van dá meia-volta."
+        },
+        {
+          "texto": "Sair correndo atrás da van",
+          "vai_para": "s03b",
+          "amizade": 1,
+          "consequencia": "Muita vontade, pouca chance. Mas ele adora a coragem."
+        },
+        {
+          "texto": "Dizer 'acontece com todo mundo' e esperar",
+          "vai_para": "s04",
+          "amizade": 0,
+          "consequencia": "A mala só chega duas horas depois, de táxi. Jimin passa a manhã de roupa emprestada."
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cenario": "Estacionamento da arena",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Cinco minutos depois, a van volta e o motorista entrega a mala pela janela. Jimin abraça a mala como se fosse um troféu e conta que já viveu isso antes: no Bon Voyage, esqueceu a mala no ônibus do aeroporto, e quem salvou foi o RM.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Naquela vez foi o RM. Hoje foi você. Tô fazendo uma coleção de salvadores."
+        },
+        {
+          "quem": "Jimin",
+          "texto": "Me conta, qual música sua você ouviria agora pra comemorar?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{musica_favorita}."
+        },
+        {
+          "quem": "Jimin",
+          "texto": "Boa! Vai ser a trilha do resgate."
+        }
+      ],
+      "variaveis_usadas": [
+        "musica_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin gargalhando abraçado a uma mala com adesivos de cachorrinho amarelo; van ao fundo com o motorista acenando da janela.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s03b",
+      "cenario": "Estacionamento da arena",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "surpreso"
+        },
+        {
+          "nome": "RM",
+          "expressao": "confiante"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Quando tudo parece perdido, o RM aparece na porta de serviço puxando uma mala. A mala do Jimin. Ele tinha ido na mesma van e viu que ela ficou para trás.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Eu tenho experiência em salvar malas do Jimin."
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Desde o Bon Voyage! É tradição!"
+        },
+        {
+          "quem": "Jimin",
+          "texto": "Eu juro que eu cresci. Só a mala que não."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: RM confiante puxando uma mala pela rampa de serviço; Jimin surpreso com as mãos no rosto; Jung Kook gargalhando de joelhos no chão.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s04",
+      "cenario": "Camarim do Jimin",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "Dentro da mala, entre roupas de palco, tem um moletom amarelo igualzinho ao do CHIMMY, o cachorrinho que ele desenhou para o BT21. O nome veio do apelido dele, Chim Chim. Faltam horas para o show e ele precisa escolher: aquecer a voz ou descansar.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "O que você acha? Você é a minha assistente hoje."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin sentado no sofá do camarim segurando um moletom amarelo com orelhinhas, expressão pensativa; mala aberta aos pés; gaita de brinquedo saindo do bolso do moletom.",
+      "escolhas": [
+        {
+          "texto": "Aquecimento vocal: ela segura o cronômetro e a garrafinha",
+          "vai_para": "s05a",
+          "amizade": 2,
+          "consequencia": "Ele fica mais seguro para a noite."
+        },
+        {
+          "texto": "Deixar ele cochilar quinze minutos",
+          "vai_para": "s05b",
+          "amizade": 1,
+          "consequencia": "Ele descansa, mas o ensaio fica para depois."
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cenario": "Camarim do Jimin",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "emocionado"
+        }
+      ],
+      "narracao": "Entre um exercício e outro, Jimin conta que, quando começou a escrever “Promise”, a música era uma bronca nele mesmo. Com o tempo, virou o contrário: um conforto.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Qual era você mais ama?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{era_favorita}."
+        },
+        {
+          "quem": "Jimin",
+          "texto": "Cada era tem uma versão minha que eu precisei acolher. Obrigado por gostar dessa."
+        }
+      ],
+      "variaveis_usadas": [
+        "era_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin emocionado sentado de pernas cruzadas no chão do camarim, garrafinha na mão; cronômetro na mesa; luz suave das lâmpadas do espelho.",
+      "proximo": "s06"
+    },
+    {
+      "id": "s05b",
+      "cenario": "Camarim do Jimin",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "sonolento"
+        },
+        {
+          "nome": "V",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Jimin cochila no sofá. V entra na ponta dos pés, cobre o amigo com o moletom amarelo e faz sinal de silêncio para ela. Os dois são de 1995, e o V já escreveu num livro que o Jimin virou alguém sem quem ele não consegue viver. O cronômetro marca 15 minutos.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin sonolento encolhido no sofá coberto por um moletom amarelo; V tranquilo com o dedo nos lábios pedindo silêncio para a câmera; cronômetro na mesa.",
+      "escolhas": [
+        {
+          "texto": "Acordar o Jimin na hora combinada, com calma",
+          "vai_para": "s06",
+          "amizade": 1,
+          "consequencia": "Ele acorda descansado e no horário."
+        },
+        {
+          "texto": "Deixar dormir mais, ele parece tão cansado",
+          "vai_para": "s06",
+          "amizade": 0,
+          "consequencia": "Ele acorda atrasado e sai correndo para a passagem de som."
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cenario": "Corredor perto do palco, duas horas antes",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "preocupado"
+        }
+      ],
+      "narracao": "Na passagem de som, uma nota nova no arranjo de hoje não sai do jeito que ele queria. Jimin anda de um lado para o outro no corredor.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "E se eu errar justo na frente de todo mundo?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin preocupado no corredor com fones de retorno no pescoço; marcas de passos de cartoon no chão mostrando que ele anda em círculos.",
+      "escolhas": [
+        {
+          "texto": "Lembrar que ele foi o trainee mais rápido do grupo: estreou com seis meses de treino",
+          "vai_para": "s07a",
+          "amizade": 2,
+          "consequencia": "Ele lembra de quem é."
+        },
+        {
+          "texto": "Sugerir que ele cante a nota ali mesmo, só pra ela",
+          "vai_para": "s07b",
+          "amizade": 1,
+          "consequencia": "Ensaiar ajuda. E ele não fica sozinho."
+        },
+        {
+          "texto": "Dizer: 'Relaxa, ninguém vai perceber se errar'",
+          "vai_para": "s07b",
+          "amizade": 0,
+          "consequencia": "Ele sorri amarelo. Não era bem isso que ele queria ouvir."
+        }
+      ]
+    },
+    {
+      "id": "s07a",
+      "cenario": "Corredor perto do palco",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "confiante"
+        }
+      ],
+      "narracao": "Jimin para de andar. Lembra do garoto de Busan que estreou depois de só seis meses de treino e que sempre citou o Rain como inspiração. Ele sorri, ajeita o retorno e canta a nota. Sai perfeita.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Aquele garoto de seis meses ia ficar orgulhoso agora."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano americano: Jimin confiante cantando com a mão no peito; notas musicais douradas de cartoon saindo; corredor iluminado por luz de palco.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s07b",
+      "cenario": "Corredor perto do palco",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Jimin tenta a nota uma vez. Duas. Na terceira, o Jung Kook aparece do nada e faz a harmonia junto. Os dois de Busan, que os coreanos chamam de “Busanz”, terminam a frase rindo.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Busanz nunca canta sozinho."
+        },
+        {
+          "quem": "Jimin",
+          "texto": "Agora foi!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin e Jung Kook lado a lado cantando no corredor, ambos felizes; notas musicais de cartoon se entrelaçando entre os dois.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s08",
+      "cenario": "Coxia, 10 minutos antes de subir",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "pensativo"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Jimin vai falar com a ARMY no fim do show e quer começar com algo verdadeiro. Ele pede ajuda. Jin passa atrás, pronto para dar palpite.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: coxia com luz roxa; Jimin pensativo segurando o microfone perto do peito; Jin brincalhão espiando por cima do ombro dele.",
+      "escolhas": [
+        {
+          "texto": "Agradecer à ARMY pela espera, como ele fez no dia em que saiu do serviço",
+          "vai_para": "s09",
+          "amizade": 2,
+          "consequencia": "Os olhos dele brilham: é exatamente isso. Ele escolhe as palavras sozinho."
+        },
+        {
+          "texto": "Falar do CHIMMY e do moletom amarelo",
+          "vai_para": "s09",
+          "amizade": 1,
+          "consequencia": "Fofo. Ele promete mostrar o moletom no palco."
+        },
+        {
+          "texto": "“Conta uma piada do Jin”",
+          "vai_para": "s09",
+          "amizade": 0,
+          "consequencia": "Jin aplaude. Jimin fica em pânico."
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cenario": "Coxia durante o show",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "A nota nova sai no show. O estádio grita. Da coxia, ela vê no telão o Jimin abrir um sorriso de olhos fechados.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto de costas: silhueta da fã na coxia; Jimin no palco comemorando com o microfone erguido; telão gigante com o rosto dele sorrindo; ARMY Bombs roxas.",
+      "musica": {
+        "youtube_id": "WMweEpGlu_U",
+        "titulo": "Butter (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 nº29"
+      },
+      "roteador": [
+        {
+          "se_amizade_minima": 7,
+          "vai_para": "f_melhor"
+        },
+        {
+          "se_amizade_minima": 5,
+          "vai_para": "f_bom"
+        },
+        {
+          "se_amizade_minima": 3,
+          "vai_para": "f_neutro"
+        },
+        {
+          "se_amizade_minima": 0,
+          "vai_para": "f_pior"
+        }
+      ]
+    },
+    {
+      "id": "f_melhor",
+      "cenario": "Coxia, depois do show",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "V",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "No fim da noite, Jimin entrega à estagiária a setlist do show, assinada pelos sete. No rodapé, com a letra dele: “Obrigado por cuidar de mim hoje, {apelido}. Agora você é da família. E das malas.”",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Bem-vinda. Você é oficialmente da equipe."
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "E guardiã oficial das malas do hyung!"
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: os sete na coxia em volta da câmera (POV da fã); Jimin emocionado estendendo uma setlist assinada; Jung Kook brincalhão segurando uma mala no alto; confete dourado e roxo.",
+      "final": {
+        "tipo": "melhor",
+        "titulo": "Da família (e das malas)",
+        "resumo": "Ela vira parte da equipe e ganha uma setlist assinada pelos sete."
+      }
+    },
+    {
+      "id": "f_bom",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Jimin tira um chaveiro do CHIMMY do bolso e prende no crachá dela.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Amanhã você confere se a minha mala entrou na van. Combinado?"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jimin feliz prendendo um chaveiro de cachorrinho amarelo num crachá estendido para a câmera.",
+      "final": {
+        "tipo": "bom",
+        "titulo": "Guardiã das malas",
+        "resumo": "Ela ganha a confiança do Jimin e uma função muito importante: conferir a mala dele."
+      }
+    },
+    {
+      "id": "f_neutro",
+      "cenario": "Fila de autógrafos da equipe, depois do show",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "A equipe faz fila para pegar o pôster da turnê autografado. Quando chega a vez dela, Jimin lembra do rosto, mas não do nome, e pede desculpas três vezes. Escreve “Para a salvadora da mala?” com um ponto de interrogação enorme.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Amanhã eu decoro seu nome. Prometo!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: mesa com pôsteres da turnê; Jimin feliz e meio sem graça assinando um pôster, um ponto de interrogação gigante de cartoon sobre a cabeça.",
+      "final": {
+        "tipo": "neutro",
+        "titulo": "A salvadora da mala?",
+        "resumo": "O dia acabou bem; a amizade ainda está começando."
+      }
+    },
+    {
+      "id": "f_pior",
+      "cenario": "Estacionamento, fim da noite",
+      "personagens": [
+        {
+          "nome": "Jimin",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "A van da equipe vai embora. Ela olha para as mãos vazias. A mochila dela ficou lá dentro. Jimin, que estava do lado, demora dois segundos para entender e então explode de rir.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Agora EU sou o salvador! Motorista, volta!"
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Bon Voyage da estagiária, episódio um!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto cômico: van indo embora com uma mochila aparecendo na janela; Jimin gargalhando apontando para a van; Jung Kook gargalhando ao lado com a mão no rádio.",
+      "final": {
+        "tipo": "pior",
+        "titulo": "Bon Voyage da estagiária",
+        "resumo": "Ela esquece a própria mochila, e o Jimin finalmente tem a chance de salvar alguém."
+      }
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+ "titulo": "SUGA · Ep.1 — El estudio del silencio",
+ "logline": "A {apelido} la asignan al estudio improvisado donde SUGA ajusta los sonidos del show. Él casi no habla, y ella tiene que aprender a escuchar lo que no se dice. Cuidado con la leche.",
+ "cenas": {
+  "s01": {
+   "cenario": "Sala técnica convertida en estudio, mañana",
+   "narracao": "Primer día de {apelido} en el equipo de la gira. La productora señala una puerta al fondo del pasillo: “Hoy apoyas a SUGA. Está ajustando los sonidos de apertura. Habla poco, escucha mucho.” Por la rendija, ve un teclado, dos monitores y a alguien con gorra y audífonos, completamente inmóvil."
+  },
+  "s02": {
+   "cenario": "Puerta del estudio",
+   "narracao": "Está en medio de una idea. Se nota por cómo marca el ritmo con el pie.",
+   "escolhas": [
+    {
+     "texto": "Tocar suavecito y esperar a que se quite los audífonos",
+     "consequencia": "Él nota el cuidado y le hace seña de que pase."
+    },
+    {
+     "texto": "Dejar una nota en la puerta: 'Estoy aquí afuera si me necesitas'",
+     "consequencia": "La lee después, pero la mañana pasa sin conversación."
+    },
+    {
+     "texto": "Entrar hablando: '¡Hola! ¡Soy la practicante nueva! ¡Qué emoción conocerte! ¿Te ayudo?'",
+     "consequencia": "Él pausa la música, la mira y solo responde: 'Snack. Después.' La mañana termina ahí."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Estudio improvisado",
+   "narracao": "SUGA se quita los audífonos, asiente con la cabeza y señala una silla. Pone ocho segundos de un beat y la mira, esperando. El equipo cuenta que tiene más de 160 créditos como compositor y productor. Él solo pregunta una cosa.",
+   "falas": [
+    "¿Canción favorita?",
+    "{musica_favorita}.",
+    "Mm. Buena."
+   ]
+  },
+  "s03b": {
+   "cenario": "Pasillo del estudio",
+   "narracao": "La puerta sigue cerrada. Quien aparece es j-hope, que entra al estudio sin tocar, con la energía de un show entero. SUGA ni se asusta: parece acostumbrado. Por la rendija, ella ve a SUGA señalar a j-hope y luego a ella, como diciendo “aprende de él, pero no tanto”.",
+   "falas": [
+    "¡Buenos días, estudio! ¡Buenos días, practicante! ¿Ya te dijo algo? ¿No? ¡Normal!"
+   ]
+  },
+  "s04": {
+   "cenario": "Mesa de snacks del equipo",
+   "narracao": "Hora del snack. Tiene que llevar algo al estudio. En la mesa: galletas con un vaso de leche, o un snack coreano bien picante.",
+   "escolhas": [
+    {
+     "texto": "Llevar el picante",
+     "consequencia": "Acierto total: se lo come sin decir nada, lo cual es un elogio."
+    },
+    {
+     "texto": "Llevar galletas con leche",
+     "consequencia": "Recuerdas demasiado tarde quién es SHOOKY."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Estudio improvisado",
+   "narracao": "SUGA come en silencio, satisfecho. Jung Kook aparece atraído por el olor. En In the SOOP de 2020, los dos demostraron que saben cocinar, y por lo visto también saben pelearse la comida. Queda un único pedazo en el tazón.",
+   "falas": [
+    "Hyung, la próxima vez cocinamos para todo el equipo.",
+    "Mm. Puede ser. Si tú lavas los trastes."
+   ],
+   "escolhas": [
+    {
+     "texto": "Dejarle el último pedazo a SUGA",
+     "consequencia": "Lo acepta con un gesto mínimo. Viniendo de él, es prácticamente un aplauso."
+    },
+    {
+     "texto": "Dejarle el último pedazo a Jung Kook",
+     "consequencia": "JK lo celebra. SUGA mira el tazón vacío por largos segundos."
+    }
+   ]
+  },
+  "s05b": {
+   "cenario": "Estudio improvisado",
+   "narracao": "SUGA mira la leche. Luego a ella. Luego señala, muy despacio, el llavero de SHOOKY que cuelga de su mochila: la galletita que él diseñó y que odia la leche.",
+   "falas": [
+    "...¿En serio?"
+   ]
+  },
+  "s06": {
+   "cenario": "Estudio improvisado, dos horas antes del show",
+   "narracao": "La pantalla se congela. El archivo de la intro del show no abre. SUGA se cruza de brazos y se queda mirando la computadora sin parpadear.",
+   "falas": [
+    "No le caigo bien. A la computadora."
+   ],
+   "escolhas": [
+    {
+     "texto": "Buscar la copia de seguridad en la USB del equipo",
+     "consequencia": "Sigue el protocolo de producción y la encuentra."
+    },
+    {
+     "texto": "Tararear el fragmento que escuchaste en la mañana para ayudar a rehacerlo",
+     "consequencia": "Lo recuerdas perfecto. Él levanta una ceja, impresionado."
+    },
+    {
+     "texto": "Apagar y prender la computadora varias veces seguidas",
+     "consequencia": "La computadora se rinde por completo."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Estudio improvisado",
+   "narracao": "El archivo abre. SUGA suelta el aire despacio. Sin decir nada, toma el celular y le muestra una foto: Holly, su poodle, acostado sobre su cuello como una bufanda, igual que en el video que publicó en 2022. Es su forma de agradecer.",
+   "falas": [
+    "Gracias."
+   ]
+  },
+  "s07b": {
+   "cenario": "Estudio improvisado",
+   "narracao": "No hay remedio: van a rehacer el fragmento. SUGA toma una guitarra del rincón. Empezó a aprender hace algunos años y ya tocó para ARMY en un live en 2020. Nota por nota, la intro vuelve a existir."
+  },
+  "s08": {
+   "cenario": "Estudio improvisado, 30 minutos antes del show",
+   "narracao": "La intro tiene dos versiones. SUGA toca la A, luego la B, y la mira. La pregunta está en su mirada.",
+   "falas": [
+    "A o B. Sin pensarlo mucho."
+   ],
+   "escolhas": [
+    {
+     "texto": "Elegir la B y explicar en una frase por qué",
+     "consequencia": "Él asiente. La B entra al show."
+    },
+    {
+     "texto": "Decir que las dos son perfectas",
+     "consequencia": "Es verdad, pero no ayuda. Él elige solo."
+    },
+    {
+     "texto": "Pedir escuchar la versión C",
+     "consequencia": "No existe versión C. Se queda tres segundos en silencio."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Consola de sonido en medio del público, durante el show",
+   "narracao": "Se apagan las luces y la intro retumba por el estadio. ARMY grita antes de que termine la primera nota. Desde el escenario, SUGA mira una vez hacia la consola de sonido."
+  },
+  "f_melhor": {
+   "cenario": "Estudio improvisado, después del show",
+   "narracao": "Los siete se apretujan en el estudio diminuto. SUGA abre el archivo de la intro y muestra el nombre de la sesión: “intro_{apelido}”. RM explica que así es como él dice “eres del equipo”. Alguien comenta que cada 9 de marzo él hace donaciones en silencio; es lo mismo: cuidar sin hacer ruido. SUGA solo asiente con la cabeza. Ella entiende.",
+   "final": {
+    "titulo": "intro_{apelido}",
+    "resumo": "Entra a la familia de la forma más SUGA posible: con su nombre en el archivo del show."
+   }
+  },
+  "f_bom": {
+   "cenario": "Pasillo del estudio, noche",
+   "narracao": "A la salida, SUGA se detiene en la puerta del estudio y señala una silla adentro. Luego el cronograma de la próxima ciudad. Traducción: “esa silla es tuya”.",
+   "final": {
+    "titulo": "La silla del estudio",
+    "resumo": "Se vuelve la persona que entiende su silencio y gana un lugar fijo en el estudio."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Consola de sonido, después del show",
+   "narracao": "En el desmontaje, encuentra un post-it pegado en la USB del equipo, con la letra chiquita de SUGA: “backup. siempre.” Abajo, un dibujito de una galleta. Es regaño y cariño al mismo tiempo.",
+   "falas": [
+    "Lección del día. Gratis."
+   ],
+   "final": {
+    "titulo": "backup. siempre.",
+    "resumo": "Primer día terminado; todavía no descifra a SUGA, pero se ganó un post-it suyo."
+   }
+  },
+  "f_pior": {
+   "cenario": "Catering, final de la noche",
+   "narracao": "Queriendo compensar el día, lleva un snack de regalo al estudio. Con la prisa, agarra la charola equivocada: galletas con leche. Otra vez. Jimin ve la escena y tiene que agarrarse de la pared. Por primera vez en el día, SUGA se ríe fuerte.",
+   "falas": [
+    "Lo estás haciendo a propósito.",
+    "¡SHOOKY tiene una nueva enemiga!"
+   ],
+   "final": {
+    "titulo": "Enemiga de SHOOKY",
+    "resumo": "Se gana la fama de rival de la galletita, pero le sacó a SUGA la risa más fuerte de la gira."
+   }
+  }
+ }
+}

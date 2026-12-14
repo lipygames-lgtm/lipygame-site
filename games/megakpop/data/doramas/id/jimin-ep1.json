@@ -1,0 +1,195 @@
+{
+ "titulo": "Jimin · Ep.1 — Koper, Janji, dan Nada Tinggi",
+ "logline": "{apelido} memulai hari dengan ngejar koper yang Jimin lupain di van. Sampai malam, dia bakal bantu Jimin ngadepin nada baru dan milih kata-kata buat ARMY.",
+ "cenas": {
+  "s01": {
+   "cenario": "Parkiran arena, pagi",
+   "narracao": "Hari pertama {apelido} di kru tur, stiker {membro_favorito} nempel di ID card. Hari ini dia nemenin Jimin. Van kru nurunin Jimin dan Jung Kook di pintu, terus pergi. Jimin nguap, ngulet, lihat tangannya yang kosong. Terus diam.",
+   "falas": [
+    "...Koperku mana?",
+    "Hyung. Lagi?"
+   ]
+  },
+  "s02": {
+   "cenario": "Parkiran arena",
+   "narracao": "Di dalam koper itu ada perlengkapan panggungnya. Vannya udah belok di tikungan.",
+   "escolhas": [
+    {
+     "texto": "Langsung hubungi sopir lewat HT produksi",
+     "consequencia": "Cepat dan cerdas: vannya putar balik."
+    },
+    {
+     "texto": "Lari ngejar vannya",
+     "consequencia": "Niatnya gede, peluangnya kecil. Tapi dia suka banget sama nyalinya."
+    },
+    {
+     "texto": "Bilang 'semua orang pernah kok' terus nunggu",
+     "consequencia": "Kopernya baru datang dua jam kemudian, naik taksi. Jimin seharian pagi pakai baju pinjaman."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Parkiran arena",
+   "narracao": "Lima menit kemudian, vannya balik dan sopirnya nyerahin koper lewat jendela. Jimin meluk kopernya kayak piala dan cerita dia pernah ngalamin ini: di Bon Voyage, dia lupa koper di bus bandara, dan yang nyelamatin RM.",
+   "falas": [
+    "Waktu itu RM. Hari ini kamu. Aku lagi ngoleksi penyelamat nih.",
+    "Coba bilang, lagu kami yang mana yang bakal kamu dengerin sekarang buat ngerayain?",
+    "{musica_favorita}.",
+    "Mantap! Itu jadi soundtrack penyelamatan."
+   ]
+  },
+  "s03b": {
+   "cenario": "Parkiran arena",
+   "narracao": "Pas semuanya kayak udah nggak ketolong, RM muncul di pintu servis sambil narik koper. Koper Jimin. Dia ikut di van yang sama dan lihat kopernya ketinggalan.",
+   "falas": [
+    "Aku udah berpengalaman nyelamatin koper Jimin.",
+    "Sejak Bon Voyage! Udah tradisi!",
+    "Sumpah aku udah dewasa. Kopernya aja yang belum."
+   ]
+  },
+  "s04": {
+   "cenario": "Ruang ganti Jimin",
+   "narracao": "Di dalam koper, di antara baju panggung, ada hoodie kuning persis kayak punya CHIMMY, anak anjing yang dia gambar buat BT21. Namanya dari panggilan sayangnya, Chim Chim. Konser tinggal beberapa jam lagi dan dia harus milih: pemanasan vokal atau istirahat.",
+   "falas": [
+    "Menurut kamu gimana? Hari ini kamu asistenku."
+   ],
+   "escolhas": [
+    {
+     "texto": "Pemanasan vokal: dia megang stopwatch dan botol minum",
+     "consequencia": "Jimin jadi lebih pede buat nanti malam."
+    },
+    {
+     "texto": "Biarin dia tidur siang lima belas menit",
+     "consequencia": "Dia istirahat, tapi latihannya ketunda."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Ruang ganti Jimin",
+   "narracao": "Di sela-sela latihan, Jimin cerita waktu mulai nulis “Promise”, lagu itu awalnya teguran buat dirinya sendiri. Lama-lama malah jadi kebalikannya: penghiburan.",
+   "falas": [
+    "Era mana yang paling kamu suka?",
+    "{era_favorita}.",
+    "Tiap era ada versi diriku yang harus aku peluk. Makasih udah suka yang itu."
+   ]
+  },
+  "s05b": {
+   "cenario": "Ruang ganti Jimin",
+   "narracao": "Jimin ketiduran di sofa. V masuk jinjit, nyelimutin sahabatnya pakai hoodie kuning, terus ngasih isyarat diam ke dia. Mereka sama-sama 1995, dan V pernah nulis di buku kalau Jimin udah jadi orang yang nggak bisa dia lepasin dari hidupnya. Stopwatch nunjukin 15 menit.",
+   "escolhas": [
+    {
+     "texto": "Bangunin Jimin pas jam yang dijanjiin, pelan-pelan",
+     "consequencia": "Dia bangun segar dan tepat waktu."
+    },
+    {
+     "texto": "Biarin tidur lebih lama, dia kelihatan capek banget",
+     "consequencia": "Dia bangun telat dan lari ke soundcheck."
+    }
+   ]
+  },
+  "s06": {
+   "cenario": "Lorong dekat panggung, dua jam sebelumnya",
+   "narracao": "Pas soundcheck, satu nada baru di aransemen malam ini nggak keluar sesuai maunya. Jimin mondar-mandir di lorong.",
+   "falas": [
+    "Gimana kalau aku salah pas di depan semua orang?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Ingetin dia kalau dia trainee paling cepat di grup: debut setelah enam bulan latihan",
+     "consequencia": "Dia inget siapa dirinya."
+    },
+    {
+     "texto": "Saranin dia nyanyiin nadanya di situ aja, cuma buat dia",
+     "consequencia": "Latihan itu ngebantu. Dan dia nggak sendirian."
+    },
+    {
+     "texto": "Bilang: 'Santai, nggak ada yang sadar kok kalau salah'",
+     "consequencia": "Dia senyum kecut. Bukan itu yang pengin dia denger."
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Lorong dekat panggung",
+   "narracao": "Jimin berhenti jalan. Dia inget anak cowok dari Busan yang debut cuma setelah enam bulan latihan dan selalu nyebut Rain sebagai inspirasi. Dia senyum, benerin in-ear, terus nyanyiin nadanya. Sempurna.",
+   "falas": [
+    "Anak enam bulan itu pasti bangga sekarang."
+   ]
+  },
+  "s07b": {
+   "cenario": "Lorong dekat panggung",
+   "narracao": "Jimin nyoba nadanya sekali. Dua kali. Di percobaan ketiga, Jung Kook tiba-tiba muncul dan ngisi harmoninya. Duo Busan yang dijuluki orang Korea “Busanz” itu nyelesaiin kalimatnya sambil ketawa.",
+   "falas": [
+    "Busanz nggak pernah nyanyi sendirian.",
+    "Nah, dapet!"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 menit sebelum naik",
+   "narracao": "Jimin bakal ngomong ke ARMY di akhir konser dan pengin mulai dengan sesuatu yang tulus. Dia minta bantuan. Jin lewat di belakang, siap ikut nimbrung.",
+   "escolhas": [
+    {
+     "texto": "Makasih ke ARMY karena udah nunggu, kayak yang dia lakuin pas selesai wamil",
+     "consequencia": "Matanya berbinar: persis itu. Dia milih kata-katanya sendiri."
+    },
+    {
+     "texto": "Ngomongin CHIMMY dan hoodie kuning",
+     "consequencia": "Gemes. Dia janji bakal pamer hoodie-nya di panggung."
+    },
+    {
+     "texto": "“Ceritain lelucon Jin”",
+     "consequencia": "Jin tepuk tangan. Jimin panik."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage saat konser",
+   "narracao": "Nada baru itu keluar pas konser. Stadion teriak. Dari backstage, dia lihat di layar besar Jimin senyum sampai matanya hilang."
+  },
+  "f_melhor": {
+   "cenario": "Backstage, setelah konser",
+   "narracao": "Di akhir malam, Jimin ngasih si anak magang setlist konser yang ditandatangani bertujuh. Di bagian bawah, dengan tulisan tangannya: “Makasih udah jagain aku hari ini, {apelido}. Sekarang kamu keluarga. Dan penjaga koper.”",
+   "falas": [
+    "Selamat datang. Kamu resmi jadi bagian tim.",
+    "Dan penjaga resmi koper hyung!"
+   ],
+   "final": {
+    "titulo": "Keluarga (dan Penjaga Koper)",
+    "resumo": "Dia jadi bagian tim dan dapat setlist yang ditandatangani bertujuh."
+   }
+  },
+  "f_bom": {
+   "cenario": "Lorong ruang ganti",
+   "narracao": "Jimin ngeluarin gantungan kunci CHIMMY dari saku dan nyangkutin di ID card-nya.",
+   "falas": [
+    "Besok kamu cek koperku udah masuk van atau belum. Deal?"
+   ],
+   "final": {
+    "titulo": "Penjaga Koper",
+    "resumo": "Dia dapat kepercayaan Jimin dan tugas super penting: ngecek kopernya."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Antrean tanda tangan kru, setelah konser",
+   "narracao": "Kru antre buat dapat poster tur bertanda tangan. Pas gilirannya, Jimin inget mukanya tapi lupa namanya, dan minta maaf tiga kali. Dia nulis “Buat penyelamat koper?” dengan tanda tanya gede banget.",
+   "falas": [
+    "Besok aku hafalin namamu. Janji!"
+   ],
+   "final": {
+    "titulo": "Penyelamat Koper?",
+    "resumo": "Harinya berakhir baik; pertemanannya baru mulai."
+   }
+  },
+  "f_pior": {
+   "cenario": "Parkiran, larut malam",
+   "narracao": "Van kru pergi. Dia lihat tangannya yang kosong. Ranselnya ketinggalan di dalam. Jimin, yang berdiri di sebelahnya, butuh dua detik buat ngerti terus ketawa meledak.",
+   "falas": [
+    "Sekarang AKU penyelamatnya! Pak sopir, balik!",
+    "Bon Voyage anak magang, episode satu!"
+   ],
+   "final": {
+    "titulo": "Bon Voyage Anak Magang",
+    "resumo": "Dia lupa ranselnya sendiri, dan Jimin akhirnya dapat kesempatan nyelamatin orang."
+   }
+  }
+ }
+}

@@ -1,0 +1,573 @@
+{
+  "id": "jin-ep1",
+  "titulo": "Jin · Ep.1 — O atum que quase murchou",
+  "protagonista": "Jin",
+  "era_da_historia": "ARIRANG — Arirang World Tour (2026–2027)",
+  "logline": "{apelido} é escalada para ajudar o Jin, o mais velho, a montar uma surpresa para a ARMY. Tem piada de tiozão, um atum inflável gigante e um furo no pior momento possível.",
+  "variaveis": {
+    "apelido": "ARMY",
+    "membro_favorito": "BTS",
+    "era_favorita": "ARIRANG",
+    "musica_favorita": "Spring Day",
+    "aniversario_dia_mes": "13/06",
+    "amizade": 0
+  },
+  "regra_finais": "Ao chegar na cena-roteador, vai para o primeiro final cujo mínimo de amizade foi atingido.",
+  "inicio": "s01",
+  "cenas": [
+    {
+      "id": "s01",
+      "cenario": "Cozinha do catering da arena, manhã",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "confiante"
+        }
+      ],
+      "narracao": "Primeiro dia de {apelido} na equipe da turnê, crachá com adesivo de {membro_favorito} e tudo. A missão: acompanhar o Jin. Ela o encontra de avental, mexendo uma panela enorme de ramyeon para a equipe técnica.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Bom dia! Pode se aproximar. Sim, o Worldwide Handsome também cozinha."
+        },
+        {
+          "quem": "Jin",
+          "texto": "Prova aqui. Cuidado, tá quente."
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido",
+        "membro_favorito"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: cozinha industrial de catering; Jin de avental rosa, concha na mão, pose confiante apontando para si mesmo; vapor da panela formando estrelinhas; técnicos com pratos ao fundo.",
+      "proximo": "s02"
+    },
+    {
+      "id": "s02",
+      "cenario": "Cozinha do catering",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Enquanto serve, Jin limpa a garganta e faz uma cara séria demais para ser verdade.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Pergunta: o que você ganha quando junta sashimi com pato?"
+        },
+        {
+          "quem": "Jin",
+          "texto": "Um TORNADO! Porque em coreano, hoe é sashimi, ori é pato, e hoeori é tornado!"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Close: Jin com a concha erguida como microfone, olhos semicerrados de suspense, expressão brincalhona; balão de cartoon com um pato segurando um peixe dentro de um redemoinho.",
+      "escolhas": [
+        {
+          "texto": "Gargalhar de verdade, daquelas que dói a barriga",
+          "vai_para": "s03a",
+          "amizade": 2,
+          "consequencia": "Ele fica radiante: plateia conquistada."
+        },
+        {
+          "texto": "Dar um sorrisinho educado",
+          "vai_para": "s03b",
+          "amizade": 1,
+          "consequencia": "Ele percebe que a piada não pegou 100%."
+        },
+        {
+          "texto": "Responder séria: 'Tecnicamente seria pato cru'",
+          "vai_para": "s03b",
+          "amizade": 0,
+          "consequencia": "Ele leva a mão ao peito, ofendidíssimo."
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cenario": "Cozinha do catering",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Jin ri da própria piada mais alto que ela. Ele explica que faz isso de propósito: o que mais o faz rir é ver os outros rindo.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Você é uma ótima plateia. Quando é seu aniversário?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{aniversario_dia_mes}."
+        },
+        {
+          "quem": "Jin",
+          "texto": "Anotado. Nesse dia tem comida especial no catering. Ordem do mais velho."
+        }
+      ],
+      "variaveis_usadas": [
+        "aniversario_dia_mes"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jin gargalhando com a cabeça jogada para trás, anotando algo num bloquinho preso na geladeira; ímãs de alpaca na porta da geladeira.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s03b",
+      "cenario": "Corredor do catering",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "envergonhado"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Silêncio. O SUGA passa atrás deles com um prato de ramyeon, ouve o final da piada, não muda a expressão e segue andando.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Ele riu por dentro. Eu conheço. A gente já pescou junto, eu sei ler esse silêncio."
+        },
+        {
+          "quem": "Jin",
+          "texto": "Tudo bem. Até o fim do dia eu te faço rir."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jin envergonhado com a concha parada no ar; SUGA atravessando o fundo do quadro com um prato, expressão tranquila; uma bolinha de feno de cartoon rolando no chão.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s04",
+      "cenario": "Depósito de cenografia",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "confiante"
+        }
+      ],
+      "narracao": "Jin revela o plano secreto do dia. Na turnê Wings ele preparava “eventos de coração” para a ARMY, e hoje quer repetir a ideia: no meio do show, um atum inflável gigante vai aparecer no telão de bastidor para a dancinha de “Super Tuna”, a música que ele fez como desculpa para pescar com o produtor, em uns cinco minutos, num barco.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Preciso de uma ajudante. Escolhe sua função."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: depósito de cenografia; Jin de braços abertos diante de um enorme atum inflável meio murcho no chão; caixas de confete e placas de coração ao redor.",
+      "escolhas": [
+        {
+          "texto": "Ensaiar a dancinha de “Super Tuna” com ele",
+          "vai_para": "s05a",
+          "amizade": 2,
+          "consequencia": "Ele vira professor de dança mais animado do mundo."
+        },
+        {
+          "texto": "Cuidar da logística do atum: ar, fita e transporte",
+          "vai_para": "s05b",
+          "amizade": 1,
+          "consequencia": "Ela fica com o trabalho pesado e ele com a parte divertida."
+        },
+        {
+          "texto": "Ficar só provando o ramyeon e torcendo de longe",
+          "vai_para": "s06",
+          "amizade": 0,
+          "consequencia": "Ela come muito bem. O Jin ensaia e infla tudo sozinho."
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Jin ensina os passos no corredor, braços balançando como nadadeiras. O j-hope passa, para, observa dois segundos e entra no ensaio sem ninguém pedir.",
+      "falas": [
+        {
+          "quem": "j-hope",
+          "texto": "Tem dança acontecendo e ninguém me chamou?"
+        },
+        {
+          "quem": "Jin",
+          "texto": "Aluna nova, professor convidado. Tá aprovado."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: corredor com três figuras dançando em linha; Jin comemorando com braços de nadadeira, j-hope gargalhando ao lado copiando o passo; adesivos de peixe de cartoon flutuando.",
+      "proximo": "s06"
+    },
+    {
+      "id": "s05b",
+      "cenario": "Depósito de cenografia, ar-condicionado no máximo",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "O depósito está gelado. Jin some por um minuto e volta vestindo uma jaqueta acolchoada enorme.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Hoje eu sou o RJ. Sabia que ele vive de parka porque sente frio rápido? Eu que desenhei, eu que sei."
+        },
+        {
+          "quem": "Jin",
+          "texto": "Agora: como a gente enche esse atum?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jin enrolado numa parka gigante branca, só o rosto aparecendo, expressão brincalhona; o atum inflável murcho no chão e uma bomba de ar ao lado; vapor de frio de cartoon.",
+      "escolhas": [
+        {
+          "texto": "Usar a bomba de ar, com método",
+          "vai_para": "s06",
+          "amizade": 1,
+          "consequencia": "Em dez minutos o atum está de pé."
+        },
+        {
+          "texto": "Tentar encher soprando, pra ganhar tempo",
+          "vai_para": "s06",
+          "amizade": 0,
+          "consequencia": "Ela fica tonta em cartoon; o Jin termina com a bomba, rindo."
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cenario": "Depósito de cenografia, uma hora antes do show",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "surpreso"
+        },
+        {
+          "nome": "RM",
+          "expressao": "envergonhado"
+        }
+      ],
+      "narracao": "PFFFFSSSS. O atum murcha devagar, como um suspiro triste. Ao lado dele, o RM segura uma tesoura que só pegou para abrir uma caixa.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Eu... encostei. Só encostei."
+        },
+        {
+          "quem": "Jin",
+          "texto": "O Deus da Destruição ataca o meu atum! No dia do evento!"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio cômico: atum inflável murchando com linhas de ar saindo; RM envergonhado segurando uma tesoura com as duas mãos; Jin surpreso com as mãos no rosto.",
+      "escolhas": [
+        {
+          "texto": "Achar o furo e remendar com fita, calma e ar",
+          "vai_para": "s07a",
+          "amizade": 2,
+          "consequencia": "Trabalho de equipe: o atum volta à vida."
+        },
+        {
+          "texto": "Propor um plano B: corações de papel feitos pela equipe",
+          "vai_para": "s07b",
+          "amizade": 1,
+          "consequencia": "Não é o atum, mas tem coração."
+        },
+        {
+          "texto": "Dizer em voz alta: 'A culpa é do RM!'",
+          "vai_para": "s07b",
+          "amizade": 0,
+          "consequencia": "Verdade, mas o RM fica tão triste que ninguém ri."
+        }
+      ]
+    },
+    {
+      "id": "s07a",
+      "cenario": "Depósito de cenografia",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Fita prateada, um pouco de ar e o atum se ergue de novo, majestoso. RM aplaude de longe, sem encostar em nada.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Worldwide Handsome e worldwide remendo! Que equipe!"
+        },
+        {
+          "quem": "RM",
+          "texto": "Eu vou ficar do lado de cá da sala, por segurança."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: atum inflável de pé com um curativo de fita prateada em X; Jin comemorando ao lado com o punho erguido; RM feliz batendo palmas encostado na parede oposta.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s07b",
+      "cenario": "Sala de produção",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "emocionado"
+        }
+      ],
+      "narracao": "A equipe recorta corações de papel em roda. Jin conta que “The Astronaut” foi feita cheia de gratidão e carinho pela ARMY, e que todo evento de coração é isso também: um jeito de dizer obrigado.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "O atum era a piada. O coração é o que importa. Mas o atum era muito bom."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: mesa cheia de corações de papel rosa e roxo, tesouras sem ponta; Jin emocionado segurando um coração recortado contra a luz; técnicos recortando ao fundo.",
+      "musica": {
+        "youtube_id": "c6ASQOwKkhk",
+        "titulo": "Jin, The Astronaut (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 reservas"
+      },
+      "proximo": "s08"
+    },
+    {
+      "id": "s08",
+      "cenario": "Coxia, 10 minutos antes de subir",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "confiante"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Na coxia, Jin pergunta à estagiária como encerrar a fala dele hoje. Jung Kook, ao lado, já faz cara de quem vai sofrer com a resposta.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Piada ou não piada? Decide o meu destino."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: coxia com luz roxa; Jin confiante ajeitando o microfone de cabeça; Jung Kook brincalhão atrás dele fingindo tampar os ouvidos.",
+      "escolhas": [
+        {
+          "texto": "Deixar ele contar a do tornado e prometer segurar uma placa escrito 'RIAM'",
+          "vai_para": "s09",
+          "amizade": 2,
+          "consequencia": "Ele fica emocionado: alguém entendeu a missão."
+        },
+        {
+          "texto": "Sugerir uma piada sua, inventada na hora",
+          "vai_para": "s09",
+          "amizade": 1,
+          "consequencia": "Ele ri por educação e promete melhorar a sua piada."
+        },
+        {
+          "texto": "Sugerir que hoje ele não conte piada nenhuma",
+          "vai_para": "s09",
+          "amizade": 0,
+          "consequencia": "Jin finge desmaiar nos braços de ninguém."
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cenario": "Coxia durante o show",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "O estádio inteiro canta junto. Na hora da surpresa, o telão mostra o que a equipe preparou, e a ARMY responde com um mar de luz roxa.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto de costas: silhueta da fã na coxia; Jin no palco comemorando, telão ao fundo mostrando a surpresa; ARMY Bombs roxas formando ondas.",
+      "musica": {
+        "youtube_id": "gdZLi9oWNZg",
+        "titulo": "Dynamite (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 nº26"
+      },
+      "roteador": [
+        {
+          "se_amizade_minima": 7,
+          "vai_para": "f_melhor"
+        },
+        {
+          "se_amizade_minima": 5,
+          "vai_para": "f_bom"
+        },
+        {
+          "se_amizade_minima": 3,
+          "vai_para": "f_neutro"
+        },
+        {
+          "se_amizade_minima": 0,
+          "vai_para": "f_pior"
+        }
+      ]
+    },
+    {
+      "id": "f_melhor",
+      "cenario": "Catering, depois do show",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "V",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "Jin junta os sete e a equipe em volta da panela de ramyeon da madrugada. Antes de servir, ele bate a concha na panela e anuncia: daqui pra frente, a {apelido} tem lugar fixo na mesa da família. O primeiro prato é dela.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Regra do mais velho: quem salva o meu evento come primeiro."
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: mesa comprida de catering à noite, os sete reunidos com pratos; Jin em pé no centro batendo uma concha numa panela, emocionado; um prato fumegante sendo estendido para a câmera (POV da fã); corações de papel pendurados no teto.",
+      "final": {
+        "tipo": "melhor",
+        "titulo": "Lugar fixo na mesa",
+        "resumo": "Ela vira da família: lugar garantido na mesa e no coração da equipe."
+      }
+    },
+    {
+      "id": "f_bom",
+      "cenario": "Saída do catering",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Jin entrega a ela um crachá extra, feito à mão com caneta rosa: “Assistente oficial de piadas”.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Amanhã eu testo três piadas novas em você. Prepare o coração."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jin feliz estendendo um crachá escrito à mão; corredor iluminado; adesivo de alpaca no crachá.",
+      "final": {
+        "tipo": "bom",
+        "titulo": "Assistente oficial de piadas",
+        "resumo": "Ela vira a cobaia preferida das piadas do Jin."
+      }
+    },
+    {
+      "id": "f_neutro",
+      "cenario": "Catering, no dia seguinte",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "No café da manhã seguinte, Jin aparece com um caderninho e testa uma piada nova na fila do catering. Quando ela ri, ele anota alguma coisa e segue andando. Ninguém sabe o que ele escreveu.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Pesquisa de campo. Obrigado pela colaboração."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: fila de catering pela manhã; Jin pensativo anotando num caderninho com a caneta na boca; bandejas e potes de arroz.",
+      "final": {
+        "tipo": "neutro",
+        "titulo": "Pesquisa de campo",
+        "resumo": "Ela cumpriu o dia; a amizade ainda está esquentando."
+      }
+    },
+    {
+      "id": "f_pior",
+      "cenario": "Corredor de serviço, durante o encerramento",
+      "personagens": [
+        {
+          "nome": "Jin",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "No fundo do depósito ainda havia uma fantasia de atum, a reserva do plano original. Na correria do fim do show, alguém precisa levá-la até o caminhão, e ela decide que vestida é mais rápido. A câmera de bastidor filma um atum gigante andando sozinho pelo corredor.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "O ATUM TEM PERNAS!"
+        },
+        {
+          "quem": "j-hope",
+          "texto": "Eu tenho medo de muita coisa, mas disso eu tenho mais!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto cômico: atum inflável gigante andando por um corredor com dois tênis aparecendo por baixo; Jin e j-hope gargalhando encostados na parede; câmera de bastidor filmando.",
+      "final": {
+        "tipo": "pior",
+        "titulo": "A estagiária-atum",
+        "resumo": "Ela vira meme interno da equipe, mas o Jin jura que foi o melhor momento do dia."
+      }
+    }
+  ]
+}

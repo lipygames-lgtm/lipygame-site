@@ -1,0 +1,568 @@
+{
+  "id": "rm-ep1",
+  "titulo": "RM · Ep.1 — O Deus da Destruição e o caderno sumido",
+  "protagonista": "RM",
+  "era_da_historia": "ARIRANG — Arirang World Tour (2026–2027)",
+  "logline": "No primeiro dia como estagiária da turnê, {apelido} é escalada para acompanhar o líder. Entre uma cadeira quebrada, um passeio de bicicleta e um caderno que some antes do show, ela descobre que liderar também é saber rir de si mesmo.",
+  "variaveis": {
+    "apelido": "ARMY",
+    "membro_favorito": "BTS",
+    "era_favorita": "ARIRANG",
+    "musica_favorita": "Spring Day",
+    "aniversario_dia_mes": "13/06",
+    "amizade": 0
+  },
+  "regra_finais": "Ao chegar na cena-roteador, vai para o primeiro final cujo mínimo de amizade foi atingido.",
+  "inicio": "s01",
+  "cenas": [
+    {
+      "id": "s01",
+      "cenario": "Entrada de serviço da arena, manhã de dia de show",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Primeiro dia de {apelido} como estagiária da equipe da Arirang World Tour. No crachá, um adesivo de {membro_favorito} que ela não teve coragem de tirar. A produtora entrega a missão do dia: acompanhar o RM, o líder. E lá vem ele, chegando de bicicleta pela rampa de carga, com o capacete torto.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Bom dia! Você é a estagiária nova? Prazer, eu sou o RM. Hoje eu vou te dar trabalho, já aviso."
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido",
+        "membro_favorito"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: rampa de carga de uma arena ao amanhecer, caixas de equipamento roxas; RM de corpo inteiro descendo de uma bicicleta, acenando, capacete torto, expressão feliz; a fã em primeiro plano de costas, crachá com adesivo à vista.",
+      "proximo": "s02"
+    },
+    {
+      "id": "s02",
+      "cenario": "Camarim do BTS, minutos depois",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "envergonhado"
+        }
+      ],
+      "narracao": "RM se senta numa cadeira dobrável para tirar o capacete. CRAC. A cadeira desmonta inteira e ele fica sentado no chão, no meio das peças, olhando para cima com a cara mais inocente do mundo.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "...Eu juro que só sentei."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: camarim com espelhos de lâmpadas; RM sentado no chão entre peças de cadeira dobrável, capacete no colo, expressão envergonhada, gotinha de suor estilo cartoon; ao fundo, araras com figurinos.",
+      "escolhas": [
+        {
+          "texto": "Rir junto e puxar outra cadeira pra ele",
+          "vai_para": "s03a",
+          "amizade": 2,
+          "consequencia": "Ele percebe que pode ser ele mesmo perto de você."
+        },
+        {
+          "texto": "Fingir que não viu nada, toda profissional",
+          "vai_para": "s03b",
+          "amizade": 1,
+          "consequencia": "Educado, mas ele fica sem graça sozinho."
+        },
+        {
+          "texto": "Anotar no relatório: 'cadeira derrotada pelo líder, 8h02'",
+          "vai_para": "s03b",
+          "amizade": 0,
+          "consequencia": "Ele vê o caderno e fica ainda mais vermelho."
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cenario": "Camarim do BTS",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Os dois riem tanto que um técnico de som espia pela porta. RM conta que os fãs já têm um nome pra isso: God of Destruction, o Deus da Destruição.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Eu tento ser cuidadoso, mas as coisas simplesmente... desistem perto de mim."
+        },
+        {
+          "quem": "RM",
+          "texto": "E você? Qual é a sua era favorita?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{era_favorita}."
+        },
+        {
+          "quem": "RM",
+          "texto": "Boa escolha. Cada era é um pedaço da gente. Você escolheu um pedaço bonito."
+        }
+      ],
+      "variaveis_usadas": [
+        "era_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano americano: RM gargalhando com a mão na barriga, sentado numa cadeira nova; peças da cadeira quebrada empilhadas ao lado; técnico de som espiando pela porta ao fundo (silhueta).",
+      "proximo": "s04"
+    },
+    {
+      "id": "s03b",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "envergonhado"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "RM recolhe as peças sozinho. Jin passa pelo corredor, vê a cena e nem para de andar.",
+      "falas": [
+        {
+          "quem": "Jin",
+          "texto": "Mais uma vítima? Coitada da cadeira."
+        },
+        {
+          "quem": "RM",
+          "texto": "Ela já estava fraca!"
+        },
+        {
+          "quem": "RM",
+          "texto": "Bom... pelo menos agora você sabe por que me chamam de Deus da Destruição."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: corredor com cases de equipamento; RM agachado segurando peças de cadeira, envergonhado; Jin passando ao fundo gargalhando e apontando; luz fria de corredor.",
+      "proximo": "s04"
+    },
+    {
+      "id": "s04",
+      "cenario": "Sala de produção, fim da manhã",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "A passagem de som é só às 16h. RM tem a tarde livre e quer usar do jeito dele: onde quer que esteja no mundo, ele procura um museu ou uma galeria. Hoje tem uma exposição perto da arena. A missão da estagiária: levar e trazer o líder no horário.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Eu não dirijo, então... a decisão do transporte é sua."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: RM encostado numa mesa de produção cheia de rádios e cronogramas, olhando um folheto de exposição, expressão pensativa; relógio de parede marcando 11h.",
+      "escolhas": [
+        {
+          "texto": "Planejar uma rota de bicicleta pelo parque até a galeria",
+          "vai_para": "s05a",
+          "amizade": 2,
+          "consequencia": "Ele abre o maior sorriso do dia."
+        },
+        {
+          "texto": "Chamar o carro da produção: horário é horário",
+          "vai_para": "s05b",
+          "amizade": 1,
+          "consequencia": "Seguro e pontual; ele aceita, meio desanimado."
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cenario": "Parque da cidade, ciclovia",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Pedalando sem pressa, RM para três vezes: uma para olhar uma árvore, outra para ler uma placa, outra só para respirar. Ele conta que fez uma música chamada “Bicycle” de presente para a ARMY no FESTA de 2021, e que queria que ela virasse a música de bicicleta de cada um.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Qual música você colocaria pra pedalar?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{musica_favorita}."
+        },
+        {
+          "quem": "RM",
+          "texto": "Então essa é a sua música de bicicleta. Combinado."
+        }
+      ],
+      "variaveis_usadas": [
+        "musica_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: ciclovia num parque verde com folhas em tons de rosa e amarelo; RM pedalando em primeiro plano, olhos fechados de leve, expressão tranquila; a bicicleta da fã aparecendo pela borda do quadro.",
+      "musica": {
+        "var": "musica_favorita",
+        "titulo": "Música favorita da jogadora (tocada baixinho no fone)",
+        "fonte": "lista oficial BTS-grupo-e-ARMY.md §11"
+      },
+      "proximo": "s06"
+    },
+    {
+      "id": "s05b",
+      "cenario": "Van da produção, a caminho da galeria",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "No trânsito, RM conta que aprendeu inglês assistindo Friends: primeiro com legenda em coreano, depois em inglês, depois sem legenda nenhuma. Aí ele vira para ela com cara de professor.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Pergunta de prova: qual era o meu personagem favorito de Friends?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: RM no banco da van com o dedo levantado e cara de professor brincalhão; pela janela, a fachada branca de uma galeria se aproximando.",
+      "escolhas": [
+        {
+          "texto": "“Chandler!”",
+          "vai_para": "s06",
+          "amizade": 1,
+          "consequencia": "Certa. 'Aprovada. Você estudou.' Na galeria ele fica dez minutos em silêncio diante de um quadro."
+        },
+        {
+          "texto": "“Joey?”",
+          "vai_para": "s06",
+          "amizade": 0,
+          "consequencia": "Ele finge um desmaio no banco. 'Errou feio. Chandler!'"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cenario": "Camarim, uma hora antes do show",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "preocupado"
+        }
+      ],
+      "narracao": "De volta à arena, RM revira a mochila. Some o caderninho onde ele anotou o que queria dizer para a ARMY no fim do show. Ele ri de nervoso e lembra que já perdeu até passaporte numa viagem do Bon Voyage.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Eu perco tudo. Tudo. Mas esse caderno eu precisava."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: RM ajoelhado com a mochila aberta, objetos espalhados (fone, garrafinha, um chaveiro do KOYA), expressão preocupada; espelho de camarim refletindo a porta.",
+      "escolhas": [
+        {
+          "texto": "Refazer com calma o caminho dele desde a manhã",
+          "vai_para": "s07a",
+          "amizade": 2,
+          "consequencia": "Você lembra de um detalhe que ninguém lembrou."
+        },
+        {
+          "texto": "Sugerir que ele fale de improviso, do coração",
+          "vai_para": "s07b",
+          "amizade": 1,
+          "consequencia": "Ele gosta da ideia, mas fica inseguro."
+        },
+        {
+          "texto": "Sair correndo pelo corredor gritando 'CADERNO!'",
+          "vai_para": "s08",
+          "amizade": 0,
+          "consequencia": "Meia equipe para pra olhar. O caderno não aparece e o RM decide falar sem ele."
+        }
+      ]
+    },
+    {
+      "id": "s07a",
+      "cenario": "Canto do camarim, perto da pilha de peças",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Ela vai até a pilha de peças da cadeira quebrada de manhã. Lá embaixo, amassadinho, está o caderno. Caiu do bolso dele na hora do CRAC.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "A cadeira se vingou! Ela escondeu meu caderno!"
+        },
+        {
+          "quem": "RM",
+          "texto": "Você salvou o show. Sério."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Close: mão da fã puxando um caderno de capa roxa debaixo de peças de cadeira; RM ao fundo, desfocado de leve, gargalhando com as duas mãos na cabeça.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s07b",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "RM respira fundo e encosta na parede. Ela lembra que, na ONU, em 2018, ele disse que talvez tivesse errado ontem, mas que o eu de ontem ainda era ele. Parece que ele está lembrando da mesma coisa agora.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Então hoje eu falo sem caderno. O eu sem caderno também sou eu."
+        },
+        {
+          "quem": "Fã",
+          "texto": "E se você esquecer alguma coisa?"
+        },
+        {
+          "quem": "RM",
+          "texto": "Aí a ARMY lembra por mim. Ela sempre lembra."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano americano: RM encostado na parede do corredor, olhando para cima, expressão pensativa e serena; luz de palco vazando pela fresta de uma porta ao fundo.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s08",
+      "cenario": "Bastidor, coxia, 10 minutos antes de subir",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "confiante"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "V",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Os sete se juntam na coxia. Antes de subir, RM se vira para a estagiária: ele quer uma palavra dela para colocar na fala de hoje.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Uma palavra. A primeira que vier."
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: coxia escura com luzes roxas vazando do palco; RM em primeiro plano, confiante, virado para a câmera; Jimin e V ao fundo ajeitando pontos de ouvido, Jimin feliz e V tranquilo.",
+      "escolhas": [
+        {
+          "texto": "“Borahae.” E explica certinho: o V inventou em 2016, porque roxo é a última cor do arco-íris",
+          "vai_para": "s09",
+          "amizade": 2,
+          "consequencia": "V escuta, aponta pra você e faz joinha."
+        },
+        {
+          "texto": "“Obrigada.” Por tudo, por esperar, por voltar",
+          "vai_para": "s09",
+          "amizade": 1,
+          "consequencia": "Simples e sincero. RM anota no braço com caneta."
+        },
+        {
+          "texto": "“...Batata?”",
+          "vai_para": "s09",
+          "amizade": 0,
+          "consequencia": "RM pisca três vezes. 'Batata. Tá. Eu dou um jeito.'"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cenario": "Coxia durante o show",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "O estádio vira um oceano de luz roxa com as ARMY Bombs. Da coxia, ela vê o RM no telão. No fim, ele fala com a plateia, e ela reconhece a palavra que deu a ele.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto de costas: silhueta da fã na coxia em primeiro plano; ao fundo, o palco com RM comemorando de braços abertos e um mar de lightsticks roxos.",
+      "musica": {
+        "youtube_id": "b4iVv91Z6lY",
+        "titulo": "SWIM (MV oficial, HYBE LABELS)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 nº37"
+      },
+      "roteador": [
+        {
+          "se_amizade_minima": 7,
+          "vai_para": "f_melhor"
+        },
+        {
+          "se_amizade_minima": 5,
+          "vai_para": "f_bom"
+        },
+        {
+          "se_amizade_minima": 3,
+          "vai_para": "f_neutro"
+        },
+        {
+          "se_amizade_minima": 0,
+          "vai_para": "f_pior"
+        }
+      ]
+    },
+    {
+      "id": "f_melhor",
+      "cenario": "Coxia, depois do show",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "V",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Antes de ir embora, RM chama a estagiária para o círculo dos sete. Ele anuncia que ela salvou o dia e entrega um crachá novo: no lugar do “estagiária”, está escrito “{apelido} — equipe Bangtan”. Na agenda da turnê, RM escreve: “{aniversario_dia_mes}: aniversário da {apelido}. Avisar todo mundo.”",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Bem-vinda à família. A cadeira não entrou, mas você entrou."
+        }
+      ],
+      "variaveis_usadas": [
+        "aniversario_dia_mes",
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: os sete em círculo na coxia, RM no centro estendendo um crachá novo em direção à câmera (POV da fã); cada membro com sua expressão; confete roxo no chão.",
+      "final": {
+        "tipo": "melhor",
+        "titulo": "Equipe Bangtan",
+        "resumo": "Ela vira parte fixa da equipe e ganha lugar no círculo dos sete."
+      }
+    },
+    {
+      "id": "f_bom",
+      "cenario": "Saída da arena, noite",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "RM agradece com uma reverência e entrega a ela o folheto da exposição, com um recado no verso: “Próxima cidade, próximo museu. Você escolhe a rota.”",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Parceira de passeio oficial. Não pode recusar."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: RM sob a luz amarela da saída da arena, entregando um folheto dobrado, sorriso feliz; bicicletas encostadas na grade ao fundo.",
+      "final": {
+        "tipo": "bom",
+        "titulo": "Parceira de passeio",
+        "resumo": "Ela ganha a confiança do líder e vira companhia oficial de museus da turnê."
+      }
+    },
+    {
+      "id": "f_neutro",
+      "cenario": "Museu da cidade, no dia seguinte",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Na manhã seguinte, a produção manda a estagiária entregar um cronograma no saguão de um museu. Lá está o RM, sozinho diante de um quadro. Ele levanta a mão num cumprimento rápido e volta ao silêncio. Ela não foi convidada, mas ele lembrou do nome dela.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Bom dia, {apelido}. Até mais tarde."
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: saguão branco de museu, RM pequeno diante de um quadro enorme, virando o rosto com um aceno tranquilo; a fã de costas na entrada com uma prancheta.",
+      "final": {
+        "tipo": "neutro",
+        "titulo": "Primeiro dia, missão cumprida",
+        "resumo": "Sem grandes laços ainda, mas ela sobreviveu e ele lembra do nome dela."
+      }
+    },
+    {
+      "id": "f_pior",
+      "cenario": "Corredor dos camarins, fim da noite",
+      "personagens": [
+        {
+          "nome": "RM",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "Jung Kook",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Correndo para devolver um rádio, a estagiária tropeça num cabo e derruba, em efeito dominó, uma fileira inteira de cadeiras dobráveis. Ninguém se machuca. Só as cadeiras. RM olha a cena, emocionado de orgulho.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Eu tenho uma sucessora!"
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Deusa da Destruição em treinamento!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto cômico: fileira de cadeiras dobráveis caídas em dominó pelo corredor; RM e Jung Kook gargalhando, um apoiado no outro; rádio intacto no chão com estrelinhas de cartoon.",
+      "final": {
+        "tipo": "pior",
+        "titulo": "A herdeira da destruição",
+        "resumo": "Ela termina o dia com um apelido novo e uma bronca leve da produção, mas o líder adorou."
+      }
+    }
+  ]
+}

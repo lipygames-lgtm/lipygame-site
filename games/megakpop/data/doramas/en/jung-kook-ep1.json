@@ -1,0 +1,190 @@
+{
+ "titulo": "Jung Kook · Ep.1 — Camera in Hand, Golden Maknae",
+ "logline": "{apelido} becomes camera assistant to Jung Kook, who's decided to film and edit a behind-the-scenes video of the show. Along the way: a cup-stacking showdown, a full memory card and a reminder of why he chose this family.",
+ "cenas": {
+  "s01": {
+   "cenario": "Dressing room hallway, morning",
+   "narracao": "{apelido}'s first day on the tour crew, a {membro_favorito} sticker on her badge. Today she's with Jung Kook, the maknae. He shows up with a handheld camera and a tripod under his arm, totally determined.",
+   "falas": [
+    "Today I'm filming and editing a behind-the-scenes video. Like I did with G.C.F in Tokyo. And you're going to be my camera assistant."
+   ]
+  },
+  "s02": {
+   "cenario": "Dressing room hallway",
+   "narracao": "He holds the camera out for her to take while he sets up the tripod.",
+   "falas": [
+    "Ready?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Take the camera and immediately ask for a framing lesson",
+     "consequencia": "He loves teaching and gets excited right away."
+    },
+    {
+     "texto": "Take the camera... upside down",
+     "consequencia": "He laughs, but gets slightly worried about the video."
+    },
+    {
+     "texto": "Say you'd rather stay away from cameras and vanish down the hallway",
+     "consequencia": "He's left alone with the camera and a crooked tripod."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Dressing room hallway",
+   "narracao": "Jung Kook shows her how to frame a shot: one third floor, two thirds person, never cut off the head. He takes it seriously; this is his video.",
+   "falas": [
+    "Now the soundtrack. What song would you put in the opening?",
+    "{musica_favorita}.",
+    "Approved by the editor-in-chief. That's me, by the way."
+   ]
+  },
+  "s03b": {
+   "cenario": "Dressing room hallway",
+   "narracao": "Before anyone can film anything, Jimin jumps in front of the lens pulling a face. Jung Kook tries to get him out of the frame and the two play-fight over the tripod.",
+   "falas": [
+    "Busanz in the video! Busanz in the video!",
+    "Hyung, this is a serious documentary! Intern, you decide: does he stay or go?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“He stays. Busanz is content.”",
+     "consequencia": "The two Busan boys film a chaotic, amazing opening."
+    },
+    {
+     "texto": "“He goes. Serious documentary.”",
+     "consequencia": "Jimin leaves being dramatic; JK isn't sure if he won."
+    }
+   ]
+  },
+  "s04": {
+   "cenario": "BTS dressing room",
+   "narracao": "For the video, Jung Kook comes up with a challenge: stack plastic cups into a pyramid against the clock. He warns her he never loses.",
+   "falas": [
+    "Golden Maknae. Ever heard of it?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Play for real",
+     "consequencia": "A real showdown, just how he likes it."
+    },
+    {
+     "texto": "Let him win on purpose",
+     "consequencia": "She thinks she's being nice. He notices."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "BTS dressing room",
+   "narracao": "In the third round, her pyramid is done first. Jung Kook looks at the cups, then at her, then at the camera. RM, who was the first to call JK the Golden Maknae, stops at the door. She remembers JK saying in an interview that he earned that “golden.”",
+   "falas": [
+    "Guess I'll have to pass the nickname on today.",
+    "No! Rematch! It's a matter of honor now!"
+   ]
+  },
+  "s05b": {
+   "cenario": "BTS dressing room",
+   "narracao": "He wins. But he goes quiet, staring at her pyramid, suspiciously half-finished.",
+   "falas": [
+    "Did you let me win? That doesn't count. Tomorrow you play for real."
+   ]
+  },
+  "s06": {
+   "cenario": "Backstage, two hours before the show",
+   "narracao": "Beep. On screen: “Memory card full.” And they still need to film the best moment of the day: all seven together before going on stage.",
+   "escolhas": [
+    {
+     "texto": "Sit with him and delete only the repeated takes, choosing together",
+     "consequencia": "It takes a while, but nothing important is lost."
+    },
+    {
+     "texto": "Offer your own phone to film the rest",
+     "consequencia": "It works, but the footage doesn't match the rest."
+    },
+    {
+     "texto": "Delete everything at once to free up space",
+     "consequencia": "Silence. The whole day's footage is gone. He takes a deep breath and just says: 'Version two, then.'"
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Backstage",
+   "narracao": "Going through the takes, a clip shows RM laughing in the background. Jung Kook pauses and tells her he chose to join Big Hit after seeing RM. That he trained in dance in Los Angeles as a teenager. That it all started with one small choice.",
+   "falas": [
+    "Sometimes I forget I was just a kid from Busan with a camera. Now I have six brothers and all of ARMY."
+   ]
+  },
+  "s07b": {
+   "cenario": "Backstage",
+   "narracao": "What's lost is lost. Jung Kook takes a deep breath, looks at the camera and, instead of getting mad, starts laughing.",
+   "falas": [
+    "It's fine. New opening: “Behind the scenes, version two, because version one mysteriously disappeared.”"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutes to showtime",
+   "narracao": "Last shot before the stage: the video's closing line. Jung Kook asks for a suggestion. SUGA, next to them, listens without moving.",
+   "escolhas": [
+    {
+     "texto": "Something about missing ARMY, in the spirit of the New Year's message he wrote",
+     "consequencia": "He thinks for a second and records it in his own words. SUGA gives an approving nod."
+    },
+    {
+     "texto": "“See you in the next video!”",
+     "consequencia": "Classic. He records it, but asks for a second option next time."
+    },
+    {
+     "texto": "“COOKY is cuter than CHIMMY”",
+     "consequencia": "From the end of the hallway comes Jimin's 'EXCUSE ME?!'"
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage during the show",
+   "narracao": "The show starts. She films from backstage, hands steady, while Jung Kook dances in front of a purple ocean."
+  },
+  "f_melhor": {
+   "cenario": "Makeshift editing room, after the show",
+   "narracao": "All seven squeeze around the laptop to watch the first cut. At the end, the credits roll: “Directed and edited by: Jung Kook. Camera: {apelido}, family.” Jung Kook also announces there'll be a special birthday video on {aniversario_dia_mes}.",
+   "falas": [
+    "You're crew now. Real crew.",
+    "But COOKY is still not cuter than CHIMMY."
+   ],
+   "final": {
+    "titulo": "End credits",
+    "resumo": "She becomes family, with her name in the credits of the Golden Maknae's video."
+   }
+  },
+  "f_bom": {
+   "cenario": "Dressing room hallway",
+   "narracao": "Jung Kook hands her a camera strap with a little keychain of COOKY, the bunny he designed, whose name comes from his nickname Kookie.",
+   "falas": [
+    "Official assistant. Tomorrow: cup rematch."
+   ],
+   "final": {
+    "titulo": "Official camera assistant",
+    "resumo": "She earns the maknae's trust and a scheduled rematch."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Her phone, the next day",
+   "narracao": "The video comes out the next day. She watches it ten times. She's in it for two seconds, from behind, holding the tripod. In the crew comments, JK left a single bunny emoji and “mystery assistant.”",
+   "final": {
+    "titulo": "Two seconds of fame",
+    "resumo": "Day done; the friendship is still on take one."
+   }
+  },
+  "f_pior": {
+   "cenario": "Makeshift editing room, late night",
+   "narracao": "While offloading the camera, Jung Kook finds a forty-minute file. It's her sneaker. Before the show, she rested the backup camera on a chair to tie her shoelace and left it recording, pointed at her own foot. V watches the file and declares it cinema.",
+   "falas": [
+    "Forty minutes of sneaker. It's contemporary art.",
+    "I'm releasing it as a bonus: “The Sneaker Movie.”"
+   ],
+   "final": {
+    "titulo": "The Sneaker Movie",
+    "resumo": "She accidentally directs the weirdest video of the tour, and they loved it."
+   }
+  }
+ }
+}

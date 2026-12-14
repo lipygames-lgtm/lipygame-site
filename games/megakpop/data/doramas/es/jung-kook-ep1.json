@@ -1,0 +1,190 @@
+{
+ "titulo": "Jung Kook · Ep.1 — Cámara en mano, Golden Maknae",
+ "logline": "{apelido} se vuelve asistente de cámara de Jung Kook, que decidió grabar y editar un video del detrás de escena del show. En el camino: una competencia de vasos, una memoria llena y un recuerdo de por qué eligió a esta familia.",
+ "cenas": {
+  "s01": {
+   "cenario": "Pasillo de los camerinos, mañana",
+   "narracao": "Primer día de {apelido} en el equipo de la gira, con una calcomanía de {membro_favorito} en el gafete. Hoy le toca acompañar a Jung Kook, el maknae. Aparece con una cámara de mano y un tripié bajo el brazo, muy decidido.",
+   "falas": [
+    "Hoy voy a grabar y editar un video del detrás de escena. Como hice en G.C.F in Tokyo. Y tú vas a ser mi asistente de cámara."
+   ]
+  },
+  "s02": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "Le pasa la cámara para que la sostenga mientras ajusta el tripié.",
+   "falas": [
+    "¿Lista?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Agarrar la cámara y pedirle de una vez una clase de encuadre",
+     "consequencia": "Le encanta enseñar y se emociona al instante."
+    },
+    {
+     "texto": "Agarrar la cámara... al revés",
+     "consequencia": "Se ríe, pero se queda un poquito preocupado por el video."
+    },
+    {
+     "texto": "Decir que prefieres estar lejos de las cámaras y desaparecer por el pasillo",
+     "consequencia": "Se queda solo con la cámara y un tripié chueco."
+    }
+   ]
+  },
+  "s03a": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "Jung Kook le enseña a encuadrar: un tercio de piso, dos tercios de persona, nunca cortar la cabeza. Se lo toma en serio; es su video.",
+   "falas": [
+    "Ahora la música. ¿Qué canción pondrías en la intro?",
+    "{musica_favorita}.",
+    "Aprobada por el editor en jefe. O sea, yo."
+   ]
+  },
+  "s03b": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "Antes de que alguien logre grabar algo, Jimin salta frente al lente haciendo caras. Jung Kook intenta sacarlo del cuadro y los dos se pelean en broma por el tripié.",
+   "falas": [
+    "¡Busanz en el video! ¡Busanz en el video!",
+    "¡Hyung, este es un documental serio! Practicante, decide: ¿se queda o se va?"
+   ],
+   "escolhas": [
+    {
+     "texto": "“Se queda. Los Busanz dan contenido.”",
+     "consequencia": "Los dos de Busan hacen una intro caótica y genial."
+    },
+    {
+     "texto": "“Se va. Documental serio.”",
+     "consequencia": "Jimin se va haciendo drama; JK no sabe si ganó."
+    }
+   ]
+  },
+  "s04": {
+   "cenario": "Camerino de BTS",
+   "narracao": "Para el video, Jung Kook inventa un reto: apilar vasos de plástico en una pirámide, contra reloj. Avisa que nunca pierde.",
+   "falas": [
+    "Golden Maknae. ¿Te suena?"
+   ],
+   "escolhas": [
+    {
+     "texto": "Jugar en serio",
+     "consequencia": "Competencia de verdad, como a él le gusta."
+    },
+    {
+     "texto": "Dejarlo ganar a propósito",
+     "consequencia": "Crees que es amabilidad. Él se da cuenta."
+    }
+   ]
+  },
+  "s05a": {
+   "cenario": "Camerino de BTS",
+   "narracao": "En la tercera ronda, su pirámide queda lista primero. Jung Kook mira los vasos, luego a ella, luego a la cámara. RM, que fue el primero en llamar a JK Golden Maknae, se detiene en la puerta. Ella recuerda que el propio JK dijo en una entrevista que se ganó ese “golden”.",
+   "falas": [
+    "Creo que hoy voy a tener que heredar el apodo.",
+    "¡No! ¡Revancha! ¡Ahora es cuestión de honor!"
+   ]
+  },
+  "s05b": {
+   "cenario": "Camerino de BTS",
+   "narracao": "Él gana. Pero se queda callado mirando la pirámide de ella, hecha a medias de una forma sospechosa.",
+   "falas": [
+    "¿Me dejaste ganar? Así no se vale. Mañana juegas en serio."
+   ]
+  },
+  "s06": {
+   "cenario": "Backstage, dos horas antes del show",
+   "narracao": "Bip. En la pantalla: “Memoria llena.” Y todavía falta grabar el mejor momento del día: los siete reunidos antes de salir.",
+   "escolhas": [
+    {
+     "texto": "Sentarte con él y borrar solo las tomas repetidas, eligiendo juntos",
+     "consequencia": "Tarda un poco, pero no se pierde nada importante."
+    },
+    {
+     "texto": "Ofrecer tu propio celular para grabar lo que falta",
+     "consequencia": "Resuelve, pero la imagen no combina con el resto."
+    },
+    {
+     "texto": "Borrar todo de una vez para liberar espacio",
+     "consequencia": "Silencio. El video de todo el día desaparece. Él respira hondo y solo dice: 'Versión dos, entonces.'"
+    }
+   ]
+  },
+  "s07a": {
+   "cenario": "Backstage",
+   "narracao": "Revisando las tomas, aparece un fragmento en el que RM se ríe al fondo. Jung Kook pausa y cuenta que eligió entrar a Big Hit después de ver a RM. Que entrenó baile en Los Ángeles siendo todavía adolescente. Que todo empezó con una decisión pequeña.",
+   "falas": [
+    "A veces olvido que solo era un chico de Busan con una cámara. Hoy tengo seis hermanos y a toda ARMY."
+   ]
+  },
+  "s07b": {
+   "cenario": "Backstage",
+   "narracao": "Lo perdido, perdido está. Jung Kook respira hondo, mira a la cámara y, en vez de enojarse, empieza a reírse.",
+   "falas": [
+    "Está bien. Nueva intro: “Detrás de escena, versión dos, porque la versión uno desapareció misteriosamente.”"
+   ]
+  },
+  "s08": {
+   "cenario": "Backstage, 10 minutos antes de salir",
+   "narracao": "Última grabación antes del escenario: la frase de cierre del video. Jung Kook te pide una sugerencia. SUGA, a su lado, escucha sin moverse.",
+   "escolhas": [
+    {
+     "texto": "Algo sobre extrañar a ARMY, en el espíritu del mensaje de Año Nuevo que él escribió",
+     "consequencia": "Lo piensa un segundo y graba con sus propias palabras. SUGA asiente en aprobación."
+    },
+    {
+     "texto": "“¡Nos vemos en el próximo video!”",
+     "consequencia": "Clásico. Lo graba, pero pide una segunda opción para la próxima."
+    },
+    {
+     "texto": "“COOKY es más tierno que CHIMMY”",
+     "consequencia": "Desde el fondo del pasillo se oye un '¡¿QUÉ?!' de Jimin."
+    }
+   ]
+  },
+  "s09": {
+   "cenario": "Backstage durante el show",
+   "narracao": "Empieza el show. Ella graba desde el backstage, con las manos firmes, mientras Jung Kook baila frente a un océano morado."
+  },
+  "f_melhor": {
+   "cenario": "Sala de edición improvisada, después del show",
+   "narracao": "Los siete se apretujan alrededor de la laptop para ver el primer corte. Al final suben los créditos: “Dirección y edición: Jung Kook. Cámara: {apelido}, de la familia.” Jung Kook además anuncia que el {aniversario_dia_mes} habrá video especial de cumpleaños.",
+   "falas": [
+    "Ahora eres del equipo. Del equipo de verdad.",
+    "Pero COOKY sigue sin ser más tierno que CHIMMY."
+   ],
+   "final": {
+    "titulo": "Créditos finales",
+    "resumo": "Se vuelve de la familia, con su nombre en los créditos del video del Golden Maknae."
+   }
+  },
+  "f_bom": {
+   "cenario": "Pasillo de los camerinos",
+   "narracao": "Jung Kook le entrega una correa de cámara con un llaverito de COOKY, el conejito que él diseñó, cuyo nombre viene de su apodo Kookie.",
+   "falas": [
+    "Asistente oficial. Mañana: revancha de los vasos."
+   ],
+   "final": {
+    "titulo": "Asistente oficial de cámara",
+    "resumo": "Se gana la confianza del maknae y una revancha agendada."
+   }
+  },
+  "f_neutro": {
+   "cenario": "Celular de la fan, al día siguiente",
+   "narracao": "El video sale al día siguiente. Ella lo ve diez veces. Aparece dos segundos, de espaldas, sosteniendo el tripié. En los comentarios del equipo, JK dejó un solo emoji de conejo y “asistente misteriosa”.",
+   "final": {
+    "titulo": "Dos segundos de fama",
+    "resumo": "Día cumplido; la amistad todavía va en la primera toma."
+   }
+  },
+  "f_pior": {
+   "cenario": "Sala de edición improvisada, final de la noche",
+   "narracao": "Al descargar la cámara, Jung Kook descubre un archivo de cuarenta minutos. Es su tenis. Antes del show, ella apoyó la cámara de respaldo en una silla para amarrarse las agujetas y la dejó grabando, apuntando a su propio pie. V mira el archivo y declara que es cine.",
+   "falas": [
+    "Cuarenta minutos de tenis. Es arte contemporáneo.",
+    "Lo voy a sacar como extra: “La película del tenis”."
+   ],
+   "final": {
+    "titulo": "La película del tenis",
+    "resumo": "Sin querer, se vuelve directora del video más raro de la gira, y a ellos les encantó."
+   }
+  }
+ }
+}

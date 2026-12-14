@@ -1,0 +1,513 @@
+{
+ "ui": {
+  "title": "MegaMatch",
+  "sub": "Kamu paling mirip member yang mana?",
+  "intro": "Jawab 8 pertanyaan singkat dan temukan kecocokanmu dengan masing-masing dari 7 member.",
+  "disclaimer": "Seru-seruan, bukan sains: hasilnya adalah game buatan fans yang terinspirasi dari fun fact publik tentang para member. Fiksi dan hiburan.",
+  "start": "Mulai",
+  "question": "Pertanyaan {n}/{total}",
+  "seed_label": "Kode game: {seed}",
+  "challenge_banner": "{from} menantangmu! Kamu akan menjawab 8 pertanyaan yang sama.",
+  "challenge_banner_anon": "Kamu mendapat tantangan! 8 pertanyaan yang sama, no curang.",
+  "result_title": "{nick} cocok {pct}% dengan {name}!",
+  "result_sub": "ARMY ini paling cocok dengan {name}.",
+  "ranking": "Kecocokan dengan ketujuh member",
+  "why": "Kenapa kalian cocok",
+  "fun_label": "seru-seruan, bukan sains",
+  "compare_btn": "Bandingkan dengan teman",
+  "compare_copied": "Link tersalin! Kirim ke temanmu supaya dia bisa ikut tes yang sama.",
+  "compare_title": "Kamu dan {friend}",
+  "compare_same": "Kalian berdua paling cocok dengan {name}!",
+  "compare_diff": "Kamu paling cocok dengan {a} dan dia paling cocok dengan {b}.",
+  "compare_pct": "Kecocokan di antara kalian: {pct}%",
+  "friend_default": "temanmu",
+  "again": "Main lagi",
+  "share": "Bagikan",
+  "to_hub": "Kembali ke Hub",
+  "best_label": "Kecocokan terbaik: {pct}%",
+  "share_title": "MegaMatch: {nick} {pct}% {name}",
+  "share_line": "Ikut tesnya dan cari tahu kamu cocok dengan member yang mana!",
+  "stars": "+{n} ⭐ karena sudah main",
+  "loading": "Memuat pertanyaan...",
+  "error": "Game tidak bisa dimuat. Coba lagi."
+ },
+ "q": {
+  "q01": {
+   "q": "Akhir pekan sempurna: kamu ngapain?",
+   "o": [
+    "Keliling museum atau galeri dan pulang penuh ide",
+    "Masak besar-besaran dan panggil semua orang",
+    "Menari sampai kaki minta ampun",
+    "Di rumah bikin lagu yang benar-benar baru"
+   ]
+  },
+  "q02": {
+   "q": "Hidangan apa yang paling kamu suka?",
+   "o": [
+    "Pasta mewah, seperti pasta kerang atau aglio e olio",
+    "Ayam super pedas",
+    "Hotteok hangat, manis, dan renyah",
+    "Burger besar bareng teman-teman"
+   ]
+  },
+  "q03": {
+   "q": "Hewan peliharaan mana yang cocok untukmu?",
+   "o": [
+    "Pudel yang manja",
+    "Pomeranian yang super berbulu",
+    "Shih tzu yang sudah seperti keluarga",
+    "Sugar glider dengan nama camilan"
+   ]
+  },
+  "q04": {
+   "q": "Hari impian di luar ruangan:",
+   "o": [
+    "Memancing di perahu, membiarkan waktu berlalu",
+    "Jalan-jalan di taman atau hiking di jalur pendakian",
+    "Mendayung kano di danau",
+    "Bersepeda melewati pemandangan yang benar-benar baru"
+   ]
+  },
+  "q05": {
+   "q": "Kalau kamu seorang seniman, kamu akan menciptakan...",
+   "o": [
+    "Foto analog dan nama pena yang misterius",
+    "Lukisan yang dibuat pelan-pelan dan tenang",
+    "Karakter kartun yang imut",
+    "Lirik dan beat yang jujur"
+   ]
+  },
+  "q06": {
+   "q": "Gimana selera humormu?",
+   "o": [
+    "Dad joke receh dengan muka datar",
+    "Bencana lucu: aku kepleset dan menertawakan diri sendiri",
+    "Lelucon konyol dengan hewan peliharaan jadi syal",
+    "Aku menjerit ketakutan lalu langsung ngakak"
+   ]
+  },
+  "q07": {
+   "q": "Malam bareng teman-teman:",
+   "o": [
+    "Main video game sampai subuh",
+    "Menyusun Lego atau perahu remote control",
+    "Basket dan lemparan bebas, bahkan di bawah hujan",
+    "Karaoke sampai suara habis"
+   ]
+  },
+  "q08": {
+   "q": "Apa mimpi besarmu?",
+   "o": [
+    "Berada di panggung utama festival raksasa",
+    "Jadi aktris dan menjalani kisah-kisah lain",
+    "Berlatih begitu keras sampai tak ada yang percaya hasilnya",
+    "Benar-benar membantu orang yang membutuhkan"
+   ]
+  },
+  "q09": {
+   "q": "Saat bepergian, kamu lebih suka...",
+   "o": [
+    "Mengunjungi galeri seni",
+    "Tampil di jalanan untuk para pejalan kaki",
+    "Bersepeda santai tanpa buru-buru",
+    "Mencoba makanan lokal dan pergi memancing"
+   ]
+  },
+  "q10": {
+   "q": "Saat gugup melanda, kamu...",
+   "o": [
+    "Menghadapinya dan melompat meski takut (bungee!)",
+    "Bersiap sampai berhasil",
+    "Ngobrol jujur dengan orang yang kupercaya",
+    "Melontarkan lelucon untuk mencairkan suasana"
+   ]
+  },
+  "q11": {
+   "q": "Apa yang ada di playlist-mu?",
+   "o": [
+    "Smooth jazz",
+    "Hip-hop penuh attitude",
+    "Pop dan balada untuk dinyanyikan sekencang-kencangnya",
+    "Beat jalanan untuk menari"
+   ]
+  },
+  "q12": {
+   "q": "Alat musik apa yang akan kamu mainkan?",
+   "o": [
+    "Saksofon atau trompet",
+    "Gitar akustik",
+    "Keyboard",
+    "Tidak ada: suara dan tubuhku saja"
+   ]
+  },
+  "q13": {
+   "q": "Olahraga apa yang bikin kamu semangat?",
+   "o": [
+    "Tenis",
+    "Tenis meja",
+    "Basket",
+    "Bersepeda"
+   ]
+  },
+  "q14": {
+   "q": "Hadiah apa yang akan kamu berikan untuk ARMY?",
+   "o": [
+    "Lagu buatan rumah yang dirilis gratis",
+    "Donasi atas nama ulang tahunku",
+    "Pelukan untuk ratusan fans",
+    "Lagu kejutan sebelum jeda"
+   ]
+  },
+  "q15": {
+   "q": "Di belakang panggung sebelum show, kamu...",
+   "o": [
+    "Mengulang koreografi sekali lagi",
+    "Memeriksa ulang lirik dan beat",
+    "Bikin semua orang tertawa supaya rileks",
+    "Memotret suasana backstage"
+   ]
+  },
+  "q16": {
+   "q": "Di van, menuju pemberhentian berikutnya:",
+   "o": [
+    "Merencanakan kita makan di mana",
+    "Memandang jendela dan mencatat ide",
+    "Memotret pemandangan sambil bersenandung",
+    "Memulai karaoke yang seru"
+   ]
+  },
+  "q17": {
+   "q": "Bagaimana caramu belajar hal baru?",
+   "o": [
+    "Maraton serial berteks sampai paham",
+    "Langsung praktik, gagal terus sampai bisa",
+    "Memperhatikan orang yang kukagumi dan belajar darinya",
+    "Belajar mendalam sampai jadi ahli"
+   ]
+  },
+  "q18": {
+   "q": "Warna apa yang cocok dengan hatimu?",
+   "o": [
+    "Ungu, warna terakhir pelangi",
+    "Merah muda, penuh kelembutan",
+    "Kuning, penuh harapan",
+    "Biru indigo yang dalam dan tenang"
+   ]
+  },
+  "q19": {
+   "q": "Di acara variety show, kamu adalah...",
+   "o": [
+    "Yang menang dan memberi perintah",
+    "MVP tantangan 30 detik",
+    "Yang kehilangan paspor lalu tertawa",
+    "Juara tenis meja"
+   ]
+  },
+  "q20": {
+   "q": "Caramu mengucapkan terima kasih:",
+   "o": [
+    "Bilang bahwa para fans adalah alasan untuk terus maju",
+    "Berterima kasih pada semua yang sudah menunggu dengan sabar",
+    "Pesan untuk semua agar mencintai dan menyuarakan diri sendiri",
+    "Ide yang bertahan lama: mencintai dan percaya dalam waktu panjang"
+   ]
+  },
+  "q21": {
+   "q": "\"Istirahat\" seperti apa yang mengisi ulang energimu?",
+   "o": [
+    "Taman, tanpa buru-buru",
+    "Memancing bareng teman",
+    "Menari sendirian",
+    "Pameran dan secangkir kopi"
+   ]
+  },
+  "q22": {
+   "q": "Adegan reality show: kamu berada di danau pegunungan.",
+   "o": [
+    "Pertama-tama aku pergi memancing",
+    "Aku naik kano dan berangkat sendiri",
+    "Aku bawa cat dan melukis di teras",
+    "Aku masak untuk semua orang bareng teman"
+   ]
+  },
+  "q23": {
+   "q": "Bagaimana kamu akan merayakan pesta ulang tahun?",
+   "o": [
+    "Aku masak untuk semua orang",
+    "Aku manfaatkan untuk berbuat baik",
+    "Kita bernyanyi dan bikin pertunjukan kecil",
+    "Lantai dansa terbuka"
+   ]
+  },
+  "q24": {
+   "q": "Bakat apa yang ingin kamu punya?",
+   "o": [
+    "Bernyanyi dan menari sekaligus",
+    "Menggubah dan memproduksi semuanya sendiri",
+    "Memotret dan menyutradarai video musik",
+    "Bikin semua orang tertawa dalam hitungan detik"
+   ]
+  },
+  "q25": {
+   "q": "Sidekick idealmu di hari konser:",
+   "o": [
+    "Bintang kecil di langit yang mengenang seseorang tersayang",
+    "Anjing kecil yang melingkar di leherku seperti syal",
+    "Hewan mungil dengan nama camilan",
+    "Anak anjing yang penuh energi"
+   ]
+  },
+  "q26": {
+   "q": "Di atas panggung, apa yang paling menggetarkanmu?",
+   "o": [
+    "Adrenalin membuka show yang besar",
+    "Menari seakan ini yang terakhir kali",
+    "Lirik yang kutulis, dinyanyikan oleh semua orang",
+    "Masuk ke dalam karakter di adegan itu"
+   ]
+  },
+  "q27": {
+   "q": "Gaya belajar musikmu:",
+   "o": [
+    "Mulai dari gitar dan menunjukkannya secara live",
+    "Kelas trompet atau saksofon online",
+    "Main keyboard begitu bangun tidur",
+    "Melatih suara dan ritme setiap hari"
+   ]
+  },
+  "q28": {
+   "q": "Apa kota idealmu?",
+   "o": [
+    "Kota tepi laut dengan orang-orang ramah (seperti Busan)",
+    "Kota seni dan street dance",
+    "Kota besar yang terkenal dengan makanan enaknya",
+    "Lingkungan dengan taman dan galeri"
+   ]
+  },
+  "q29": {
+   "q": "Kamu punya 10 menit luang. Apa yang kamu lakukan?",
+   "o": [
+    "Satu pertandingan video game singkat",
+    "Memandangi lukisan atau membaca sebentar",
+    "Mengirim pesan ke teman",
+    "Bikin sedikit musik atau mengedit video"
+   ]
+  },
+  "q30": {
+   "q": "Bagaimana hubunganmu dengan bahasa Inggris?",
+   "o": [
+    "Aku belajar dari serial dan film",
+    "Aku tangkap sebagian lalu nekat, sambil menertawakan kesalahan",
+    "Aku belajar dari lirik lagu",
+    "Aku berlatih keras kalau diperlukan"
+   ]
+  },
+  "q31": {
+   "q": "Di dunia ARMY, kamu melihat dirimu sebagai...",
+   "o": [
+    "Yang menyebarkan harapan",
+    "Yang menyebarkan warna ungu (borahae!)",
+    "Yang mengirim flying kiss dan pelukan",
+    "Yang mendorong untuk mencintai dan menyuarakan diri sendiri"
+   ]
+  },
+  "q32": {
+   "q": "Tantangan mana yang kamu terima?",
+   "o": [
+    "Ketinggian! Lompat bungee!",
+    "Turnamen tenis atau mini game",
+    "Pertandingan basket atau tenis meja",
+    "Maraton memanjat bareng teman"
+   ]
+  },
+  "q33": {
+   "q": "Pameran mana yang kamu kunjungi dulu?",
+   "o": [
+    "Seni Korea modern",
+    "Fotografi klasik",
+    "Gambar dan karakter",
+    "Alat musik dan studio rekaman"
+   ]
+  },
+  "q34": {
+   "q": "Bagaimana kamu menghadapi kesalahan?",
+   "o": [
+    "Aku pikir \"aku yang kemarin tetaplah aku\" lalu melangkah maju",
+    "Aku jadikan alasan untuk berlatih lebih keras",
+    "Aku tertawa, belajar, dan berterima kasih pada yang membantu",
+    "Aku menulis lagu tentangnya"
+   ]
+  },
+  "q35": {
+   "q": "Kamu dapat libur di tengah minggu. Mau ke mana?",
+   "o": [
+    "Ke laut, naik perahu",
+    "Perjalanan singkat bareng orang tersayang",
+    "Hiking di pegunungan",
+    "Museum atau kafe yang menawan"
+   ]
+  },
+  "q36": {
+   "q": "Gaya panggungmu:",
+   "o": [
+    "Pesona dan kedipan mata",
+    "Tarian bersih dan penuh perasaan",
+    "Rap yang kuat, tatapan mantap",
+    "Vokal live yang bikin merinding"
+   ]
+  },
+  "q37": {
+   "q": "Julukan mana yang menggambarkanmu?",
+   "o": [
+    "Golden: jago segalanya",
+    "Dewi Kehancuran (ceroboh tapi disayang)",
+    "Worldwide Handsome",
+    "Sunshine, yang membuat sekitar jadi cerah"
+   ]
+  },
+  "q38": {
+   "q": "Hadiah dari fans apa yang paling membuatmu bahagia?",
+   "o": [
+    "Lukisan buatan tangan",
+    "Keranjang camilan",
+    "Surat dengan lirik lagu",
+    "Catatan sederhana yang tulus"
+   ]
+  },
+  "q39": {
+   "q": "Senyummu yang seperti apa?",
+   "o": [
+    "Yang membuat mata menyipit",
+    "Senyum cerah yang menular",
+    "Yang tipis tapi sangat berarti",
+    "Senyum orang yang baru menemukan foto sempurna"
+   ]
+  },
+  "q40": {
+   "q": "Seperti apa rutinitas olahraga idealmu?",
+   "o": [
+    "Bersepeda, lari, dan latihan bareng teman",
+    "Latihan dance yang seru",
+    "Tenis dan permainan bola",
+    "Beberapa tembakan basket"
+   ]
+  },
+  "q41": {
+   "q": "Saat melamun, kamu memikirkan...",
+   "o": [
+    "Buku harian yang menjadi album",
+    "Video musik di teras dengan skyline kota",
+    "Perahu, tuna raksasa, dan sebuah lagu",
+    "Pertunjukan untuk mereka yang sudah menungguku"
+   ]
+  },
+  "q42": {
+   "q": "Kalimat mana yang cocok denganmu?",
+   "o": [
+    "\"I'm your hope, you're my hope!\"",
+    "\"Purple means to love and trust for a long time.\"",
+    "\"Speak yourself.\"",
+    "\"It makes me laugh when I make others laugh.\""
+   ]
+  }
+ },
+ "reasons": {
+  "rm": {
+   "art": "Kalian sama-sama cinta seni: dia mengunjungi museum dan galeri di mana pun dia berada dan jadi kolektor setelah ke Art Institute of Chicago.",
+   "nature": "Kalian sama-sama menemukan ketenangan di alam: dia mendapat kedamaian saat menjelajah taman, dan para fans bahkan menciptakan kata kerja \"Namjooning\".",
+   "books": "Kalian sama-sama belajar dengan caranya sendiri: dia belajar bahasa Inggris dari menonton Friends (favoritnya Chandler).",
+   "music": "Kalian sama-sama merasakan musik seperti buku harian: dia menyebut album Indigo \"file terakhir di usia 20-anku\".",
+   "create": "Kalian sama-sama memberi hadiah dari hati: dia merilis \"Bicycle\" gratis untuk ARMY di FESTA 2021.",
+   "sport": "Kalian sama-sama suka bersepeda: dia tidak menyetir tapi suka sekali naik sepeda, bahkan bersepeda di Selandia Baru bersama para member.",
+   "humor": "Kalian sama-sama menertawakan kecerobohan sendiri: dia dijuluki \"God of Destruction\" karena bencana-bencananya yang kocak.",
+   "kind": "Kalian sama-sama percaya pada mencintai diri sendiri dan bersuara: di PBB, dia meminta semua orang untuk \"speak yourself\".",
+   "travel": "Kalian sama-sama siap berpetualang: dia bersepeda bareng j-hope dan Jimin di Queenstown, Selandia Baru.",
+   "friends": "Kalian sama-sama berbagi apa yang dimiliki: di In the SOOP 2, dia berbagi sisa makanan dengan Jin."
+  },
+  "jin": {
+   "cook": "Kalian sama-sama suka memasak untuk orang lain: dia membuat \"Eat Jin\" dan memasak pasta kerang, kimchi-jeon, dan lainnya di In the SOOP.",
+   "fish": "Kalian sama-sama tahu cara menunggu ikan: dia memancing di In the SOOP dan bahkan membuat \"Super Tuna\" sebagai alasan untuk pergi memancing.",
+   "humor": "Kalian sama-sama suka dad joke: dia terkenal dengan itu dan bilang dia ikut tertawa saat membuat orang lain tertawa.",
+   "game": "Kalian sama-sama gamer sejati: dia sudah bertahun-tahun main MapleStory dan total-totalan di Mario Kart.",
+   "sport": "Kalian sama-sama suka olahraga raket: dia mulai bermain tenis karena Run BTS! dan memenangkan kedua pertandingan di ep. 131.",
+   "pet": "Kalian sama-sama suka hewan mungil: sugar glider-nya dinamai seperti fish cake, Odeng dan Eomuk.",
+   "kind": "Kalian sama-sama memberi kasih sayang yang nyata: sehari setelah selesai wamil dia memeluk sekitar 1.000 ARMY.",
+   "art": "Kalian sama-sama punya mata untuk karakter: dia mendesain RJ, alpaka yang gampang kedinginan, dan menciptakan wootteo.",
+   "dream": "Kalian sama-sama bermimpi besar: dia ingin jadi aktor, kuliah Film, dan di-scout di jalan saat menuju kampus.",
+   "friends": "Kalian sama-sama merawat orang tersayang: dia membuatkan sarapan untuk RM dan V di Run BTS! 45."
+  },
+  "suga": {
+   "music": "Kalian sama-sama hidup untuk musik: dia rapper, penulis lagu, dan produser dengan 160+ kredit.",
+   "create": "Kalian sama-sama berkarya dari nol: dia merilis mixtape Agust D dan D-2 serta album D-DAY.",
+   "fish": "Kalian sama-sama rileks dengan memancing: pada 2019 dia memakai liburannya untuk memancing bareng Jin.",
+   "cook": "Kalian sama-sama jago di dapur: dia dan Jung Kook memamerkan kemampuan memasak di In the SOOP.",
+   "pet": "Kalian sama-sama tim anjing: dia punya pudel Holly, yang pernah berpose jadi syal di sebuah video.",
+   "kind": "Kalian sama-sama berbuat baik diam-diam: setiap 9 Maret dia berdonasi di hari ulang tahunnya dan mendirikan Min Yoongi Center.",
+   "friends": "Kalian sama-sama menghargai obrolan jujur: di talk show Suchwita miliknya, dia menjamu tamu untuk percakapan yang sungguhan.",
+   "sport": "Kalian sama-sama berjiwa lapangan: nama SUGA berasal dari lelucon \"shooting guard\", posisi dalam bola basket.",
+   "humor": "Kalian sama-sama punya humor yang kalem: dia bercanda bahwa anjingnya Holly adalah syal.",
+   "dream": "Kalian sama-sama belajar hal baru tanpa takut: dia mulai belajar gitar dan bermain untuk fans di VLIVE yang mencapai 1 juta penonton."
+  },
+  "j-hope": {
+   "dance": "Kalian sama-sama hidup untuk dance: dia berasal dari grup jalanan Neuron dan memenangkan kontes dance nasional pada 2008.",
+   "brave": "Kalian sama-sama menghadapi rasa takut: meski takut ketinggian, dia lompat bungee dari menara setinggi 63 m di Run BTS!.",
+   "music": "Kalian sama-sama bermimpi tampil di panggung besar: dia orang Korea Selatan pertama yang jadi headliner panggung utama Lollapalooza Chicago.",
+   "pet": "Kalian sama-sama suka anjing: shih tzu keluarganya, Mickey, jadi yang pertama ditelepon setelah nominasi Grammy.",
+   "friends": "Kalian sama-sama suka petualangan bareng teman: dia menyusun Lego dan hiking bareng RM di In the SOOP.",
+   "kind": "Kalian sama-sama bersyukur: dia bilang ARMY adalah alasan dia bisa terus melangkah.",
+   "create": "Kalian sama-sama memberi hadiah lewat musik: dia merilis \"on the street\" untuk ARMY sebelum wamil.",
+   "nature": "Kalian sama-sama suka hiking: dia mendaki Gunung Yonghwasan bareng RM di In the SOOP.",
+   "travel": "Kalian sama-sama suka panggung di seluruh dunia: dia juga jadi headliner Lollapalooza Berlin pada 2025.",
+   "art": "Kalian sama-sama suka karakter: kuda penarinya, Mang, berasal dari \"huimang\", yang artinya harapan.",
+   "dream": "Kalian sama-sama berlatih dengan dedikasi: dia mengikuti kelas selama 6 tahun di Gwangju Music Academy."
+  },
+  "jimin": {
+   "dance": "Kalian sama-sama menari dengan perasaan: dia debut sebagai vokalis dan penari serta memenangkan Best Dance di Asian Pop Music Awards 2024.",
+   "dream": "Kalian sama-sama mengejar mimpi: dia trainee tercepat BTS, hanya 6 bulan, dan kemudian rekrutan terbaik di divisinya.",
+   "music": "Kalian sama-sama benar-benar merasakan musik: \"Like Crazy\" menjadikannya solois Korea Selatan pertama yang menduduki puncak Hot 100.",
+   "create": "Kalian sama-sama mengubah perasaan jadi musik: \"Promise\" bermula dari omelan untuk dirinya sendiri dan jadi penghibur bagi ARMY.",
+   "friends": "Kalian sama-sama menghargai persahabatan panjang: dia dan V lahir di tahun yang sama (1995) dan membuat lagu \"Friends\" bersama.",
+   "kind": "Kalian sama-sama membantu yang membutuhkan: dia berdonasi untuk pelajar kurang mampu di Busan dan untuk UNICEF.",
+   "travel": "Kalian sama-sama suka bepergian bareng teman: dia dan Jung Kook menjelajahi New York, Jeju, dan Sapporo di \"Are You Sure?!\".",
+   "game": "Kalian sama-sama main sampai larut malam: dia dan V bertahan di warnet sampai subuh di In the SOOP 2.",
+   "sport": "Kalian sama-sama suka bergerak bareng teman: dia berlatih lemparan bebas di bawah hujan bersama Jung Kook dan V.",
+   "cook": "Kalian sama-sama suka membantu di dapur: dia membantu Suga membuat dak-galbi di In the SOOP.",
+   "art": "Kalian sama-sama punya sisi imut: dia menciptakan Chimmy, anak anjing berhoodie kuning yang memainkan harmonika."
+  },
+  "v": {
+   "photo": "Kalian sama-sama melihat keindahan dalam foto: dia menandatangani karyanya sebagai \"Vante\" dan memotret sampul seperti \"Scenery\" dan \"Winter Bear\".",
+   "art": "Kalian sama-sama cinta seni: dia mengunjungi galeri di Queenstown dan melukis di In the SOOP.",
+   "music": "Kalian sama-sama punya telinga jazz: dia tumbuh dengan mendengarkan jazz, belajar trompet, dan sejak dini mulai les saksofon.",
+   "create": "Kalian sama-sama berkarya dengan jiwa: dia menulis \"Scenery\" dan menyutradarai video \"Winter Bear\".",
+   "kind": "Kalian sama-sama merasakan dalam warna ungu: dia menciptakan \"borahae\" (I purple you) di Muster 2016, ungu adalah warna terakhir pelangi.",
+   "pet": "Kalian sama-sama menyimpan hewan peliharaan di hati: dia selalu mengenang Yeontan dengan sayang, \"bahkan di bintang-bintang\".",
+   "sport": "Kalian sama-sama senang berolahraga: dia juara tenis meja di Run BTS! 140 dan bermain tenis di In the SOOP.",
+   "cook": "Kalian sama-sama menunjukkan cinta lewat makanan: dia membuatkan hotteok untuk Jimin di In the SOOP 2.",
+   "friends": "Kalian sama-sama sahabat sejati: dia bilang Jimin adalah orang yang tidak bisa dia tinggalkan.",
+   "brave": "Kalian sama-sama berani: dia tampil solo busking di jalanan Malta di Bon Voyage 3.",
+   "dream": "Kalian sama-sama bermimpi di banyak panggung: dia \"member rahasia\" sebelum debut dan berakting di Hwarang.",
+   "nature": "Kalian sama-sama suka danau saat matahari terbenam: dia mendayung kano sendirian di In the SOOP."
+  },
+  "jung-kook": {
+   "dance": "Kalian sama-sama menari karena cinta: dia pergi berlatih di Los Angeles, di Movement Lifestyle, pada 2012.",
+   "music": "Kalian sama-sama bernyanyi lantang: \"Seven\" debut di No. 1 Hot 100 dan Global 200.",
+   "dream": "Kalian sama-sama mengejar mimpi: dia ikut audisi Superstar K3 dan memilih Big Hit setelah melihat RM.",
+   "create": "Kalian sama-sama mengerjakannya sendiri: \"Still With You\" diproduseri sendiri dan dirilis gratis di SoundCloud.",
+   "cook": "Kalian sama-sama mencoba peruntungan di dapur: dia dan Suga memamerkan kemampuan memasak di In the SOOP.",
+   "travel": "Kalian sama-sama suka bepergian bareng teman: dia bepergian dengan Jimin ke New York, Jeju, dan Sapporo.",
+   "friends": "Kalian sama-sama partner dari Busan: dia dan Jimin adalah \"Busanz\", masuk wamil dan selesai bersama.",
+   "sport": "Kalian sama-sama siap bertanding: dia main tenis dengan V dan berlatih lemparan bebas di bawah hujan.",
+   "brave": "Kalian sama-sama bersinar di panggung besar: dia artis Korea pertama yang menyanyikan lagu resmi Piala Dunia.",
+   "art": "Kalian sama-sama suka melukis: dia melukis bareng RM di In the SOOP."
+  }
+ },
+ "tagline": {
+  "rm": "Penuh pertimbangan, penasaran, dan jatuh cinta pada seni, alam, dan ide.",
+  "jin": "Penyayang, jahil, dan penuh humor (dan ide-ide dapur).",
+  "suga": "Tulus, kreatif, dengan hati tenang yang berbuat baik.",
+  "j-hope": "Energi matahari: dance, keberanian, dan harapan untuk semua.",
+  "jimin": "Manis, berdedikasi, dan perhatian: menari sepenuh hati dan menjaga orang-orang tersayang.",
+  "v": "Artistik, pemimpi, dengan mata seorang fotografer; ungu di hati.",
+  "jung-kook": "Berbakat dan gigih: bernyanyi, menari, dan mengejar semua yang diinginkan."
+ }
+}

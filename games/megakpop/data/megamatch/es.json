@@ -1,0 +1,513 @@
+{
+ "ui": {
+  "title": "MegaMatch",
+  "sub": "¿Con qué integrante te pareces más?",
+  "intro": "Responde 8 preguntas rápidas y descubre tu compatibilidad con cada uno de los 7 integrantes.",
+  "disclaimer": "Pura diversión, no ciencia: los resultados son un juego de fans inspirado en datos curiosos públicos sobre los integrantes. Ficción y entretenimiento.",
+  "start": "Empezar",
+  "question": "Pregunta {n}/{total}",
+  "seed_label": "Código de partida: {seed}",
+  "challenge_banner": "¡{from} te retó! Responderás las mismas 8 preguntas.",
+  "challenge_banner_anon": "¡Recibiste un reto! Las mismas 8 preguntas, sin trampas.",
+  "result_title": "¡{nick} es {pct}% compatible con {name}!",
+  "result_sub": "Esta ARMY encaja con {name} más que con nadie.",
+  "ranking": "Compatibilidad con los 7",
+  "why": "Por qué encajan",
+  "fun_label": "diversión, no ciencia",
+  "compare_btn": "Comparar con una amiga",
+  "compare_copied": "¡Enlace copiado! Mándaselo a una amiga para que haga el mismo test.",
+  "compare_title": "Tú y {friend}",
+  "compare_same": "¡Las dos encajan más con {name}!",
+  "compare_diff": "Tú encajas más con {a} y ella encaja más con {b}.",
+  "compare_pct": "Compatibilidad entre ustedes: {pct}%",
+  "friend_default": "tu amiga",
+  "again": "Jugar de nuevo",
+  "share": "Compartir",
+  "to_hub": "Volver al Hub",
+  "best_label": "Mejor compatibilidad: {pct}%",
+  "share_title": "MegaMatch: {nick} es {pct}% {name}",
+  "share_line": "¡Haz el test y descubre con qué integrante encajas!",
+  "stars": "+{n} ⭐ por jugar",
+  "loading": "Cargando preguntas...",
+  "error": "No se pudo cargar el juego. Inténtalo de nuevo."
+ },
+ "q": {
+  "q01": {
+   "q": "Fin de semana perfecto: ¿qué haces?",
+   "o": [
+    "Paseo por un museo o galería y vuelvo llena de ideas",
+    "Cocino un banquete y llamo a todos",
+    "Bailo hasta que las piernas me pidan piedad",
+    "Me quedo en casa componiendo una canción nueva"
+   ]
+  },
+  "q02": {
+   "q": "¿Qué plato amas más?",
+   "o": [
+    "Una pasta elegante, como con almejas o aglio e olio",
+    "Pollo súper picante",
+    "Un hotteok calentito, dulce y crujiente",
+    "Una hamburguesa enorme con amigos"
+   ]
+  },
+  "q03": {
+   "q": "¿Qué mascota va contigo?",
+   "o": [
+    "Un caniche mimoso",
+    "Un pomerania súper peludo",
+    "Un shih tzu que es de la familia",
+    "Petauros del azúcar con nombres de snacks"
+   ]
+  },
+  "q04": {
+   "q": "Día soñado al aire libre:",
+   "o": [
+    "Pescar en un bote, dejando pasar el tiempo",
+    "Caminar por un parque o hacer una ruta de senderismo",
+    "Remar en canoa por un lago",
+    "Pedalear por un paisaje totalmente nuevo"
+   ]
+  },
+  "q05": {
+   "q": "Si fueras artista, crearías...",
+   "o": [
+    "Fotos analógicas y un seudónimo misterioso",
+    "Pinturas hechas con calma y sin prisa",
+    "Un personaje de dibujos tierno",
+    "Letras y ritmos sinceros"
+   ]
+  },
+  "q06": {
+   "q": "¿Cómo es tu sentido del humor?",
+   "o": [
+    "Un chiste malísimo de papá, con cara seria",
+    "Un desastre gracioso: me tropiezo y me río de mí misma",
+    "Una payasada con la mascota de bufanda",
+    "Grito de miedo y enseguida estallo de risa"
+   ]
+  },
+  "q07": {
+   "q": "Noche con amigos:",
+   "o": [
+    "Videojuegos hasta la madrugada",
+    "Armar Lego o un barquito de control remoto",
+    "Baloncesto y tiros libres, incluso bajo la lluvia",
+    "Karaoke hasta quedarme sin voz"
+   ]
+  },
+  "q08": {
+   "q": "¿Cuál es tu gran sueño?",
+   "o": [
+    "Estar en el escenario principal de un festival gigante",
+    "Ser actriz y vivir otras historias",
+    "Entrenar tanto que nadie crea el resultado",
+    "Ayudar de verdad a quien lo necesita"
+   ]
+  },
+  "q09": {
+   "q": "En un viaje preferirías...",
+   "o": [
+    "Visitar una galería de arte",
+    "Actuar en la calle para los que pasan",
+    "Pedalear sin prisa",
+    "Probar comida local e ir a pescar"
+   ]
+  },
+  "q10": {
+   "q": "Cuando llegan los nervios, tú...",
+   "o": [
+    "Lo enfrento y me lanzo aunque tenga miedo (¡bungee!)",
+    "Me preparo hasta que funcione",
+    "Hablo con sinceridad con alguien de confianza",
+    "Suelto un chiste para aligerar el ambiente"
+   ]
+  },
+  "q11": {
+   "q": "¿Qué suena en tu playlist?",
+   "o": [
+    "Jazz suave",
+    "Hip-hop con actitud",
+    "Pop y baladas para cantar a todo pulmón",
+    "Beats callejeros para bailar"
+   ]
+  },
+  "q12": {
+   "q": "¿Qué instrumento tocarías?",
+   "o": [
+    "Saxofón o trompeta",
+    "Guitarra acústica",
+    "Teclado",
+    "Ninguno: mi voz y mi cuerpo"
+   ]
+  },
+  "q13": {
+   "q": "¿Qué deporte te emociona?",
+   "o": [
+    "Tenis",
+    "Tenis de mesa",
+    "Baloncesto",
+    "Ciclismo"
+   ]
+  },
+  "q14": {
+   "q": "¿Qué regalo le darías a ARMY?",
+   "o": [
+    "Una canción hecha en casa, publicada gratis",
+    "Una donación en nombre de mi cumpleaños",
+    "Abrazos para cientos de fans",
+    "Una canción sorpresa antes de una pausa"
+   ]
+  },
+  "q15": {
+   "q": "Detrás del escenario antes de un show, tú...",
+   "o": [
+    "Ensayo la coreografía una vez más",
+    "Repaso la letra y el ritmo",
+    "Hago reír a todos para relajar",
+    "Saco fotos del backstage"
+   ]
+  },
+  "q16": {
+   "q": "En la van, rumbo a la próxima parada:",
+   "o": [
+    "Planeo dónde vamos a comer",
+    "Miro por la ventana y anoto ideas",
+    "Fotografío el paisaje y tarareo",
+    "Armo un karaoke animado"
+   ]
+  },
+  "q17": {
+   "q": "¿Cómo aprendes algo nuevo?",
+   "o": [
+    "Maratón de una serie subtitulada hasta entenderla",
+    "Con las manos en la masa, equivocándome hasta que me sale",
+    "Mirando a alguien que admiro y aprendiendo de esa persona",
+    "Estudiando a fondo hasta volverme experta"
+   ]
+  },
+  "q18": {
+   "q": "¿Qué color va con tu corazón?",
+   "o": [
+    "Morado, el último color del arcoíris",
+    "Rosa, lleno de ternura",
+    "Amarillo, lleno de esperanza",
+    "Azul índigo, profundo y tranquilo"
+   ]
+  },
+  "q19": {
+   "q": "En un programa de variedades, eres...",
+   "o": [
+    "La que gana y da órdenes",
+    "La MVP de los retos de 30 segundos",
+    "La que pierde el pasaporte y se ríe",
+    "La campeona de tenis de mesa"
+   ]
+  },
+  "q20": {
+   "q": "Tu forma de dar las gracias:",
+   "o": [
+    "Decir que los fans son la razón para seguir adelante",
+    "Agradecer a todos los que esperaron con paciencia",
+    "Un mensaje para que todos se amen y se expresen",
+    "Una idea duradera: amar y confiar por mucho tiempo"
+   ]
+  },
+  "q21": {
+   "q": "¿Qué \"pausa\" te recarga las pilas?",
+   "o": [
+    "Un parque, sin prisa",
+    "Pescar con una amiga",
+    "Bailar sola",
+    "Una exposición y un café"
+   ]
+  },
+  "q22": {
+   "q": "Escena de reality: estás en un lago de montaña.",
+   "o": [
+    "Lo primero, me voy a pescar",
+    "Tomo una canoa y me voy sola",
+    "Traigo pinturas y pinto en la terraza",
+    "Cocino para todos con una amiga"
+   ]
+  },
+  "q23": {
+   "q": "¿Cómo harías una fiesta de cumpleaños?",
+   "o": [
+    "Cocino para todos",
+    "Lo aprovecho para hacer algo bueno",
+    "Cantamos y armamos un pequeño show",
+    "Una pista de baile abierta"
+   ]
+  },
+  "q24": {
+   "q": "¿Qué talento te encantaría tener?",
+   "o": [
+    "Cantar y bailar al mismo tiempo",
+    "Componer y producir todo yo misma",
+    "Sacar fotos y dirigir un videoclip",
+    "Hacer reír a todos en segundos"
+   ]
+  },
+  "q25": {
+   "q": "Tu compañero ideal para el día del concierto:",
+   "o": [
+    "Una estrellita en el cielo que recuerda a alguien querido",
+    "Un perrito al cuello como bufanda",
+    "Una mascota con nombre de snack",
+    "Un perrito lleno de energía"
+   ]
+  },
+  "q26": {
+   "q": "En el escenario, ¿qué te emociona más?",
+   "o": [
+    "La adrenalina de abrir un show enorme",
+    "Bailar como si fuera la última vez",
+    "La letra que escribí, cantada por todos",
+    "Meterme en el personaje de la escena"
+   ]
+  },
+  "q27": {
+   "q": "Tu estilo para aprender música:",
+   "o": [
+    "Empiezo con la guitarra y la muestro en vivo",
+    "Una clase online de trompeta o saxofón",
+    "Toco el teclado nada más despertar",
+    "Entreno la voz y el ritmo todos los días"
+   ]
+  },
+  "q28": {
+   "q": "¿Cuál es tu ciudad ideal?",
+   "o": [
+    "Una ciudad junto al mar con gente amable (como Busan)",
+    "Una ciudad de arte y baile callejero",
+    "Una gran ciudad famosa por su buena comida",
+    "Un barrio con parques y galerías"
+   ]
+  },
+  "q29": {
+   "q": "Tienes 10 minutos libres. ¿Qué haces?",
+   "o": [
+    "Una partida rápida de videojuego",
+    "Miro un cuadro o leo un poquito",
+    "Le escribo a una amiga",
+    "Hago un poco de música o edito un video"
+   ]
+  },
+  "q30": {
+   "q": "¿Cómo es tu relación con el inglés?",
+   "o": [
+    "Lo aprendí con series y películas",
+    "Pesco algunas palabras y me arriesgo, riéndome de los errores",
+    "Lo aprendo con letras de canciones",
+    "Practico a fondo cuando hace falta"
+   ]
+  },
+  "q31": {
+   "q": "En el mundo ARMY, te ves como...",
+   "o": [
+    "La que reparte esperanza",
+    "La que reparte morado (¡borahae!)",
+    "La que manda besos al aire y abrazos",
+    "La que impulsa a quererse y a expresarse"
+   ]
+  },
+  "q32": {
+   "q": "¿Qué reto aceptas?",
+   "o": [
+    "¡Las alturas! ¡Un salto de bungee!",
+    "Un torneo de tenis o de minijuegos",
+    "Un duelo de baloncesto o tenis de mesa",
+    "Un maratón de escalada con amigos"
+   ]
+  },
+  "q33": {
+   "q": "¿Qué exposición visitas primero?",
+   "o": [
+    "Arte coreano moderno",
+    "Fotografía clásica",
+    "Dibujos y personajes",
+    "Instrumentos y estudios de grabación"
+   ]
+  },
+  "q34": {
+   "q": "¿Cómo manejas un error?",
+   "o": [
+    "Pienso \"la yo de ayer sigue siendo yo\" y sigo adelante",
+    "Lo convierto en motivo para entrenar más",
+    "Me río, aprendo y agradezco a quien me ayudó",
+    "Escribo una canción sobre eso"
+   ]
+  },
+  "q35": {
+   "q": "Te dieron un día libre entre semana. ¿A dónde vas?",
+   "o": [
+    "Al mar, en bote",
+    "A un viaje corto con alguien querido",
+    "A una caminata por la montaña",
+    "A un museo o a un café con encanto"
+   ]
+  },
+  "q36": {
+   "q": "Tu estilo en el escenario:",
+   "o": [
+    "Encanto y un guiño",
+    "Baile limpio y emotivo",
+    "Rap potente, mirada firme",
+    "Voz en vivo que te pone la piel de gallina"
+   ]
+  },
+  "q37": {
+   "q": "¿Qué apodo te define?",
+   "o": [
+    "Golden: buena en todo",
+    "Diosa de la Destrucción (torpe pero querida)",
+    "Worldwide Handsome",
+    "Sunshine, la que ilumina todo"
+   ]
+  },
+  "q38": {
+   "q": "¿Qué regalo de fan te haría más feliz?",
+   "o": [
+    "Una pintura hecha a mano",
+    "Una canasta de golosinas",
+    "Una carta con letras de canciones",
+    "Una nota sencilla y sincera"
+   ]
+  },
+  "q39": {
+   "q": "¿Cómo es tu sonrisa?",
+   "o": [
+    "La que cierra los ojos",
+    "La sonrisa soleada y contagiosa",
+    "La sutil, que vale mucho",
+    "La de quien acaba de encontrar la foto perfecta"
+   ]
+  },
+  "q40": {
+   "q": "¿Cuál es tu rutina de ejercicio ideal?",
+   "o": [
+    "Pedalear, correr y entrenar con una amiga",
+    "Un ensayo de baile bien animado",
+    "Tenis y juegos de pelota",
+    "Unos cuantos tiros de baloncesto"
+   ]
+  },
+  "q41": {
+   "q": "Cuando sueñas despierta, piensas en...",
+   "o": [
+    "Un diario convertido en álbum",
+    "Un videoclip con terraza y skyline de la ciudad",
+    "Un bote, un atún gigante y una canción",
+    "Un show para quienes me esperaron"
+   ]
+  },
+  "q42": {
+   "q": "¿Qué frase va contigo?",
+   "o": [
+    "\"I'm your hope, you're my hope!\"",
+    "\"Purple means to love and trust for a long time.\"",
+    "\"Speak yourself.\"",
+    "\"It makes me laugh when I make others laugh.\""
+   ]
+  }
+ },
+ "reasons": {
+  "rm": {
+   "art": "Las dos aman el arte: él visita museos y galerías dondequiera que esté y se volvió coleccionista tras el Art Institute of Chicago.",
+   "nature": "Las dos encuentran calma en la naturaleza: él halla paz explorando parques, y los fans hasta inventaron el verbo \"Namjooning\".",
+   "books": "Las dos aprenden a su manera: él aprendió inglés viendo Friends (su favorito es Chandler).",
+   "music": "Las dos sienten la música como un diario: él llamó al álbum Indigo \"el último archivo de mis 20\".",
+   "create": "Las dos regalan desde el corazón: él lanzó \"Bicycle\" gratis para ARMY en FESTA 2021.",
+   "sport": "Las dos disfrutan del ciclismo: él no conduce pero ama andar en bici, y hasta pedaleó en Nueva Zelanda con los chicos.",
+   "humor": "Las dos se ríen de sus propios tropiezos: él ganó el apodo \"God of Destruction\" por sus desastres graciosísimos.",
+   "kind": "Las dos creen en quererse y en expresarse: en la ONU, pidió a todos que \"speak yourself\".",
+   "travel": "Las dos están listas para la aventura: él pedaleó con j-hope y Jimin en Queenstown, Nueva Zelanda.",
+   "friends": "Las dos comparten lo que tienen: en In the SOOP 2, compartió las sobras con Jin."
+  },
+  "jin": {
+   "cook": "Las dos aman cocinar para los demás: él creó \"Eat Jin\" y cocinó pasta con almejas, kimchi-jeon y más en In the SOOP.",
+   "fish": "Las dos saben esperar al pez: él pesca en In the SOOP e incluso inventó \"Super Tuna\" como excusa para ir a pescar.",
+   "humor": "Las dos aman un chiste de papá: él es famoso por ellos y dice que le da risa cuando hace reír a los demás.",
+   "game": "Las dos son gamers de corazón: él juega MapleStory desde hace años y lo da todo en Mario Kart.",
+   "sport": "Las dos disfrutan de un deporte de raqueta: él empezó con el tenis por Run BTS! y ganó los dos partidos del ep. 131.",
+   "pet": "Las dos aman a los animalitos: sus petauros del azúcar se llaman como pasteles de pescado, Odeng y Eomuk.",
+   "kind": "Las dos dan cariño de verdad: el día después de su baja abrazó a unas 1.000 ARMYs.",
+   "art": "Las dos tienen ojo para los personajes: él diseñó a RJ, la alpaca que siente frío enseguida, y creó a wootteo.",
+   "dream": "Las dos sueñan en grande: él quería ser actor, estudió Cine y lo descubrieron en la calle camino a la universidad.",
+   "friends": "Las dos cuidan de sus seres queridos: él preparó el desayuno para RM y V en Run BTS! 45."
+  },
+  "suga": {
+   "music": "Las dos viven para la música: él es rapero, compositor y productor con más de 160 créditos.",
+   "create": "Las dos crean desde cero: él lanzó los mixtapes Agust D y D-2 y el álbum D-DAY.",
+   "fish": "Las dos se relajan pescando: en 2019 aprovechó sus vacaciones para ir a pescar con Jin.",
+   "cook": "Las dos se defienden en la cocina: él y Jung Kook lucieron sus dotes culinarias en In the SOOP.",
+   "pet": "Las dos son del equipo perrito: él tiene a la caniche Holly, que una vez posó de bufanda en un video.",
+   "kind": "Las dos hacen el bien en silencio: cada 9 de marzo dona en su cumpleaños y creó el Min Yoongi Center.",
+   "friends": "Las dos valoran las charlas sinceras: en su talk show Suchwita recibe invitados para conversaciones de verdad.",
+   "sport": "Las dos tienen alma de cancha: el nombre SUGA viene de la broma sobre \"shooting guard\", una posición del baloncesto.",
+   "humor": "Las dos tienen un humor discreto: él bromeó diciendo que su perra Holly era una bufanda.",
+   "dream": "Las dos aprenden cosas nuevas sin miedo: él empezó a aprender guitarra y tocó para los fans en un VLIVE que llegó a 1 millón de espectadores."
+  },
+  "j-hope": {
+   "dance": "Las dos viven para el baile: él viene del grupo callejero Neuron y ganó un concurso nacional de baile en 2008.",
+   "brave": "Las dos enfrentan el miedo: con terror a las alturas, se lanzó en bungee desde una torre de 63 m en Run BTS!.",
+   "music": "Las dos sueñan con el gran escenario: fue el primer surcoreano en encabezar el escenario principal de Lollapalooza Chicago.",
+   "pet": "Las dos aman a los perros: la shih tzu Mickey de su familia fue la primera en recibir su llamada tras la nominación al Grammy.",
+   "friends": "Las dos disfrutan de aventuras con amigos: armó Lego y caminó por la montaña con RM en In the SOOP.",
+   "kind": "Las dos son agradecidas: dijo que ARMY es la razón por la que puede seguir adelante.",
+   "create": "Las dos regalan a través de la música: lanzó \"on the street\" para ARMY antes de alistarse.",
+   "nature": "Las dos disfrutan de una caminata: subió el monte Yonghwasan con RM en In the SOOP.",
+   "travel": "Las dos aman los escenarios del mundo: también encabezó Lollapalooza Berlín en 2025.",
+   "art": "Las dos aman los personajes: su caballo bailarín Mang viene de \"huimang\", que significa esperanza.",
+   "dream": "Las dos se entrenan con dedicación: tomó 6 años de clases en la Gwangju Music Academy."
+  },
+  "jimin": {
+   "dance": "Las dos bailan con sentimiento: debutó como vocalista y bailarín y ganó Best Dance en los Asian Pop Music Awards 2024.",
+   "dream": "Las dos persiguen el sueño: fue el trainee más rápido de BTS, en solo 6 meses, y después el mejor recluta de su división.",
+   "music": "Las dos sienten la música de verdad: \"Like Crazy\" lo convirtió en el primer solista surcoreano en llegar al #1 del Hot 100.",
+   "create": "Las dos convierten los sentimientos en música: \"Promise\" empezó como un regaño a sí mismo y se volvió consuelo para ARMY.",
+   "friends": "Las dos valoran las amistades largas: él y V nacieron el mismo año (1995) e hicieron juntos la canción \"Friends\".",
+   "kind": "Las dos ayudan a quien lo necesita: él ha donado a estudiantes de bajos recursos en Busan y a UNICEF.",
+   "travel": "Las dos aman viajar con una amiga: él y Jung Kook exploran Nueva York, Jeju y Sapporo en \"Are You Sure?!\".",
+   "game": "Las dos juegan hasta tarde: él y V se quedaron en el cibercafé hasta la madrugada en In the SOOP 2.",
+   "sport": "Las dos disfrutan moverse con amigos: practicó tiros libres bajo la lluvia con Jung Kook y V.",
+   "cook": "Las dos echan una mano en la cocina: ayudó a Suga a hacer dak-galbi en In the SOOP.",
+   "art": "Las dos tienen un lado tierno: creó a Chimmy, un cachorro con sudadera amarilla que toca la armónica."
+  },
+  "v": {
+   "photo": "Las dos ven la belleza en las fotos: firma como \"Vante\" y tomó portadas como \"Scenery\" y \"Winter Bear\".",
+   "art": "Las dos aman el arte: visitó una galería en Queenstown y pintó en In the SOOP.",
+   "music": "Las dos tienen oído para el jazz: creció escuchando jazz, aprendió trompeta y empezó pronto con clases de saxofón.",
+   "create": "Las dos crean con el alma: escribió \"Scenery\" y dirigió el video de \"Winter Bear\".",
+   "kind": "Las dos sienten en morado: él inventó \"borahae\" (te morado) en el Muster 2016, siendo el morado el último color del arcoíris.",
+   "pet": "Las dos llevan una mascota en el corazón: siempre recuerda con cariño a Yeontan, \"incluso en las estrellas\".",
+   "sport": "Las dos se divierten con el deporte: fue campeón de tenis de mesa en Run BTS! 140 y jugó tenis en In the SOOP.",
+   "cook": "Las dos demuestran amor con la comida: él hizo hotteok para Jimin en In the SOOP 2.",
+   "friends": "Las dos son amigas de verdad: dice que Jimin es alguien sin quien no puede vivir.",
+   "brave": "Las dos se atreven: hizo un show de busking en solitario por las calles de Malta en Bon Voyage 3.",
+   "dream": "Las dos sueñan en muchos escenarios: fue el \"miembro secreto\" antes del debut y actuó en Hwarang.",
+   "nature": "Las dos aman un lago al atardecer: remó solo en canoa en In the SOOP."
+  },
+  "jung-kook": {
+   "dance": "Las dos bailan por amor: se fue a entrenar a Los Ángeles, a Movement Lifestyle, en 2012.",
+   "music": "Las dos cantan a todo pulmón: \"Seven\" debutó en el #1 del Hot 100 y del Global 200.",
+   "dream": "Las dos van tras el sueño: hizo audición para Superstar K3 y eligió Big Hit después de ver a RM.",
+   "create": "Las dos lo hacen por sí mismas: \"Still With You\" fue autoproducida y publicada gratis en SoundCloud.",
+   "cook": "Las dos prueban suerte en la cocina: él y Suga lucieron sus dotes culinarias en In the SOOP.",
+   "travel": "Las dos aman viajar con una amiga: viaja con Jimin por Nueva York, Jeju y Sapporo.",
+   "friends": "Las dos son compañeras de Busan: él y Jimin son los \"Busanz\", se alistaron y salieron juntos.",
+   "sport": "Las dos están listas para un partido: jugó tenis con V y practicó tiros libres bajo la lluvia.",
+   "brave": "Las dos brillan en grandes escenarios: fue el primer artista coreano en cantar un himno oficial del Mundial.",
+   "art": "Las dos disfrutan de pintar: pintó con RM en In the SOOP."
+  }
+ },
+ "tagline": {
+  "rm": "Reflexivo, curioso y enamorado del arte, la naturaleza y las ideas.",
+  "jin": "Cariñoso, juguetón y lleno de buen humor (y de ideas para la cocina).",
+  "suga": "Sincero, creativo, con un corazón tranquilo que hace el bien.",
+  "j-hope": "Energía de sol: baile, valentía y esperanza para todos.",
+  "jimin": "Dulce, dedicado y atento: baila con el corazón y cuida de sus seres queridos.",
+  "v": "Artístico, soñador, con ojo de fotógrafo; morado en el corazón.",
+  "jung-kook": "Talentoso y decidido: canta, baila y va tras todo lo que quiere."
+ }
+}

@@ -1,0 +1,529 @@
+{
+  "id": "jung-kook-ep1",
+  "titulo": "Jung Kook · Ep.1 — Câmera na mão, Golden Maknae",
+  "protagonista": "Jung Kook",
+  "era_da_historia": "ARIRANG — Arirang World Tour (2026–2027)",
+  "logline": "{apelido} vira assistente de câmera do Jung Kook, que decidiu gravar e editar um vídeo dos bastidores do show. No caminho: uma disputa de copos, um cartão de memória lotado e uma lembrança de por que ele escolheu essa família.",
+  "variaveis": {
+    "apelido": "ARMY",
+    "membro_favorito": "BTS",
+    "era_favorita": "ARIRANG",
+    "musica_favorita": "Spring Day",
+    "aniversario_dia_mes": "13/06",
+    "amizade": 0
+  },
+  "regra_finais": "Ao chegar na cena-roteador, vai para o primeiro final cujo mínimo de amizade foi atingido.",
+  "inicio": "s01",
+  "cenas": [
+    {
+      "id": "s01",
+      "cenario": "Corredor dos camarins, manhã",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "confiante"
+        }
+      ],
+      "narracao": "Primeiro dia de {apelido} na equipe da turnê, adesivo de {membro_favorito} no crachá. Hoje ela acompanha o Jung Kook, o maknae. Ele aparece com uma câmera de mão e um tripé debaixo do braço, decidido.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Hoje eu vou gravar e editar um vídeo dos bastidores. Igual eu fiz no G.C.F in Tokyo. E você vai ser minha assistente de câmera."
+        }
+      ],
+      "variaveis_usadas": [
+        "apelido",
+        "membro_favorito"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jung Kook de moletom e boné, câmera de mão erguida apontando para a câmera do quadro, pose confiante; tripé debaixo do braço; corredor com cases ao fundo; fã de costas em primeiro plano.",
+      "proximo": "s02"
+    },
+    {
+      "id": "s02",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Ele estende a câmera para ela segurar enquanto ajusta o tripé.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Pronta?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano detalhe: mãos do Jung Kook entregando uma câmera de mão para a câmera do quadro (POV da fã); ao fundo, ele feliz, sorriso de coelho.",
+      "escolhas": [
+        {
+          "texto": "Pegar a câmera e já pedir uma aula de enquadramento",
+          "vai_para": "s03a",
+          "amizade": 2,
+          "consequencia": "Ele adora ensinar e se empolga na hora."
+        },
+        {
+          "texto": "Pegar a câmera... de cabeça pra baixo",
+          "vai_para": "s03b",
+          "amizade": 1,
+          "consequencia": "Ele ri, mas fica levemente preocupado com o vídeo."
+        },
+        {
+          "texto": "Dizer que prefere ficar longe das câmeras e sumir pelo corredor",
+          "vai_para": "s03b",
+          "amizade": 0,
+          "consequencia": "Ele fica sozinho com a câmera e um tripé torto."
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Jung Kook mostra como enquadrar: um terço de chão, dois terços de pessoa, nunca cortar a cabeça. Ele leva a sério; esse é o vídeo dele.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Agora a trilha. Qual música você colocaria na abertura?"
+        },
+        {
+          "quem": "Fã",
+          "texto": "{musica_favorita}."
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Aprovada pelo editor-chefe. Sou eu, no caso."
+        }
+      ],
+      "variaveis_usadas": [
+        "musica_favorita"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jung Kook brincalhão desenhando com os dedos uma moldura no ar; grade de enquadramento de cartoon sobreposta ao corredor.",
+      "musica": {
+        "var": "musica_favorita",
+        "titulo": "Música favorita da jogadora (trilha da abertura do vídeo)",
+        "fonte": "lista oficial BTS-grupo-e-ARMY.md §11"
+      },
+      "proximo": "s04"
+    },
+    {
+      "id": "s03b",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "surpreso"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "Antes que alguém consiga gravar alguma coisa, o Jimin pula na frente da lente fazendo careta. Jung Kook tenta tirar ele do quadro e os dois brigam de brincadeira pelo tripé.",
+      "falas": [
+        {
+          "quem": "Jimin",
+          "texto": "Busanz no vídeo! Busanz no vídeo!"
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Hyung, esse é um documentário sério! Estagiária, decide: ele fica ou sai?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio cômico: Jimin brincalhão fazendo careta colado na lente; Jung Kook surpreso puxando o tripé; câmera de mão no chão gravando a cena de baixo.",
+      "escolhas": [
+        {
+          "texto": "“Fica. Busanz rende vídeo.”",
+          "vai_para": "s04",
+          "amizade": 1,
+          "consequencia": "Os dois de Busan fazem uma abertura caótica e ótima."
+        },
+        {
+          "texto": "“Sai. Documentário sério.”",
+          "vai_para": "s04",
+          "amizade": 0,
+          "consequencia": "Jimin sai fazendo drama; o JK fica sem saber se ganhou."
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "cenario": "Camarim do BTS",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "confiante"
+        }
+      ],
+      "narracao": "Para o vídeo, Jung Kook inventa um desafio: empilhar copos de plástico numa pirâmide, contra o relógio. Ele avisa que nunca perde.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Golden Maknae. Já ouviu falar?"
+        }
+      ],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: mesa de camarim com copos de plástico coloridos empilhados; Jung Kook confiante estalando os dedos, cronômetro na mão; câmera no tripé apontada para a mesa.",
+      "escolhas": [
+        {
+          "texto": "Jogar pra valer",
+          "vai_para": "s05a",
+          "amizade": 2,
+          "consequencia": "Disputa de verdade, do jeito que ele gosta."
+        },
+        {
+          "texto": "Deixar ele ganhar de propósito",
+          "vai_para": "s05b",
+          "amizade": 1,
+          "consequencia": "Ela acha que é gentileza. Ele percebe."
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cenario": "Camarim do BTS",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "surpreso"
+        },
+        {
+          "nome": "RM",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Na terceira rodada, a pirâmide dela fica pronta primeiro. Jung Kook olha para os copos, depois para ela, depois para a câmera. O RM, que foi o primeiro a chamar o JK de Golden Maknae, para na porta. Ela lembra que o próprio JK já disse numa entrevista que conquistou esse “golden”.",
+      "falas": [
+        {
+          "quem": "RM",
+          "texto": "Acho que hoje eu vou ter que repassar o apelido."
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Não! Revanche! Agora é questão de honra!"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: duas pirâmides de copos, uma completa e outra pela metade; Jung Kook surpreso com um copo na mão; RM gargalhando na porta.",
+      "proximo": "s06"
+    },
+    {
+      "id": "s05b",
+      "cenario": "Camarim do BTS",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "pensativo"
+        }
+      ],
+      "narracao": "Ele ganha. Mas fica quieto olhando para a pirâmide dela, feita pela metade de um jeito suspeito.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Você me deixou ganhar? Assim não vale. Amanhã você joga sério."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jung Kook pensativo de braços cruzados encarando uma pirâmide de copos incompleta; câmera no tripé ao fundo com a luz vermelha de gravação acesa.",
+      "proximo": "s06"
+    },
+    {
+      "id": "s06",
+      "cenario": "Coxia, duas horas antes do show",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "preocupado"
+        }
+      ],
+      "narracao": "Bip. Na tela: “Cartão de memória cheio.” E ainda falta gravar o melhor momento do dia: os sete reunidos antes de subir.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano detalhe: visor da câmera de mão com o aviso de cartão cheio piscando em vermelho; ao fundo, Jung Kook preocupado com a mão na nuca.",
+      "escolhas": [
+        {
+          "texto": "Sentar com ele e apagar só os takes repetidos, escolhendo juntos",
+          "vai_para": "s07a",
+          "amizade": 2,
+          "consequencia": "Demora um pouco, mas nada importante se perde."
+        },
+        {
+          "texto": "Oferecer o próprio celular pra gravar o resto",
+          "vai_para": "s07b",
+          "amizade": 1,
+          "consequencia": "Resolve, mas a imagem não combina com o resto."
+        },
+        {
+          "texto": "Apagar tudo de uma vez pra liberar espaço",
+          "vai_para": "s08",
+          "amizade": 0,
+          "consequencia": "Silêncio. O vídeo do dia inteiro some. Ele respira fundo e só diz: 'Versão dois, então.'"
+        }
+      ]
+    },
+    {
+      "id": "s07a",
+      "cenario": "Coxia",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "emocionado"
+        }
+      ],
+      "narracao": "Revendo os takes, aparece um trecho em que o RM ri ao fundo. Jung Kook pausa e conta que escolheu entrar na Big Hit depois de ver o RM. Que treinou dança em Los Angeles ainda adolescente. Que tudo começou com uma escolha pequena.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Às vezes eu esqueço que eu era só um garoto de Busan com uma câmera. Hoje eu tenho seis irmãos e a ARMY inteira."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jung Kook emocionado sentado num case, olhando o visor da câmera; reflexo da tela no rosto; ao fundo, silhuetas dos outros membros se aquecendo.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s07b",
+      "cenario": "Coxia",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "O que foi perdido, foi. Jung Kook respira fundo, olha para a câmera e, em vez de ficar bravo, começa a rir.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Tudo bem. Nova abertura: “Bastidores, versão dois, porque a versão um desapareceu misteriosamente.”"
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jung Kook gargalhando falando para a câmera em selfie; claquete de cartoon escrita 'Take 2' flutuando ao lado.",
+      "proximo": "s08"
+    },
+    {
+      "id": "s08",
+      "cenario": "Coxia, 10 minutos antes de subir",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        }
+      ],
+      "narracao": "Última gravação antes do palco: a frase de encerramento do vídeo. Jung Kook pede uma sugestão. O SUGA, ao lado, ouve sem se mexer.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: coxia com luzes roxas; Jung Kook tranquilo segurando a câmera virada para si; SUGA tranquilo encostado na parede ao fundo, braços cruzados.",
+      "escolhas": [
+        {
+          "texto": "Algo sobre a saudade da ARMY, no espírito da mensagem de Ano-Novo que ele escreveu",
+          "vai_para": "s09",
+          "amizade": 2,
+          "consequencia": "Ele pensa um segundo e grava com as próprias palavras. O SUGA faz um aceno de aprovação."
+        },
+        {
+          "texto": "“Até o próximo vídeo!”",
+          "vai_para": "s09",
+          "amizade": 1,
+          "consequencia": "Clássico. Ele grava, mas pede uma segunda opção pra próxima."
+        },
+        {
+          "texto": "“O COOKY é mais fofo que o CHIMMY”",
+          "vai_para": "s09",
+          "amizade": 0,
+          "consequencia": "Do fim do corredor, se ouve um 'O QUÊ?!' do Jimin."
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cenario": "Coxia durante o show",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "comemorando"
+        }
+      ],
+      "narracao": "O show começa. Ela grava da coxia, mãos firmes, enquanto o Jung Kook dança na frente de um oceano roxo.",
+      "falas": [],
+      "variaveis_usadas": [
+        "amizade"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto de costas: a fã na coxia segurando a câmera de mão; no palco, Jung Kook comemorando no meio de um passo de dança; mar de ARMY Bombs roxas.",
+      "musica": {
+        "youtube_id": "1QYBiNRu1ok",
+        "titulo": "Jung Kook, Seven (feat. Latto) Official Performance Video (BANGTANTV)",
+        "fonte": "BTS-grupo-e-ARMY.md §11 nº35"
+      },
+      "roteador": [
+        {
+          "se_amizade_minima": 7,
+          "vai_para": "f_melhor"
+        },
+        {
+          "se_amizade_minima": 5,
+          "vai_para": "f_bom"
+        },
+        {
+          "se_amizade_minima": 3,
+          "vai_para": "f_neutro"
+        },
+        {
+          "se_amizade_minima": 0,
+          "vai_para": "f_pior"
+        }
+      ]
+    },
+    {
+      "id": "f_melhor",
+      "cenario": "Sala de edição improvisada, depois do show",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "emocionado"
+        },
+        {
+          "nome": "RM",
+          "expressao": "feliz"
+        },
+        {
+          "nome": "Jin",
+          "expressao": "brincalhão"
+        },
+        {
+          "nome": "SUGA",
+          "expressao": "tranquilo"
+        },
+        {
+          "nome": "j-hope",
+          "expressao": "comemorando"
+        },
+        {
+          "nome": "Jimin",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "V",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Os sete se espremem em volta do notebook para ver o primeiro corte. No final, sobem os créditos: “Direção e edição: Jung Kook. Câmera: {apelido}, da família.” Jung Kook ainda anuncia que no dia {aniversario_dia_mes} vai ter vídeo especial de aniversário.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Agora você é equipe. Equipe de verdade."
+        },
+        {
+          "quem": "Jimin",
+          "texto": "Mas o COOKY ainda não é mais fofo que o CHIMMY."
+        }
+      ],
+      "variaveis_usadas": [
+        "aniversario_dia_mes",
+        "apelido"
+      ],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto: os sete amontoados atrás de um notebook com créditos de vídeo na tela; Jung Kook emocionado no centro apontando para o nome nos créditos; reflexo roxo da tela nos rostos.",
+      "final": {
+        "tipo": "melhor",
+        "titulo": "Créditos finais",
+        "resumo": "Ela vira da família, com o nome nos créditos do vídeo do Golden Maknae."
+      }
+    },
+    {
+      "id": "f_bom",
+      "cenario": "Corredor dos camarins",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "feliz"
+        }
+      ],
+      "narracao": "Jung Kook entrega a ela uma alça de câmera com um chaveirinho do COOKY, o coelho que ele desenhou, cujo nome vem do apelido Kookie.",
+      "falas": [
+        {
+          "quem": "Jung Kook",
+          "texto": "Assistente oficial. Amanhã: revanche dos copos."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano médio: Jung Kook feliz estendendo uma alça de câmera com chaveirinho de coelho rosa; corredor com luzes quentes.",
+      "final": {
+        "tipo": "bom",
+        "titulo": "Assistente oficial de câmera",
+        "resumo": "Ela ganha a confiança do maknae e uma revanche marcada."
+      }
+    },
+    {
+      "id": "f_neutro",
+      "cenario": "Celular da fã, no dia seguinte",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "brincalhão"
+        }
+      ],
+      "narracao": "O vídeo sai no dia seguinte. Ela assiste dez vezes. Aparece por dois segundos, de costas, segurando o tripé. Nos comentários da equipe, o JK deixou um único emoji de coelho e “assistente misteriosa”.",
+      "falas": [],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano detalhe: tela de celular com um vídeo pausado mostrando Jung Kook brincalhão fazendo careta para a câmera e, no canto, uma silhueta de costas segurando um tripé; contador '00:02' destacado.",
+      "final": {
+        "tipo": "neutro",
+        "titulo": "Dois segundos de fama",
+        "resumo": "Dia cumprido; a amizade ainda está no primeiro take."
+      }
+    },
+    {
+      "id": "f_pior",
+      "cenario": "Sala de edição improvisada, fim da noite",
+      "personagens": [
+        {
+          "nome": "Jung Kook",
+          "expressao": "gargalhando"
+        },
+        {
+          "nome": "V",
+          "expressao": "gargalhando"
+        }
+      ],
+      "narracao": "Na hora de descarregar a câmera, Jung Kook descobre um arquivo de quarenta minutos. É o tênis dela. Antes do show, ela apoiou a câmera reserva numa cadeira para amarrar o cadarço e esqueceu ela gravando, apontada para o próprio pé. V olha o arquivo e declara que é cinema.",
+      "falas": [
+        {
+          "quem": "V",
+          "texto": "Quarenta minutos de tênis. É arte contemporânea."
+        },
+        {
+          "quem": "Jung Kook",
+          "texto": "Vou lançar como extra: “O filme do tênis”."
+        }
+      ],
+      "variaveis_usadas": [],
+      "arte": "16:9 · MEGAKPOP Sticker Cartoon (traço preto grosso, contorno branco, cel shading 2 níveis) · Plano aberto cômico: notebook mostrando um vídeo de um tênis parado no chão com contador '40:00'; Jung Kook e V gargalhando, um apoiado no outro.",
+      "final": {
+        "tipo": "pior",
+        "titulo": "O filme do tênis",
+        "resumo": "Ela vira diretora sem querer do vídeo mais estranho da turnê, e eles amaram."
+      }
+    }
+  ]
+}

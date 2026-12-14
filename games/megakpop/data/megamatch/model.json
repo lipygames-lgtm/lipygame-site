@@ -1,0 +1,1801 @@
+{
+ "members": [
+  "rm",
+  "jin",
+  "suga",
+  "j-hope",
+  "jimin",
+  "v",
+  "jung-kook"
+ ],
+ "tags": [
+  "art",
+  "books",
+  "brave",
+  "cook",
+  "create",
+  "dance",
+  "dream",
+  "fish",
+  "friends",
+  "game",
+  "humor",
+  "kind",
+  "music",
+  "nature",
+  "pet",
+  "photo",
+  "sport",
+  "travel"
+ ],
+ "questions": [
+  {
+   "id": "q01",
+   "o": [
+    {
+     "w": {
+      "rm": 3,
+      "v": 2
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "cook",
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jimin": 2,
+      "jung-kook": 1
+     },
+     "t": [
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "create",
+      "music"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "o": [
+    {
+     "w": {
+      "jin": 2,
+      "rm": 2
+     },
+     "t": [
+      "cook"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jimin": 1
+     },
+     "t": [
+      "cook"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jimin": 2
+     },
+     "t": [
+      "cook"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 2,
+      "v": 1,
+      "jung-kook": 1
+     },
+     "t": [
+      "cook",
+      "friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "o": [
+    {
+     "w": {
+      "suga": 3,
+      "jimin": 1
+     },
+     "t": [
+      "pet"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "pet"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "rm": 1
+     },
+     "t": [
+      "pet"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3
+     },
+     "t": [
+      "pet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "suga": 3
+     },
+     "t": [
+      "fish",
+      "nature"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "j-hope": 2
+     },
+     "t": [
+      "nature"
+     ]
+    },
+    {
+     "w": {
+      "v": 2,
+      "jimin": 2,
+      "jung-kook": 2
+     },
+     "t": [
+      "nature"
+     ]
+    },
+    {
+     "w": {
+      "rm": 2,
+      "jimin": 2,
+      "j-hope": 2
+     },
+     "t": [
+      "sport",
+      "travel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "o": [
+    {
+     "w": {
+      "v": 3,
+      "rm": 1
+     },
+     "t": [
+      "photo",
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "rm": 2,
+      "v": 2,
+      "jung-kook": 1
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "jin": 2,
+      "jimin": 2,
+      "j-hope": 2,
+      "jung-kook": 1
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "rm": 2
+     },
+     "t": [
+      "music",
+      "create"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "o": [
+    {
+     "w": {
+      "jin": 3
+     },
+     "t": [
+      "humor"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "jimin": 1
+     },
+     "t": [
+      "humor"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "v": 1
+     },
+     "t": [
+      "humor",
+      "pet"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "humor",
+      "brave"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "v": 2,
+      "jimin": 2
+     },
+     "t": [
+      "game",
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "v": 2,
+      "j-hope": 2
+     },
+     "t": [
+      "create",
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "suga": 2,
+      "v": 2,
+      "jimin": 2,
+      "jung-kook": 2
+     },
+     "t": [
+      "sport",
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 2,
+      "jimin": 2,
+      "rm": 2,
+      "v": 2
+     },
+     "t": [
+      "music",
+      "friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dream",
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "v": 3
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jimin": 2,
+      "jin": 1
+     },
+     "t": [
+      "kind"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "o": [
+    {
+     "w": {
+      "v": 3,
+      "rm": 3
+     },
+     "t": [
+      "art",
+      "travel"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "brave",
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "rm": 2,
+      "jimin": 2,
+      "j-hope": 2
+     },
+     "t": [
+      "sport",
+      "travel"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "suga": 1,
+      "jung-kook": 1
+     },
+     "t": [
+      "cook",
+      "fish",
+      "travel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "brave"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "rm": 2
+     },
+     "t": [
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 1
+     },
+     "t": [
+      "humor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "o": [
+    {
+     "w": {
+      "v": 3,
+      "rm": 1
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "j-hope": 2,
+      "rm": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 2,
+      "jimin": 2,
+      "jin": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "music",
+      "dance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "o": [
+    {
+     "w": {
+      "v": 3,
+      "rm": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jimin": 1
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2,
+      "v": 1
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 3,
+      "j-hope": 2,
+      "jimin": 2
+     },
+     "t": [
+      "dance",
+      "music"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "v": 2,
+      "jung-kook": 1
+     },
+     "t": [
+      "sport"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jin": 1
+     },
+     "t": [
+      "sport"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jimin": 2,
+      "v": 1
+     },
+     "t": [
+      "sport"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "jimin": 2,
+      "j-hope": 2
+     },
+     "t": [
+      "sport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "o": [
+    {
+     "w": {
+      "jung-kook": 3,
+      "jimin": 3,
+      "rm": 2
+     },
+     "t": [
+      "create",
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jimin": 2
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "suga": 1
+     },
+     "t": [
+      "create",
+      "music"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3,
+      "jimin": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "rm": 3
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "v": 1
+     },
+     "t": [
+      "humor",
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "v": 3
+     },
+     "t": [
+      "photo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "cook",
+      "travel"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "suga": 2
+     },
+     "t": [
+      "nature",
+      "create"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jimin": 2
+     },
+     "t": [
+      "photo",
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 2,
+      "jung-kook": 2,
+      "jimin": 2
+     },
+     "t": [
+      "music",
+      "friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "o": [
+    {
+     "w": {
+      "rm": 3
+     },
+     "t": [
+      "books"
+     ]
+    },
+    {
+     "w": {
+      "jin": 2,
+      "j-hope": 2,
+      "jung-kook": 2
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 3,
+      "jimin": 2
+     },
+     "t": [
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 2,
+      "v": 2,
+      "rm": 2
+     },
+     "t": [
+      "books"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "o": [
+    {
+     "w": {
+      "v": 3
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "suga": 2
+     },
+     "t": [
+      "art"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "rm": 1
+     },
+     "t": [
+      "humor",
+      "game"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "v": 2
+     },
+     "t": [
+      "game",
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "rm": 2,
+      "jimin": 2,
+      "j-hope": 2
+     },
+     "t": [
+      "humor"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "game"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3,
+      "jin": 2
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "v": 2
+     },
+     "t": [
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "suga": 2
+     },
+     "t": [
+      "kind"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "o": [
+    {
+     "w": {
+      "rm": 3,
+      "j-hope": 2
+     },
+     "t": [
+      "nature"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "suga": 3
+     },
+     "t": [
+      "fish"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jimin": 2,
+      "jung-kook": 2
+     },
+     "t": [
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jimin": 2
+     },
+     "t": [
+      "art"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q22",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "j-hope": 2
+     },
+     "t": [
+      "fish"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jimin": 2
+     },
+     "t": [
+      "nature"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "cook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "o": [
+    {
+     "w": {
+      "jin": 3
+     },
+     "t": [
+      "cook",
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 3,
+      "jimin": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "dance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "o": [
+    {
+     "w": {
+      "jung-kook": 3,
+      "jimin": 2
+     },
+     "t": [
+      "dance",
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "rm": 3
+     },
+     "t": [
+      "create"
+     ]
+    },
+    {
+     "w": {
+      "v": 3
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "j-hope": 1
+     },
+     "t": [
+      "humor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "o": [
+    {
+     "w": {
+      "v": 3
+     },
+     "t": [
+      "pet"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3
+     },
+     "t": [
+      "pet"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 1
+     },
+     "t": [
+      "pet"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "rm": 1
+     },
+     "t": [
+      "pet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "brave",
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "rm": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jin": 2
+     },
+     "t": [
+      "dream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "o": [
+    {
+     "w": {
+      "suga": 3,
+      "v": 1
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "rm": 1
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 3,
+      "j-hope": 2
+     },
+     "t": [
+      "music"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q28",
+   "o": [
+    {
+     "w": {
+      "jung-kook": 3,
+      "jimin": 3
+     },
+     "t": [
+      "travel"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "travel"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "v": 1
+     },
+     "t": [
+      "travel"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "jin": 1
+     },
+     "t": [
+      "travel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "j-hope": 1
+     },
+     "t": [
+      "game"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "v": 1
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "v": 1
+     },
+     "t": [
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 3,
+      "suga": 2
+     },
+     "t": [
+      "create"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q30",
+   "o": [
+    {
+     "w": {
+      "rm": 3
+     },
+     "t": [
+      "books"
+     ]
+    },
+    {
+     "w": {
+      "jin": 2,
+      "jung-kook": 2
+     },
+     "t": [
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 2,
+      "suga": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 2,
+      "v": 2
+     },
+     "t": [
+      "dream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q31",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3,
+      "jin": 2
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "v": 3
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3,
+      "suga": 2
+     },
+     "t": [
+      "kind"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q32",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "brave"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2
+     },
+     "t": [
+      "game"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 3,
+      "v": 2
+     },
+     "t": [
+      "sport"
+     ]
+    },
+    {
+     "w": {
+      "rm": 2,
+      "suga": 2,
+      "v": 2
+     },
+     "t": [
+      "friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q33",
+   "o": [
+    {
+     "w": {
+      "rm": 3,
+      "v": 2
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jin": 1
+     },
+     "t": [
+      "photo"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "j-hope": 2,
+      "jimin": 2
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "music"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q34",
+   "o": [
+    {
+     "w": {
+      "rm": 3,
+      "jimin": 1
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jin": 2
+     },
+     "t": [
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "v": 2
+     },
+     "t": [
+      "create"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q35",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "suga": 3
+     },
+     "t": [
+      "fish"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "jung-kook": 3
+     },
+     "t": [
+      "travel"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "rm": 2
+     },
+     "t": [
+      "nature"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "rm": 2
+     },
+     "t": [
+      "art"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q36",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "v": 2
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "j-hope": 2,
+      "jung-kook": 2
+     },
+     "t": [
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "rm": 3
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 3,
+      "v": 2
+     },
+     "t": [
+      "music"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q37",
+   "o": [
+    {
+     "w": {
+      "jung-kook": 3
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3
+     },
+     "t": [
+      "humor"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3
+     },
+     "t": [
+      "humor"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3
+     },
+     "t": [
+      "dance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q38",
+   "o": [
+    {
+     "w": {
+      "rm": 3,
+      "v": 2
+     },
+     "t": [
+      "art"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2
+     },
+     "t": [
+      "cook"
+     ]
+    },
+    {
+     "w": {
+      "jung-kook": 2,
+      "jimin": 2,
+      "j-hope": 2
+     },
+     "t": [
+      "music"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "v": 2
+     },
+     "t": [
+      "kind"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q39",
+   "o": [
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2
+     },
+     "t": [
+      "friends"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "rm": 2
+     },
+     "t": [
+      "nature"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "photo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q40",
+   "o": [
+    {
+     "w": {
+      "jimin": 3,
+      "rm": 2
+     },
+     "t": [
+      "sport"
+     ]
+    },
+    {
+     "w": {
+      "j-hope": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dance"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "v": 2
+     },
+     "t": [
+      "sport"
+     ]
+    },
+    {
+     "w": {
+      "suga": 3,
+      "v": 1
+     },
+     "t": [
+      "sport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q41",
+   "o": [
+    {
+     "w": {
+      "rm": 3,
+      "j-hope": 2
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "v": 3,
+      "suga": 2
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jung-kook": 1
+     },
+     "t": [
+      "dream"
+     ]
+    },
+    {
+     "w": {
+      "jimin": 3,
+      "jung-kook": 2
+     },
+     "t": [
+      "dream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q42",
+   "o": [
+    {
+     "w": {
+      "j-hope": 3
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "v": 3
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "rm": 3
+     },
+     "t": [
+      "kind"
+     ]
+    },
+    {
+     "w": {
+      "jin": 3,
+      "jimin": 2
+     },
+     "t": [
+      "humor"
+     ]
+    }
+   ]
+  }
+ ]
+}
