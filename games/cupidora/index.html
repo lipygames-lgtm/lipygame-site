@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta name="robots" content="noindex">
+<script src="toque.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Cupidora</title>
+<link rel="icon" href="arte/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"></div><div id="floaters"></div>
+<main id="app">
+  <!-- HOME -->
+  <section id="s-home" class="scr on">
+    <div class="hero">
+      <div class="logo-wrap"><img class="logo art" data-art="logo.png" alt="Cupidora"></div>
+      <h1 class="logo-txt">Cupidora</h1>
+      <div class="masc" id="m-home" data-pose="0"></div>
+    </div>
+    <div class="menu">
+      <button class="btn big" data-go="test" data-mode="couple" data-t="play"></button>
+      <button class="btn" data-go="who" data-t="who"></button>
+      <button class="btn" data-go="test" data-mode="crush" data-t="crush"></button>
+      <button class="btn" data-go="arrow" data-t="arrow"></button>
+      <div class="row">
+        <button class="btn sm" data-go="album" data-t="album"></button>
+        <button class="btn sm" data-go="daily" data-t="dailyS"></button>
+      </div>
+      <div class="row">
+        <button class="btn sm" data-go="ach" data-t="ach"></button>
+        <button class="btn sm" data-go="shop" data-t="shopS"></button>
+      </div>
+      <div class="row foot">
+        <span class="purse"><i class="ico" data-ico="moeda"></i><b class="hearts-n">0</b></span>
+        <button class="btn ib" id="b-snd" aria-label="som"><i class="ico" data-ico="som"></i></button>
+        <select id="langSel" aria-label="lang">
+          <option value="pt">Português</option><option value="en">English</option><option value="es">Español</option>
+          <option value="hi">हिन्दी</option><option value="ja">日本語</option><option value="ar">العربية</option><option value="id">Indonesia</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="s-test" class="scr">
+    <div class="top"><button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button><h2 id="test-title"></h2></div>
+    <div class="masc mid" id="m-test" data-pose="0"></div>
+    <div class="form panel">
+      <label><span data-t="name1"></span><input id="n1" class="inp" maxlength="24" autocomplete="off" list="recent"></label>
+      <label><span id="lbl2" data-t="name2"></span><input id="n2" class="inp" maxlength="24" autocomplete="off" list="recent"></label>
+      <p class="hint" id="crushHint" data-t="crushHint"></p>
+      <datalist id="recent"></datalist>
+      <span class="lbl" data-t="bond"></span>
+      <div class="chips" id="bonds"></div>
+      <button class="btn big" id="b-calc" data-t="calc"></button>
+    </div>
+  </section>
+
+  <!-- RITUAL -->
+  <section id="s-ritual" class="scr">
+    <p class="names" id="r-names"></p>
+    <div class="meter" id="meter">
+      <div class="heart art-bg" data-artbg="coracao-vazio.png"></div>
+      <div class="heart fill art-bg" id="fill" data-artbg="coracao-cheio.png"></div>
+      <b class="pct" id="r-pct"></b>
+    </div>
+    <p class="hold" id="r-msg" data-t="hold"></p>
+    <div class="masc sm" id="m-rit" data-pose="5"></div>
+  </section>
+
+  <!-- RESULT -->
+  <section id="s-res" class="scr">
+    <p class="names" id="x-names"></p>
+    <div class="stage">
+      <div class="bigheart art-bg" data-artbg="coracao-cheio.png"><b class="pct" id="x-pct"></b></div>
+      <div class="masc rmasc" id="m-res" data-pose="1"></div>
+    </div>
+    <p class="type" id="x-type"></p>
+    <div class="res panel">
+      <div class="bars" id="x-bars"></div>
+      <p class="ship"><span data-t="ship"></span>: <b id="x-ship"></b></p>
+      <p class="proph" id="x-proph"></p>
+      <p class="fine" data-t="forFun"></p>
+    </div>
+    <div class="acts">
+      <button class="btn big" id="b-share"><i class="ico" data-ico="share"></i> <span data-t="share"></span></button>
+      <div class="row">
+        <button class="btn sm" id="b-save" data-t="save"></button>
+        <button class="btn sm" id="b-again" data-t="again"></button>
+        <button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button>
+      </div>
+    </div>
+    <div class="burst" id="burst"></div>
+  </section>
+
+  <!-- WHO -->
+  <section id="s-who" class="scr">
+    <div class="top"><button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button><h2 data-t="who"></h2></div>
+    <div class="form panel">
+      <label><span data-t="whoMain"></span><input id="w0" class="inp" maxlength="24" list="recent"></label>
+      <span class="lbl" data-t="whoOthers"></span>
+      <input id="w1" class="inp" maxlength="24" list="recent"><input id="w2" class="inp" maxlength="24" list="recent">
+      <input id="w3" class="inp" maxlength="24" list="recent"><input id="w4" class="inp" maxlength="24" list="recent">
+      <button class="btn big" id="b-who" data-t="calc"></button>
+      <ol class="rank" id="w-rank"></ol>
+    </div>
+  </section>
+
+  <!-- ALBUM -->
+  <section id="s-album" class="scr">
+    <div class="top"><button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button><h2 data-t="album"></h2></div>
+    <p class="tally" id="a-tally"></p>
+    <div class="grid" id="a-grid"></div>
+  </section>
+
+  <!-- ACH -->
+  <section id="s-ach" class="scr">
+    <div class="top"><button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button><h2 data-t="ach"></h2></div>
+    <ul class="list" id="ach-list"></ul>
+  </section>
+
+  <!-- DAILY -->
+  <section id="s-daily" class="scr">
+    <div class="top"><button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button><h2 data-t="daily"></h2></div>
+    <div class="masc mid" id="m-daily" data-pose="3"></div>
+    <p class="tally" id="d-streak"></p>
+    <ul class="list" id="d-list"></ul>
+  </section>
+
+  <!-- SHOP -->
+  <section id="s-shop" class="scr">
+    <div class="top"><button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button><h2 data-t="shop"></h2>
+      <span class="purse"><i class="ico" data-ico="moeda"></i><b class="hearts-n">0</b></span></div>
+    <h3 data-t="themes"></h3><ul class="list" id="sh-themes"></ul>
+    <h3 data-t="frames"></h3><div class="grid" id="sh-frames"></div>
+  </section>
+
+  <!-- ARROW MINIGAME -->
+  <section id="s-arrow" class="scr">
+    <div class="top"><button class="btn ib" data-go="home" aria-label="home"><i class="ico" data-ico="home"></i></button>
+      <b id="g-score"></b><b id="g-time"></b></div>
+    <div class="field" id="field"></div>
+    <div class="masc shooter" id="m-shoot" data-pose="5"></div>
+    <div class="g-over" id="g-over">
+      <div class="masc mid" id="m-arrow" data-pose="5"></div>
+      <p id="g-msg" data-t="tapShoot"></p>
+      <button class="btn big" id="b-start" data-t="start"></button>
+    </div>
+  </section>
+</main>
+<div id="toast"></div>
+<script src="portal.js"></script>
+<script src="i18n.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
