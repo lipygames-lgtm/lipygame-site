@@ -300,7 +300,10 @@
     // origem da VISITA guardada pelo hub.js na 1ª página (quem veio do Google pelos códigos continua "google")
     try { visita = JSON.parse(sessionStorage.getItem('lipy-visita') || 'null'); } catch (e) {}
     S = { id: uuid(), jogador: jogadorId(), t0: Date.now(), carregou: null, seg: 0, fase: 0, vit: 0, conv: 0, cliq: 0,
-      origem: qs.get('utm_source') || (ref && !daqui ? ref : (visita && visita.origem) || 'direto'),
+      // 15/12: buscador ('google.com', 'bing.com'…) só quando a referência é dele (direto ou herdada da 1ª página da
+      // visita, que o hub.js grava pelo document.referrer); sem referência = 'direto'; vindo do próprio site = 'hub'
+      origem: qs.get('utm_source') || (ref && !daqui ? ref
+        : daqui ? (visita && visita.origem && visita.origem !== 'direto' ? visita.origem : 'hub') : 'direto'),
       entrada: visita && visita.entrada, campanha: qs.get('utm_campaign'), criativo: qs.get('utm_content'), erro: null };
     envia(false);
     [3000, 8000, 15000].forEach(function (ms) { setTimeout(function () { envia(true); }, ms); });
