@@ -11,7 +11,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const GAME_URL = 'lipygame.com';
 
 // ===== integração Hub =====
-const Hub = { send(ev) { try { if (parent && parent !== window) parent.postMessage({ lipy: ev, jogo: 'megakpop' }, '*'); } catch (e) { } } };
+// formato lido por hub-jogar.js do site: {lipy:'carregou'|'fase'|'venceu'|'perdeu'|'evento', jogo, n?}; venceu.n vira p_fase_max
+const Hub = { send(ev, n) { try { if (parent && parent !== window) { const m = { lipy: ev, jogo: 'megakpop' }; if (typeof n === 'number' && isFinite(n)) m.n = n; parent.postMessage(m, '*'); } } catch (e) { } } };
 
 // ===== modo leve / movimento reduzido =====
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -22,15 +23,38 @@ if (LITE) document.documentElement.classList.add('lite');
 // ===== i18n =====
 const LANGS = ['en', 'pt', 'es', 'ar', 'hi', 'id', 'ja', 'zh'];
 const I18N = { lang: 'en', dict: {}, en: {} };
+const LANG_FLAG = { en: '🇺🇸', pt: '🇧🇷', es: '🇪🇸', ar: '🇸🇦', hi: '🇮🇳', id: '🇮🇩', ja: '🇯🇵', zh: '🇨🇳' };
+const LANG_NAME = { en: 'English', pt: 'Português', es: 'Español', ar: 'العربية', hi: 'हिन्दी', id: 'Indonesia', ja: '日本語', zh: '中文' };
+// idioma do aparelho: 1º idioma do navegador/Intl (se não for inglês) ou fuso do Brasil/Portugal. O navegador do Instagram
+// costuma informar en-US mesmo em celular brasileiro, então o fuso decide quando o idioma vem "en".
+const PT_TZ = /^America\/(Sao_Paulo|Fortaleza|Recife|Bahia|Belem|Maceio|Araguaina|Santarem|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Eirunepe|Noronha)$|^Brazil\/|^Europe\/Lisbon$|^Atlantic\/(Azores|Madeira)$/;
+function deviceLang() {
+  let loc = '', tz = ''; try { const o = Intl.DateTimeFormat().resolvedOptions(); loc = o.locale || ''; tz = o.timeZone || ''; } catch (e) { }
+  const first = [(navigator.languages || [])[0], navigator.language, loc].map(x => String(x || '').slice(0, 2).toLowerCase()).find(x => x && x !== 'en' && LANGS.includes(x));
+  if (first) return first;
+  if (PT_TZ.test(tz)) return 'pt';
+  return null;
+}
+// ordem: escolha do jogador (lembrada, para a mesma página) > página do Hub em idioma não-inglês (?lang=pt...) >
+// escolha antiga > aparelho (quando a página é a padrão em inglês ou sem ?lang) > inglês. I18N.auto marca a troca automática.
 function detectLang() {
-  const q = new URLSearchParams(location.search).get('lang');
-  if (q) return LANGS.includes(q.slice(0, 2)) ? q.slice(0, 2) : 'en';
-  const s = Store.get().lang; if (s) return s;
-  const n = (navigator.language || 'en').slice(0, 2);
-  return LANGS.includes(n) ? n : 'en';
+  const st = Store.get(), q = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase(), s = LANGS.includes(st.lang) ? st.lang : null;
+  if (s && (st.langQ ?? '') === q) return s;
+  if (q && q !== 'en' && LANGS.includes(q)) return q;
+  if (s) return s;
+  const dev = deviceLang();
+  if (dev && dev !== 'en') { if (LANGS.includes(q)) I18N.auto = { de: q, para: dev }; return dev; }
+  return 'en';
+}
+// troca pelo seletor: lembra no aparelho e redesenha a tela atual
+async function setLang(l, how = 1) {
+  if (!LANGS.includes(l)) return; const old = I18N.lang;
+  await loadLang(l); const st = Store.get(); st.lang = l; st.langQ = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase(); Store.save(); I18N.auto = null;
+  try { MK.ev('idioma_trocado', { a: old, b: l, n1: how }); } catch (e) { }
+  if (current) go(current);
 }
 async function loadLang(l) {
-  const get = async x => { try { const r = await fetch('i18n/' + x + '.json'); return await r.json(); } catch (e) { return {}; } };
+  const get = async x => { try { const r = await fetch('i18n/' + x + '.json?v=2'); return await r.json(); } catch (e) { return {}; } };
   if (!Object.keys(I18N.en).length) I18N.en = await get('en');
   I18N.dict = l === 'en' ? I18N.en : await get(l);
   I18N.lang = l;
@@ -296,8 +320,9 @@ function specialToday() {
   if (p && p.bday === dm) out.push({ key: 'date_fan', fan: true });
   return out;
 }
+const Sess = { done: 0 };   // partidas concluídas nesta visita (minigames + dorama): vai ao Hub como n
 function finishGame(win, stars, best) {
   const s = Store.get(); s.plays++; if (win) s.wins++; s.ocean += 1 + (win ? 1 : 0); Store.save();
-  addStars(stars); Hub.send(win ? 'venceu' : 'perdeu');
+  addStars(stars); Sess.done++; Hub.send(win ? 'venceu' : 'perdeu', Sess.done);
   if (win) { FX.confetti(90); Sfx.fanfare(); } else Sfx.bad();
 }

@@ -1,0 +1,75 @@
+{
+ "id": "/",
+ "name": "Lipy Games",
+ "short_name": "Lipy Games",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "/?origem=app",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#05070f",
+ "theme_color": "#05070f",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Today's codes",
+   "url": "/hub/codes/?origem=app",
+   "short_name": "Today's codes",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Continue playing",
+   "url": "/hub/free-games/?origem=app&continuar=1",
+   "short_name": "Continue playing",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "New games",
+   "url": "/hub/free-games/new/?origem=app",
+   "short_name": "New games",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}

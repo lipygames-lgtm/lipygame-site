@@ -1,0 +1,75 @@
+{
+ "id": "/",
+ "name": "Lipy Games",
+ "short_name": "Lipy Games",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/ja/?origem=app",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#05070f",
+ "theme_color": "#05070f",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "今日のコード",
+   "url": "/ja/hub/codes/?origem=app",
+   "short_name": "今日のコード",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "続きから遊ぶ",
+   "url": "/ja/hub/free-games/?origem=app&continuar=1",
+   "short_name": "続きから遊ぶ",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "新作ゲーム",
+   "url": "/ja/hub/free-games/new/?origem=app",
+   "short_name": "新作ゲーム",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}

@@ -23,5 +23,6 @@
 "setlist_q":"按从旧到新的顺序点击歌曲","undo":"撤销","moves":"步数",
 "booth_help":"选择成员、表情、背景和贴纸。点击照片贴上，拖动移动。","expression":"表情","background":"背景","stickers":"贴纸","caption":"文字","clear":"清除","save_photo":"保存照片","pick_sticker":"请先选择贴纸",
 "share":"分享","share_title":"可以分享啦！","download":"下载","share_hint":"发到动态并@你的ARMY朋友 💜","share_text":"我玩了MEGAKPOP！免费玩：","share_cta":"在lipygame.com免费玩","copied":"链接已复制！",
-"src_mv_title":"MV标题","src_video_title":"视频标题"
+"src_mv_title":"MV标题","src_video_title":"视频标题",
+"tomorrow_card":"明天有新的小卡在等你 💜","dcard_title":"和{name}一起体验故事","dcard_sub":"粉丝迷你短剧 · 由你选择剧情 · 3分钟","gift_title":"🎁 你获得了一包小卡!","gift_sub":"玩了2个小游戏的礼物。完全免费,随时都能打开。","gift_open":"现在打开","gift_later":"稍后","dprog":"第 {x} / {y} 幕","hint_choose":"点一个选项","hint_tap":"点击继续","your_fav":"你的本命","next_ep_title":"下一集在等你:"
 }

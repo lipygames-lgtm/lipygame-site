@@ -325,7 +325,15 @@
     enviado = chave;
     dados.p_vida_ms = Date.now() - S.t0;
     if (fim) return enviaFim(JSON.stringify(dados), fim);
-    try { fetch(API + '/rest/v1/rpc/jogo_sessao', { method: 'POST', keepalive: !!saindo, headers: { apikey: CHAVE, Authorization: 'Bearer ' + CHAVE, 'Content-Type': 'application/json' }, body: JSON.stringify(dados) }).catch(function () {}); } catch (e) {}
+    var cab = { apikey: CHAVE, Authorization: 'Bearer ' + CHAVE, 'Content-Type': 'application/json' }, corpo = JSON.stringify(dados);
+    if (!navigator.onLine) return naFila(API + '/rest/v1/rpc/jogo_sessao', cab, corpo);
+    try { fetch(API + '/rest/v1/rpc/jogo_sessao', { method: 'POST', keepalive: !!saindo, headers: cab, body: corpo }).catch(function () { naFila(API + '/rest/v1/rpc/jogo_sessao', cab, corpo); }); } catch (e) {}
+  }
+  /* SEM INTERNET (16/12/2026): o estado da sessão espera na fila do aparelho (hub-app.js → IndexedDB) e sai quando a
+     internet volta. Chave = a sessão: fica só o último estado. Antes do hub-app.js chegar, espera em window.__lipyFila. */
+  function naFila(url, h, b) {
+    var it = { k: 's:' + (S && S.id), url: url, h: h, b: b };
+    if (window.LipyFila) window.LipyFila.poe(it); else (window.__lipyFila = window.__lipyFila || []).push(it);
   }
   // ENVIO DE SAÍDA (04/12/2026): pedido "simples" (texto puro, chave na URL, sem cabeçalhos), que dispensa a
   // pré-checagem CORS. O pedido normal precisa dela e o Chrome o DESCARTA com a página fechando: o último trecho
@@ -334,6 +342,7 @@
   // fetch keepalive ao esconder a aba (bloqueador que barra beacon não barra fetch). Repetição o servidor ignora.
   function enviaFim(corpo, fim) {
     var url = API + '/rest/v1/rpc/jogo_sessao_saida?apikey=' + encodeURIComponent(CHAVE);
+    if (!navigator.onLine) return naFila(API + '/rest/v1/rpc/jogo_sessao', { apikey: CHAVE, Authorization: 'Bearer ' + CHAVE, 'Content-Type': 'application/json' }, corpo);
     try { if (fim === 'pagehide' && navigator.sendBeacon && navigator.sendBeacon(url, corpo)) return; } catch (e) {}
     try { fetch(url, { method: 'POST', keepalive: true, body: corpo }).catch(function () {}); } catch (e) {}
   }
@@ -447,6 +456,7 @@
     if (d.lipy === 'evento' && typeof d.nome === 'string' && /^[a-z_]{3,32}$/.test(d.nome) && (eventosJogo = (eventosJogo || 0) + 1) <= 40) {
       var extra = {}; if (typeof d.n === 'number' && isFinite(d.n)) extra.n = d.n; if (typeof d.id === 'string' && /^[a-z0-9_-]{1,24}$/.test(d.id)) extra.id = d.id;
       mede('game_event', Object.assign({ evento: d.nome }, extra));
+      if (/conquista|achiev|trofeu|trophy|medalha|medal/.test(d.nome)) try { document.dispatchEvent(new Event('lipy:conquista')); } catch (x) {}
     }
     if (d.lipy === 'fase' && !comecou) { comecou = true; mede('game_start'); }
     else if (d.lipy === 'venceu') {

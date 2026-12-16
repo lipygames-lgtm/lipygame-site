@@ -49,23 +49,33 @@
     if (estado === 'erro') q('[data-aviso-ligar]').hidden = false;
   }
 
+  // inscreve o aparelho no aviso {jogo, tipo, pagina}. A janela do navegador abre AQUI, no toque de quem chamou.
+  // Resolve true (ligado), false (negou) ou rejeita (erro). Avisa o organizador de pedidos (hub-app.js).
+  var pedidos = function (tipo, r) { try { if (W.LipyPedidos) W.LipyPedidos.resultado(tipo, r); } catch (e) {} };
+  function inscreve(alvo, tipoPedido) {
+    return Promise.resolve(Notification.permission === 'granted' ? 'granted' : Notification.requestPermission()).then(function (p) {
+      if (p !== 'granted') { pedidos(tipoPedido, 'recusado'); return false; }
+      return registro().then(function (reg) {
+        return reg.pushManager.getSubscription().then(function (s) { return s || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64(VAPID) }); });
+      }).then(function (sub) {
+        return rpc('push_inscrever', { p_endpoint: sub.endpoint, p_p256dh: b64url(sub.getKey('p256dh')), p_auth: b64url(sub.getKey('auth')),
+          p_jogo: alvo.jogo, p_tipo: alvo.tipo, p_idioma: LANG, p_pagina: alvo.pagina, p_fuso: fuso(), p_jogador: jogador() });
+      }).then(function (ok) {
+        if (ok !== true) throw new Error('recusado');
+        var l = lista(), k = alvo.jogo + ':' + alvo.tipo; if (l.indexOf(k) < 0) l.push(k); grava(l);
+        pedidos(tipoPedido, 'aceito');
+        return true;
+      });
+    });
+  }
+  W.LipyAvisos = { ligaAlvo: function (alvo, tipoPedido) { if (!pode || !alvo || !alvo.jogo) return Promise.resolve(false); return inscreve(alvo, tipoPedido || 'avisos').catch(function () { return false; }); } };
+
   function liga(el) {
     var bt = el.querySelector('[data-aviso-ligar]'); bt.disabled = true;
-    // a janela do navegador abre AQUI, no toque
-    Promise.resolve(Notification.permission === 'granted' ? 'granted' : Notification.requestPermission()).then(function (p) {
-      if (p !== 'granted') { grava(lista().filter(function (x) { return x !== chaveDe(el); })); mostra(el, 'nada'); throw null; }
-      return registro();
-    }).then(function (reg) {
-      return reg.pushManager.getSubscription().then(function (s) { return s || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64(VAPID) }); });
-    }).then(function (sub) {
-      return rpc('push_inscrever', { p_endpoint: sub.endpoint, p_p256dh: b64url(sub.getKey('p256dh')), p_auth: b64url(sub.getKey('auth')),
-        p_jogo: el.getAttribute('data-jogo'), p_tipo: el.getAttribute('data-push'), p_idioma: LANG, p_pagina: el.getAttribute('data-pagina'),
-        p_fuso: fuso(), p_jogador: jogador() });
-    }).then(function (ok) {
-      if (ok !== true) throw new Error('recusado');
-      var l = lista(); if (l.indexOf(chaveDe(el)) < 0) l.push(chaveDe(el)); grava(l);
+    inscreve({ jogo: el.getAttribute('data-jogo'), tipo: el.getAttribute('data-push'), pagina: el.getAttribute('data-pagina') }, 'avisos').then(function (ok) {
+      if (!ok) { grava(lista().filter(function (x) { return x !== chaveDe(el); })); mostra(el, 'nada'); return; }
       mostra(el, 'ligado'); el.querySelector('[data-aviso-sair]').focus();
-    }).catch(function (e) { if (e !== null) mostra(el, 'erro'); }).then(function () { bt.disabled = false; });
+    }).catch(function () { mostra(el, 'erro'); }).then(function () { bt.disabled = false; });
   }
 
   function desliga(el) {

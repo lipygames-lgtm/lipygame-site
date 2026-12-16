@@ -23,6 +23,16 @@
     return s.slice(0, 40);
   };
 
+  /* ---------------- APP INSTALÁVEL (16/12/2026): o resto mora no hub-app.js ----------------
+     O convite do navegador para instalar ("beforeinstallprompt") é guardado aqui, cedo, e só aparece quando o
+     organizador de pedidos (LipyPedidos, hub-app.js) deixar. Atalho "Continue jogando" do ícone: abre o último jogo. */
+  var appAberto = function () { try { return W.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true; } catch (e) { return false; } };
+  W.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); W.__lipyBip = e; });
+  W.addEventListener('appinstalled', function () { if (!W.LipyPedidos) guarda.set('lipy-app-instalou-pend', '1'); });
+  if (/[?&]continuar=1/.test(location.search)) {
+    try { var ult = JSON.parse(guarda.get('lipy-jogados') || '[]')[0]; if (/^[a-z0-9-]{2,40}$/.test(ult || '')) location.replace(location.pathname.replace(/\/?$/, '/') + ult + '/?origem=app'); } catch (e) {}
+  }
+
   /* ---------------- origem da VISITA (04/12/2026) ----------------
      Na 1ª página da visita guarda (sessionStorage, some ao fechar a aba) de onde a pessoa veio (utm_source ou o site
      que mandou) e por qual página entrou. Quem entra por uma página de códigos vinda do Google e depois abre um
@@ -42,7 +52,8 @@
       sessionStorage.setItem('lipy-visita', JSON.stringify({
         // 05/12: endereço inteiro (cn.bing.com, m.baidu.com, l.facebook.com) e "direto" sem referência (direto OU app que
         // não informa a origem, como Doubao/WeChat); o canal (busca, IA, social…) é classificado no banco (lipy_site.canal)
-        origem: qsV.get('utm_source') || (deFora ? rfV.slice(0, 40) : 'direto'), entrada: entrada.slice(0, 60) }));
+        // 16/12: aberto pelo app instalado (manifesto: ?origem=app; ou a janela do app) = 'app'
+        origem: qsV.get('utm_source') || (qsV.get('origem') === 'app' || appAberto() ? 'app' : deFora ? rfV.slice(0, 40) : 'direto'), entrada: entrada.slice(0, 60) }));
     }
   } catch (e) { /* sem armazenamento: o jogo usa a regra antiga */ }
 
@@ -393,10 +404,17 @@
   if (avs.length) {
     var nav = navigator, ios = /iPad|iPhone|iPod/.test(nav.userAgent) || (nav.platform === 'MacIntel' && nav.maxTouchPoints > 1);
     var pode = 'serviceWorker' in nav && 'PushManager' in W && 'Notification' in W;
+    // último alvo de avisos visto (o app instalado oferece os avisos dele no 1º acesso, pelo botão)
+    try { var a0 = avs[0]; guarda.set('lipy-alvo-aviso', JSON.stringify({ jogo: a0.getAttribute('data-jogo'), tipo: a0.getAttribute('data-push'), pagina: a0.getAttribute('data-pagina'), nome: a0.getAttribute('data-nome') || '' })); } catch (e) {}
     if (pode || (ios && !nav.standalone)) {
+      // 16/12: quem decide se o pedido aparece nesta visita é o organizador (LipyPedidos, no hub-app.js)
       var carregou = false, carrega = function () {
         if (carregou) return; carregou = true;
-        var s = d.createElement('script'); s.src = '/assets/js/hub-avisos.js?v=' + (html.getAttribute('data-avisos-v') || '1'); s.async = true; d.head.appendChild(s);
+        comPedidos(function (P) {
+          if (!pode) { if (P) P.pede('ios'); return; }   // iPhone fora do modo instalado: o pedido único de instalar
+          if (P && !P.pede('avisos')) return;
+          var s = d.createElement('script'); s.src = '/assets/js/hub-avisos.js?v=' + (html.getAttribute('data-avisos-v') || '1'); s.async = true; d.head.appendChild(s);
+        });
       };
       avs.forEach(function (el) {
         if (el.getAttribute('data-push') === 'novidades') {
@@ -411,6 +429,21 @@
       });
     }
   }
+
+  /* ---------------- hub-app.js (app instalável, sem internet, pedidos): depois do load, no tempo livre ---------------- */
+  function comPedidos(fn) {
+    if (W.LipyPedidos) return fn(W.LipyPedidos);
+    var feito = false, vai = function () { if (!feito) { feito = true; fn(W.LipyPedidos || null); } };
+    d.addEventListener('lipy:app', vai); setTimeout(vai, 15000);
+    carregaApp();
+  }
+  var appPedido = false;
+  function carregaApp() {
+    if (appPedido) return; appPedido = true;
+    var s = d.createElement('script'); s.src = '/assets/js/hub-app.js?v=' + (html.getAttribute('data-app-v') || '1'); s.async = true; d.head.appendChild(s);
+  }
+  var ocioso = function () { if (W.requestIdleCallback) W.requestIdleCallback(carregaApp, { timeout: 4000 }); else setTimeout(carregaApp, 1500); };
+  if (d.readyState === 'complete') ocioso(); else W.addEventListener('load', ocioso);
 
   /* ---------------- clique na fonte oficial (X, Discord, Roblox, Instagram…) ---------------- */
   d.addEventListener('click', function (e) {

@@ -83,7 +83,7 @@ Screens.play = {
     Dorama.vars = Object.assign({}, d.variaveis, { apelido: p.nick, membro_favorito: memberOf(p.member).name, era_favorita: (ERAS.find(e => e.id === p.era) || {}).name || d.variaveis.era_favorita, musica_favorita: p.song, aniversario_dia_mes: p.bday, amizade: 0 });
     this.byId = Object.fromEntries(d.cenas.map(c => [c.id, c])); this.order = d.cenas.map(c => c.id);
     const tap = () => { this.sk = true; }; $('#sc', el).addEventListener('pointerdown', tap); $('#st', el).addEventListener('pointerdown', tap);
-    Hub.send('fase');
+    Hub.send('fase', Sess.done + 1);
     this.show(el, d.inicio, true);
   },
   wait(ms) { return new Promise(r => { const t0 = performance.now(); const k = () => { if (this.sk || performance.now() - t0 >= ms) r(); else setTimeout(k, 30); }; k(); }); },

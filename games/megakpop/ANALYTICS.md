@@ -37,6 +37,10 @@ Banco (repo `lipygames-site`): `servidor/megakpop-analytics.sql` (rollback: `ser
 | `duelo_aceito`, `duelo_fim`, `duelo_rev` | jogo; fim: a=venceu/empate/perdeu, n1 meu, n2 amigo; rev: a=revanche/outro |
 | `dor_ini` `dor_cena` `dor_esc` `dor_fim` `dor_sai` `dor_ocioso` | r, a=episódio, b=cena/final, n1=índice/escolha, n2=total/tipo de escolha, n3 |
 | `pacote` | n1=maior raridade, n2=raras+, n3=lendárias |
+| `pacote_presente` | pacote grátis após o 2º minigame: a=visto/abriu/depois |
+| `dorama_cartao_visto` / `dorama_cartao_clic` | cartão "Viva uma história com {membro}": a=onde (hub/fim_minigame/fim_dorama), b=episódio |
+| `dor_dica` | dica "toque para continuar" após 20 s parado: a=episódio, b=escolha/continuar |
+| `idioma_trocado` | a=de, b=para, n1=0 automático (aparelho em pt numa página en) / 1 seletor / 2 botão de voltar |
 | `mus_toca` `mus_ouvido` `mus_fav` | a=faixa, b=origem/motivo (skip/auto/troca/sai), n1=s ouvidos, n2=duração |
 | `pv_card` `pv_abre` `pv_check` `pv_compra` `pv_ok` | funil da pré-venda Dorama+ |
 | `ab` | a=experimento, b=variante |

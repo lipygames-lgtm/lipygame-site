@@ -15,7 +15,7 @@ function showResult(el, { game, score, max, win, extra = '' }) {
 }
 function gameShell(el, id, extraBg = '') {
   el.innerHTML = `<div class="stagebg" ${extraBg}><div class="dots"></div></div>${topbar(t('g_' + id))}<div class="wrap"><div class="gbody"></div></div>`;
-  Hub.send('fase'); return $('.gbody', el);
+  Hub.send('fase', Sess.done + 1); return $('.gbody', el);
 }
 function quizRound(box, { qs, onDone, render }) {
   let i = 0, score = 0;

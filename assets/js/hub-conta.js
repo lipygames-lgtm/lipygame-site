@@ -198,6 +198,7 @@
     var tem = (r.novas && r.novas.length) || r.subiu;
     if (EU && EU.d && r.nivel) { EU.d.nivel = r.nivel; if (r.xp != null) EU.d.xp = r.xp; guarda.set(K_EU, EU); if (tem) { pinta(); emite(); } }
     if (!tem) return r;
+    if (r.novas && r.novas.length) try { document.dispatchEvent(new Event('lipy:conquista')); } catch (e) {}   // organizador de pedidos (hub-app.js)
     dados().then(function (D) {
       (r.novas || []).forEach(function (c) {
         aviso(t('Conquista: {nome}', { nome: nomeConquista(c.codigo) }) + (c.jogo ? ' · ' + nomeJogo(D, c.jogo) : '') + ' · +' + c.xp + ' XP', 'conquista');

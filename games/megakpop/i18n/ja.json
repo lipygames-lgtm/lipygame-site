@@ -23,5 +23,6 @@
 "setlist_q":"古い曲から新しい曲の順にタップ","undo":"戻す","moves":"手数",
 "booth_help":"メンバー・表情・背景・ステッカーを選んで。写真をタップで貼る、ドラッグで移動。","expression":"表情","background":"背景","stickers":"ステッカー","caption":"キャプション","clear":"クリア","save_photo":"写真を保存","pick_sticker":"先にステッカーを選んでね",
 "share":"シェア","share_title":"シェアの準備OK！","download":"ダウンロード","share_hint":"ストーリーに載せてARMYの友達をタグしよう 💜","share_text":"MEGAKPOPで遊んだよ！無料でプレイ：","share_cta":"lipygame.comで無料プレイ","copied":"リンクをコピーしました！",
-"src_mv_title":"MVのタイトル","src_video_title":"動画のタイトル"
+"src_mv_title":"MVのタイトル","src_video_title":"動画のタイトル",
+"tomorrow_card":"明日は新しいフォトカードが待ってるよ 💜","dcard_title":"{name}とのストーリーを体験しよう","dcard_sub":"ファンのミニドラマ · 道はあなたが選ぶ · 3分","gift_title":"🎁 フォトカードパックをゲット!","gift_sub":"ミニゲーム2回プレイのプレゼント。無料なので好きなときに開けてね。","gift_open":"今すぐ開ける","gift_later":"あとで","dprog":"シーン {x} / {y}","hint_choose":"選択肢をタップ","hint_tap":"タップして続ける","your_fav":"あなたの推し","next_ep_title":"次のエピソードが待ってるよ:"
 }

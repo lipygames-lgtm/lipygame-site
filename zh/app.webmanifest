@@ -1,0 +1,75 @@
+{
+ "id": "/",
+ "name": "Lipy Games",
+ "short_name": "Lipy Games",
+ "lang": "zh-Hans",
+ "dir": "ltr",
+ "start_url": "/zh/?origem=app",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#05070f",
+ "theme_color": "#05070f",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "今日兑换码",
+   "url": "/zh/hub/codes/?origem=app",
+   "short_name": "今日兑换码",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "继续游戏",
+   "url": "/zh/hub/free-games/?origem=app&continuar=1",
+   "short_name": "继续游戏",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "新游戏",
+   "url": "/zh/hub/free-games/new/?origem=app",
+   "short_name": "新游戏",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
