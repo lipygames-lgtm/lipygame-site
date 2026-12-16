@@ -366,7 +366,7 @@ const MK = (() => {
         if (grid) {
           const novos = ['megamatch', 'adivinhe'].map(id => grid.querySelector(`[data-go="${id}"]`)).filter(Boolean);
           if (vo === 'B') novos.slice().reverse().forEach(t => grid.prepend(t));
-          if (vb === 'B') novos.forEach(t => { if (!t.querySelector('.badge')) t.appendChild(h('<span class="badge">NEW</span>')); });
+          if (vb === 'B') novos.forEach(t => { if (!t.querySelector('.badge')) t.appendChild(h('<span class="badge">'+(window.t?window.t('badge_new'):'NEW')+'</span>')); });
         }
         if (!sess._abv) { sess._abv = 1; ev('ab', { a: 'hub_ordem', b: vo }); ev('ab', { a: 'hub_badge', b: vb }); }
         const p = Store.get().profile;

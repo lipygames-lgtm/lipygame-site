@@ -385,6 +385,33 @@
   // só o bloco visível (o lateral some abaixo de 1100 px; bloco escondido com largura 0 dá erro no Google)
   $$('ins.adsbygoogle').forEach(function (ins) { if (ins.offsetWidth > 0) try { (W.adsbygoogle = W.adsbygoogle || []).push({}); } catch (e) {} });
 
+  /* ---------------- avisos no navegador (16/12/2026) ----------------
+     O bloco [data-push] nasce escondido. Só carrega o hub-avisos.js (que mostra o botão) quando: o navegador
+     suporta avisos (ou é iPhone sem modo instalado: mostra a dica) E a Resposta rápida aparece na tela (códigos)
+     ou a pessoa já jogou nesta sessão (fichas). Nenhuma janela do navegador abre sem o toque no botão. */
+  var avs = $$('[data-push]');
+  if (avs.length) {
+    var nav = navigator, ios = /iPad|iPhone|iPod/.test(nav.userAgent) || (nav.platform === 'MacIntel' && nav.maxTouchPoints > 1);
+    var pode = 'serviceWorker' in nav && 'PushManager' in W && 'Notification' in W;
+    if (pode || (ios && !nav.standalone)) {
+      var carregou = false, carrega = function () {
+        if (carregou) return; carregou = true;
+        var s = d.createElement('script'); s.src = '/assets/js/hub-avisos.js?v=' + (html.getAttribute('data-avisos-v') || '1'); s.async = true; d.head.appendChild(s);
+      };
+      avs.forEach(function (el) {
+        if (el.getAttribute('data-push') === 'novidades') {
+          if (W.lipyJogou) carrega(); else d.addEventListener('lipy:jogou', carrega);
+        } else {
+          var alvo = el.previousElementSibling || el.parentNode;
+          if ('IntersectionObserver' in W) {
+            var io3 = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io3.disconnect(); carrega(); } });
+            io3.observe(alvo);
+          } else carrega();
+        }
+      });
+    }
+  }
+
   /* ---------------- clique na fonte oficial (X, Discord, Roblox, Instagram…) ---------------- */
   d.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[target="_blank"][href^="http"]');

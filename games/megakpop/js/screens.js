@@ -16,7 +16,7 @@ Screens.open = {
       <div class="open-ui"><div class="logo-wrap"><span class="burst"></span><img src="img/logo.webp" alt="MEGAKPOP"></div>
         <button class="btn big" id="playbtn">▶ <span data-i18n="play"></span></button>
         <p class="sticker" style="margin:0;font-size:15px" data-i18n="tagline"></p></div>
-      <div class="open-foot">Fan game · ${t('fan_disclaimer')}</div>`;
+      <div class="open-foot">${t('fan_game')} · ${t('fan_disclaimer')}</div>`;
     const layers = $$('[data-depth]', el);
     this.mv = e => { const x = (e.clientX / innerWidth - .5), y = (e.clientY / innerHeight - .5); layers.forEach(l => l.style.transform = `translate(${-x * l.dataset.depth}px,${-y * l.dataset.depth}px)`); };
     if (!RM) addEventListener('pointermove', this.mv);
@@ -134,7 +134,7 @@ Screens.hub = {
       <h3 class="sticker mt">💜 ${t('your_world')}</h3><div class="grid">
         <button class="tile" style="--c1:#FFE500;--c2:#a36b00;color:#000" data-go="packs"><span class="ico">${icoImg('pacotes', '🎁')}</span><span>${t('packs')}</span><small>${s.freePack ? t('free_pack') : t('pack_cost')}</small>${s.freePack ? '<span class="badge">♥ 1</span>' : ''}</button>
         <button class="tile" style="--c1:#c77dff;--c2:#3b0f6e" data-go="album"><span class="ico">${icoImg('memoria', '📒')}</span><span>${t('album')}</span><small>${owned}/${CARDS.length}</small></button>
-        <button class="tile" style="--c1:#FF85C5;--c2:#8a2a5c" data-go="dorama"><span class="ico">${icoImg('claquete', '🎬')}</span><span>${t('doramas')}</span><small>${t('doramas_d')}</small><span class="badge">NEW</span></button>
+        <button class="tile" style="--c1:#FF85C5;--c2:#8a2a5c" data-go="dorama"><span class="ico">${icoImg('claquete', '🎬')}</span><span>${t('doramas')}</span><small>${t('doramas_d')}</small><span class="badge">${t('badge_new')}</span></button>
         <button class="tile" style="--c1:#ff9ec7;--c2:#6b2a4a" data-go="room"><span class="ico">${icoImg('quarto', '🛏️')}</span><span>${t('room')}</span><small>${t('room_d')}</small></button>
         <button class="tile" style="--c1:#5b2bd6;--c2:#14063a" data-go="ocean"><span class="ico">${icoImg('oceano', '🌊')}</span><span>${t('ocean')}</span><small>${t('ocean_d')}</small></button>
         <button class="tile" style="--c1:#333;--c2:#000" data-go="profile"><span class="ico">🪪</span><span>${t('my_card')}</span><small>${esc(p.nick)}</small></button>
@@ -202,7 +202,7 @@ Screens.packs = {
         const isNew = !st.cards[c.id]; st.cards[c.id] = (st.cards[c.id] || 0) + 1;
         const f = h(`<div class="flip" style="animation:tilein .4s ${i * .08}s backwards"><div class="back">💜</div><div class="face"></div></div>`);
         const ce = cardEl(c); f.querySelector('.face').appendChild(ce); ce.style.height = '100%';
-        f.querySelector('.face').appendChild(h(`<span class="rlabel" style="--rc:${RAR_COLOR[c.r]}">${t('r_' + RARITIES[c.r])}${isNew ? ' · NEW' : ''}</span>`));
+        f.querySelector('.face').appendChild(h(`<span class="rlabel" style="--rc:${RAR_COLOR[c.r]}">${t('r_' + RARITIES[c.r])}${isNew ? ' · ' + t('badge_new') : ''}</span>`));
         f.onclick = () => { if (f.classList.contains('open')) return; f.classList.add('open'); setTimeout(() => { FX.at(f, 10 + c.r * 25, { speed: 6 + c.r * 3, colors: c.r === 3 ? ['#FFE500', '#fff', '#FFB800'] : undefined }); c.r >= 2 ? Sfx.sparkle() : Sfx.pop(); if (c.r === 3) { FX.confetti(70); toast('👑 ' + t('legendary_got')); } }, 350); tilt3d(ce, 20); };
         stage.appendChild(f);
       });
