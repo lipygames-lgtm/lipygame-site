@@ -111,7 +111,8 @@ const GAMES = [
   { id: 'who', ico: '🕵️', k: 'lupa', c1: '#2EC4B6', c2: '#0b4a44' }, { id: 'chant', ico: '💡', k: 'bomb', c1: '#FFB800', c2: '#6b3e00' },
   { id: 'setlist', ico: '🎼', k: 'setlist', c1: '#FF5A36', c2: '#5e1a0b' }, { id: 'memory', ico: '🃏', k: 'memoria', c1: '#FF85C5', c2: '#6b1d48' },
   { id: 'booth', ico: '📸', k: 'camera', c1: '#6B7FD7', c2: '#1e2660' },
-  { id: 'megamatch', ico: '💞', k: 'g2-match', c1: '#FF007F', c2: '#4a0a6e' }, { id: 'adivinhe', ico: '🕵️‍♀️', k: 'g2-guess', c1: '#FFE500', c2: '#7a3b00' }
+  { id: 'megamatch', ico: '💞', k: 'g2-match', c1: '#FF007F', c2: '#4a0a6e' }, { id: 'adivinhe', ico: '🕵️‍♀️', k: 'g2-guess', c1: '#FFE500', c2: '#7a3b00' },
+  { id: 'puzzle', ico: '🧩', k: 'quebra', c1: '#8955F7', c2: '#3a0d5e' }
 ];
 Screens.hub = {
   enter(el) {

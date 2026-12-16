@@ -33,6 +33,29 @@
     try { var ult = JSON.parse(guarda.get('lipy-jogados') || '[]')[0]; if (/^[a-z0-9-]{2,40}$/.test(ult || '')) location.replace(location.pathname.replace(/\/?$/, '/') + ult + '/?origem=app'); } catch (e) {}
   }
 
+  /* ---------------- SITE VIVO (16/12/2026): perfil do aparelho ----------------
+     Fica SÓ neste navegador ('lipy-perfil'; nunca vai ao servidor): quantas visitas, quando foram a última e a
+     anterior (visita nova = 30 min ou mais desde a outra), a que horas, por onde a pessoa costuma entrar (jogos ou
+     códigos) e as páginas de códigos que abriu. O tempo de jogo é o hub-jogar.js que anota. Quem desligou
+     "Personalizar para mim" (rodapé) não tem perfil. O resto mora no hub-vivo.js (carregado depois do load). */
+  var VIVO_V = html.getAttribute('data-vivo-v');
+  if (VIVO_V && guarda.get('lipy-vivo-off') !== '1') try {
+    var pf = JSON.parse(guarda.get('lipy-perfil') || 'null') || { v: 1, c: Date.now(), n: 0, j: {}, k: {}, h: {}, e: {} }, agP = Date.now(), mudouP = false;
+    pf.j = pf.j || {}; pf.k = pf.k || {}; pf.h = pf.h || {}; pf.e = pf.e || {};
+    if (!sessionStorage.getItem('lipy-visita') && (!pf.u || agP - pf.u > 18e5)) {
+      var hrP = new Date().getHours(), porCodigos = /^\/((pt|es|ar|hi|id|ja|zh)\/)?hub\/(?!(free-games|jogos-gratis|juegos-gratis|game-gratis)\/)[\w-]+\//.test(location.pathname);
+      pf.a = pf.u || 0; pf.u = agP; pf.n = (pf.n || 0) + 1; pf.l = LANG;
+      pf.h[hrP] = (pf.h[hrP] || 0) + 1; pf.e[porCodigos ? 'c' : 'j'] = (pf.e[porCodigos ? 'c' : 'j'] || 0) + 1; mudouP = true;
+    }
+    var pcod = $('[data-push="codigos"]'), jcod = pcod && pcod.getAttribute('data-jogo');
+    if (/^[a-z0-9-]{2,40}$/.test(jcod || '')) {
+      var kcod = pf.k[jcod] || (pf.k[jcod] = { n: 0 });
+      if (!kcod.u || agP - kcod.u > 18e5) kcod.n = (kcod.n || 0) + 1;
+      kcod.u = agP; mudouP = true;
+    }
+    if (mudouP) guarda.set('lipy-perfil', JSON.stringify(pf));
+  } catch (e) { /* sem armazenamento: sem perfil */ }
+
   /* ---------------- origem da VISITA (04/12/2026) ----------------
      Na 1ª página da visita guarda (sessionStorage, some ao fechar a aba) de onde a pessoa veio (utm_source ou o site
      que mandou) e por qual página entrou. Quem entra por uma página de códigos vinda do Google e depois abre um
@@ -442,7 +465,14 @@
     if (appPedido) return; appPedido = true;
     var s = d.createElement('script'); s.src = '/assets/js/hub-app.js?v=' + (html.getAttribute('data-app-v') || '1'); s.async = true; d.head.appendChild(s);
   }
-  var ocioso = function () { if (W.requestIdleCallback) W.requestIdleCallback(carregaApp, { timeout: 4000 }); else setTimeout(carregaApp, 1500); };
+  // SITE VIVO: o hub-vivo.js vem depois do hub-app.js, também no tempo livre (só nas páginas geradas com o site vivo)
+  var vivoPedido = false;
+  function carregaVivo() {
+    if (vivoPedido || !VIVO_V) return; vivoPedido = true;
+    var s = d.createElement('script'); s.src = '/assets/js/hub-vivo.js?v=' + VIVO_V; s.async = true; d.head.appendChild(s);
+  }
+  var osDois = function () { carregaApp(); carregaVivo(); };
+  var ocioso = function () { if (W.requestIdleCallback) W.requestIdleCallback(osDois, { timeout: 4000 }); else setTimeout(osDois, 1500); };
   if (d.readyState === 'complete') ocioso(); else W.addEventListener('load', ocioso);
 
   /* ---------------- clique na fonte oficial (X, Discord, Roblox, Instagram…) ---------------- */

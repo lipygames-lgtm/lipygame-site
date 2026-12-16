@@ -10,14 +10,43 @@ const MUSIC_TRACKS = [
   { id: 'no-more-dream', file: 'audio/no-more-dream.mp3', title: 'No More Dream', c1: '#FFB800', c2: '#6b3e00', ico: '🌙' },
   { id: 'go-go', file: 'audio/go-go.mp3', title: 'GO GO', c1: '#FF4FA3', c2: '#6b1d48', ico: '💣' }
 ];
+// ---- covers liberados (Trilha da Fã, data/trilha.json): jogadora NOVA começa com 3; quem já jogava mantém todos (migração única) ----
+const COVERS_START = ['butter', 'seven', 'no-more-dream'];
+function coversOwned() {
+  const s = Store.get();
+  if (!Array.isArray(s.covers)) { const old = s.plays > 0 || Object.keys(s.cards || {}).length > 0 || Object.keys(s.best || {}).length > 0 || !!s.profile; s.covers = old ? MUSIC_TRACKS.map(x => x.id) : COVERS_START.slice(); s.coversOld = old ? 1 : 0; Store.save(); }
+  return s.covers;
+}
 const Music = {
-  TR: MUSIC_TRACKS, KEY: 'megakpop.music.v1',
+  TR: MUSIC_TRACKS.slice(), KEY: 'megakpop.music.v1',
   st: { idx: 0, vol: .7, shuffle: false, repeat: 1, userPaused: false, fav: -1 },
   au: null, want: false, holds: new Set(), autoPaused: false, hist: [], duckT: 0, duckOn: false, ready: false, expanded: false, seeking: false,
   // ---- estado ----
   load() { try { Object.assign(this.st, JSON.parse(localStorage.getItem(this.KEY)) || {}); } catch (e) { } this.st.idx = Math.min(Math.max(+this.st.idx || 0, 0), this.TR.length - 1); this.st.vol = Math.min(1, Math.max(0, +this.st.vol)); },
   save() { try { localStorage.setItem(this.KEY, JSON.stringify(this.st)); } catch (e) { } },
   cur() { return this.TR[this.st.idx]; },
+  // lista do player = covers liberados, na ordem de MUSIC_TRACKS; troca de lista preserva faixa atual e favorita pelo id
+  rebuild() {
+    const curId = this.TR[this.st.idx] && this.TR[this.st.idx].id, favId = this.st.fav >= 0 && this.TR[this.st.fav] ? this.TR[this.st.fav].id : null, own = coversOwned();
+    this.TR = MUSIC_TRACKS.filter(x => own.includes(x.id) && x.file); if (!this.TR.length) this.TR = MUSIC_TRACKS.filter(x => COVERS_START.includes(x.id));
+    const ci = this.TR.findIndex(x => x.id === curId); this.st.idx = ci >= 0 ? ci : Math.max(0, Math.min(this.st.idx, this.TR.length - 1));
+    this.st.fav = favId ? this.TR.findIndex(x => x.id === favId) : -1;
+  },
+  // novas faixas declaradas no data/trilha.json (cover novo do dono: mp3 em audio/ + 1 linha no json)
+  addDefs(defs) { (defs || []).forEach(d => { if (d && d.id && d.file && !MUSIC_TRACKS.some(x => x.id === d.id)) MUSIC_TRACKS.push({ id: d.id, file: d.file, title: d.title || d.id, c1: d.c1 || '#FF007F', c2: d.c2 || '#2b0d4a', ico: d.ico || '🎵' }); }); this.rebuild(); this.renderList(); },
+  owns(id) { return coversOwned().includes(id); },
+  // desbloqueio: entra na playlist com selo NOVA e toca 10 s de prévia (depois volta ao que estava tocando)
+  unlock(id, preview = true) {
+    const own = coversOwned(); if (own.includes(id)) return false; own.push(id); Store.save();
+    this.st.nw = (this.st.nw || []).concat(id); this.rebuild(); this.save(); this.renderList(); this.ui(true);
+    if (preview) this.preview(id); return true;
+  },
+  preview(id, secs = 10) {
+    const i = this.TR.findIndex(x => x.id === id); if (i < 0) return;
+    const back = { idx: this.st.idx, want: this.want && !this.st.userPaused }; clearTimeout(this._pvT);
+    this.show(); this.select(i, true); this._pv = id;
+    this._pvT = setTimeout(() => { if (this._pv !== id || this.TR[this.st.idx].id !== id) return; this._pv = null; if (back.want && back.idx !== this.st.idx) this.select(back.idx, true); else this.pause(false); }, secs * 1000);
+  },
   hasProfile() { return !!Store.get().profile; },
   // ---- áudio ----
   audio() {
@@ -152,7 +181,7 @@ const Music = {
     document.documentElement.style.setProperty('--mp-h', v + 'px');
     if (!this._ro && window.ResizeObserver && mp) { this._ro = new ResizeObserver(() => this.syncH()); this._ro.observe(mp); addEventListener('resize', () => this.syncH()); addEventListener('orientationchange', () => setTimeout(() => this.syncH(), 300)); }
   },
-  compactFor(scr) { const calm = ['open', 'group', 'profile', 'hub', 'dates', 'packs', 'album', 'room', 'ocean', 'dorama', '']; document.body.classList.toggle('mp-cpt', !calm.includes(scr)); setTimeout(() => this.syncH(), 60); },
+  compactFor(scr) { const calm = ['open', 'group', 'profile', 'hub', 'dates', 'packs', 'album', 'room', 'ocean', 'dorama', 'trilha', '']; document.body.classList.toggle('mp-cpt', !calm.includes(scr) || innerHeight < 560); setTimeout(() => this.syncH(), 60); },
   ui(trackChanged) {
     const tr = this.cur(), pl = this.isPlaying();
     const bar = $('#mp'); if (bar) {
@@ -211,14 +240,18 @@ const Music = {
   },
   renderList() {
     const ul = $('#mpf-list'); if (!ul) return;
-    ul.innerHTML = this.TR.map((tr, i) => `<li><button type="button" class="mpf-it" data-i="${i}">${this.discHTML(tr)}<span class="mpf-nm">${esc(tr.title)}</span><span class="mpf-fv">${this.st.fav === i ? '💜' : ''}</span><span class="mp-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button></li>`).join('');
-    $$('.mpf-it', ul).forEach(b => b.onclick = () => this.select(+b.dataset.i, true));
+    const nw = this.st.nw || [];
+    ul.innerHTML = this.TR.map((tr, i) => `<li><button type="button" class="mpf-it" data-i="${i}" data-id="${tr.id}">${this.discHTML(tr)}<span class="mpf-nm">${esc(tr.title)}${nw.includes(tr.id) ? ` <b class="mp-new">${esc(t('tr_new'))}</b>` : ''}</span><span class="mpf-fv">${this.st.fav === i ? '💜' : ''}</span><span class="mp-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button></li>`).join('');
+    try { if (typeof Trilha !== 'undefined') ul.insertAdjacentHTML('beforeend', Trilha.lockedCovers().map(c => `<li><button type="button" class="mpf-it mpf-lk" data-hint="${esc(c.hint)}" title="${esc(c.hint)}"><span class="mp-disc mp-lkd"><b>🔒</b></span><span class="mpf-nm">${esc(c.title)}<small>${esc(c.hint)}</small></span></button></li>`).join('')); } catch (e) { }
+    $$('.mpf-lk', ul).forEach(b => b.onclick = () => toast('🔒 ' + esc(b.dataset.hint)));
+    $$('.mpf-it:not(.mpf-lk)', ul).forEach(b => b.onclick = () => { this.seen(b.dataset.id); this.select(+b.dataset.i, true); });
     this.markList();
   },
+  seen(id) { const nw = this.st.nw || []; if (nw.includes(id)) { this.st.nw = nw.filter(x => x !== id); this.save(); setTimeout(() => this.renderList(), 0); } },
   markList() { $$('#mpf-list .mpf-it').forEach(b => { const on = +b.dataset.i === this.st.idx; b.classList.toggle('now', on); b.setAttribute('aria-current', on ? 'true' : 'false'); }); },
   // ---- partida ----
   init() {
-    this.load(); this.initMediaSession();
+    this.TR = MUSIC_TRACKS.filter(x => coversOwned().includes(x.id)); this.load(); this.initMediaSession();
     // pausa quando a aba perde o foco (regra do Hub) e retoma se estava tocando
     addEventListener('mk-pause', () => { this.autoPaused = true; this.apply(); });
     addEventListener('mk-resume', () => { this.autoPaused = false; this.apply(); if (this.expanded) this.startViz(); });

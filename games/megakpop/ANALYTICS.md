@@ -16,7 +16,7 @@ Envio: fila em memória (máx. 300), lote de até 40 eventos/14 KB a cada 3,5–
 Banco (repo `lipygames-site`): `servidor/megakpop-analytics.sql` (rollback: `servidor/rollback-megakpop.sql`).
 
 ## Catálogo de eventos
-`jogo` = minijogo (`guess quiz who chant setlist memory booth megamatch adivinhe dorama …`), `r` = nº da partida na sessão.
+`jogo` = minijogo (`guess quiz who chant setlist memory booth megamatch adivinhe puzzle dorama …`), `r` = nº da partida na sessão.
 
 | Evento | Campos |
 |---|---|
@@ -44,6 +44,11 @@ Banco (repo `lipygames-site`): `servidor/megakpop-analytics.sql` (rollback: `ser
 | `mus_toca` `mus_ouvido` `mus_fav` | a=faixa, b=origem/motivo (skip/auto/troca/sai), n1=s ouvidos, n2=duração |
 | `pv_card` `pv_abre` `pv_check` `pv_compra` `pv_ok` | funil da pré-venda Dorama+ |
 | `ab` | a=experimento, b=variante |
+| `mestria_sobe` | Trilha da Fã: jogo, n1=nível novo (1 Bronze … 5 Lendária) |
+| `desbloqueio` | Trilha da Fã: a=tipo (stars/cover/room/card/title), b=id (cover, item do quarto, `tr-<jogo>` da carta, jogo do título) |
+| `desafio_dia` | Trilha da Fã, 1ª tentativa do dia (a que vale): jogo, n1=pontos, n2=máximo, n3=1 se perfeito |
+| `puzzle_nivel` | Quebra-cabeça, início da partida: a=imagem (id), b=modo (normal/dia/duelo), n1=grade (3 a 6). O j_ini do puzzle leva b=`3x3`…`6x6`; j_fim: n1=pontos, n3=s, n4=peças, n5=vezes que usou "ver imagem"; j_et n1=peças no lugar |
+| `trilha_aberta` | tela "Trilha da Fã" aberta: a=origem (hub/perfil/fim de partida) |
 | `erro` | a=js/promise/recurso, b=mensagem limpa, n1=linha |
 
 Origem/utm: a sessão guarda `utm_source` (ou site de origem; dentro do Hub, a origem da visita do Hub), `utm_campaign`, `utm_content`. Links de compartilhamento do jogo usam `utm_source=megakpop_share`.

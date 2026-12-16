@@ -1,4 +1,6 @@
 'use strict';
+// dificuldade do minijogo pelo nível de mestria (js/trilha.js; desafio do dia e duelo usam a base)
+function TD(g) { try { return (typeof Trilha !== 'undefined' && Trilha.diff(g)) || {}; } catch (e) { return {}; } }
 // ===== tela de resultado comum =====
 function showResult(el, { game, score, max, win, extra = '' }) {
   const s = Store.get(); const stars = Math.max(1, Math.round(score / Math.max(1, max) * 3));
@@ -21,10 +23,11 @@ function quizRound(box, { qs, onDone, render }) {
   let i = 0, score = 0;
   const next = () => {
     if (i >= qs.length) return onDone(score);
-    const q = qs[i];
-    box.innerHTML = `<div class="qbox"><div class="progress"><i style="width:${i / qs.length * 100}%"></i></div>${render ? render(q, i) : ''}<div class="qtext">${esc(q.q)}</div><div class="opts">${q.o.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div><p class="center muted" style="font-size:12px">${q.src ? t('source') + ': ' + esc(q.src) : ''}</p></div>`;
+    const q = qs[i], lim = TD(current).qtime || 0;
+    box.innerHTML = `<div class="qbox"><div class="progress"><i style="width:${i / qs.length * 100}%"></i></div>${lim ? '<div class="progress trtime"><i></i></div>' : ''}${render ? render(q, i) : ''}<div class="qtext">${esc(q.q)}</div><div class="opts">${q.o.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div><p class="center muted" style="font-size:12px">${q.src ? t('source') + ': ' + esc(q.src) : ''}</p></div>`;
+    const stopT = lim ? Trilha.timer(box, lim, () => { if (box.dataset.lock) return; box.dataset.lock = 1; $$('.opt', box)[q.a].classList.add('ok'); Sfx.bad(); setTimeout(() => { delete box.dataset.lock; i++; next(); }, 1000); }) : () => { };
     $$('.opt', box).forEach(b => b.onclick = () => {
-      if (box.dataset.lock) return; box.dataset.lock = 1;
+      if (box.dataset.lock) return; box.dataset.lock = 1; stopT();
       const ok = +b.dataset.k === q.a; b.classList.add(ok ? 'ok' : 'bad'); $$('.opt', box)[q.a].classList.add('ok');
       if (ok) { score++; Sfx.ok(); FX.at(b, 26); } else Sfx.bad();
       setTimeout(() => { delete box.dataset.lock; i++; next(); }, 1000);
@@ -46,11 +49,11 @@ Screens.guess = {
     const round = () => {
       if (i >= rounds.length) { try { player && player.stopVideo(); } catch (e) { } return showResult(el, { game: 'guess', score, max: rounds.length, win: score >= 3 }); }
       const r = rounds[i]; MK.cq('guess', r.id, i + 1, rounds.length); yt.classList.remove('reveal');
-      const opts = shuffle([r].concat(shuffle(TRACKS.filter(x => x.t !== r.t)).slice(0, 3)));
-      $('#gq', box).innerHTML = `<div class="progress"><i style="width:${i / rounds.length * 100}%"></i></div><div class="qtext">${t('guess_q')}</div><div class="opts">${opts.map(o => `<button class="opt" data-t="${esc(o.t)}">${esc(o.t)}</button>`).join('')}</div><div class="row mt"><button class="btn small purple" id="replay">🔁 ${t('replay')}</button></div>`;
+      const dg = TD('guess'), opts = shuffle([r].concat(shuffle(TRACKS.filter(x => x.t !== r.t)).slice(0, (dg.opts || 4) - 1)));
+      $('#gq', box).innerHTML = `<div class="progress"><i style="width:${i / rounds.length * 100}%"></i></div><div class="qtext">${t('guess_q')}</div><div class="opts">${opts.map(o => `<button class="opt" data-t="${esc(o.t)}">${esc(o.t)}</button>`).join('')}</div>${dg.replay === 0 ? '' : `<div class="row mt"><button class="btn small purple" id="replay">🔁 ${t('replay')}</button></div>`}`;
       const start = 45 + Math.floor(Math.random() * 30);
-      const play = () => { if (!player) return; try { player.loadVideoById({ videoId: r.id, startSeconds: start, endSeconds: start + 12 }); } catch (e) { } $('#ytmsg', box).textContent = '🎧 ' + t('listen'); };
-      play(); $('#replay', box).onclick = play;
+      const play = () => { if (!player) return; try { player.loadVideoById({ videoId: r.id, startSeconds: start, endSeconds: start + (dg.clip || 12) }); } catch (e) { } $('#ytmsg', box).textContent = '🎧 ' + t('listen'); };
+      play(); if ($('#replay', box)) $('#replay', box).onclick = play;
       $$('#gq .opt', box).forEach(b => b.onclick = () => {
         if (box.dataset.lock) return; box.dataset.lock = 1;
         const ok = b.dataset.t === r.t; b.classList.add(ok ? 'ok' : 'bad'); $$('#gq .opt', box).find(x => x.dataset.t === r.t).classList.add('ok');
@@ -114,8 +117,10 @@ Screens.who = {
       const q = qs[i]; MK.cq('who', q.m.id + ':' + q.k, i + 1, qs.length, q.m.id);
       box.innerHTML = `<div class="qbox"><div class="progress"><i style="width:${i / qs.length * 100}%"></i></div><div class="qtext">🕵️ ${esc(q.c)}</div><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(96px,1fr))" id="mm"></div></div>`;
       MEMBERS.forEach(m => { const b = h(`<button class="tile" style="--c1:${m.color};--c2:#14063a;min-height:0;padding:6px" data-m="${m.id}"></button>`); b.appendChild(memberEl(m.id, 'pensativo', 80)); $('#mm', box).appendChild(b); });
+      const lim = TD('who').qtime || 0; if (lim) $('.progress', box).insertAdjacentHTML('afterend', '<div class="progress trtime"><i></i></div>');
+      const stopT = lim ? Trilha.timer(box, lim, () => { if (box.dataset.lock) return; box.dataset.lock = 1; Sfx.bad(); const r = $(`#mm [data-m="${q.m.id}"]`, box); r.style.outline = '4px solid #3ee08a'; setTimeout(() => { delete box.dataset.lock; i++; next(); }, 1000); }) : () => { };
       $$('#mm .tile', box).forEach(b => b.onclick = () => {
-        if (box.dataset.lock) return; box.dataset.lock = 1; const ok = b.dataset.m === q.m.id;
+        if (box.dataset.lock) return; box.dataset.lock = 1; stopT(); const ok = b.dataset.m === q.m.id;
         b.querySelector('.mbr').replaceWith(memberEl(b.dataset.m, ok ? 'comemorando' : 'surpreso', 80));
         if (ok) { score++; Sfx.ok(); FX.at(b, 30); } else { Sfx.bad(); b.style.animation = 'shake .4s'; const r = $(`#mm [data-m="${q.m.id}"]`, box); r.style.outline = '4px solid #3ee08a'; }
         setTimeout(() => { delete box.dataset.lock; i++; next(); }, 1000);
@@ -132,7 +137,7 @@ Screens.chant = {
   enter(el) {
     const box = gameShell(el, 'chant');
     box.innerHTML = `<p class="sub">${t('chant_help')}</p><div class="lane" id="lane"><div class="flash"></div><div class="chant" id="chtx"></div><div class="hit"></div><div class="judge" id="jg"></div></div><div class="row mt"><button class="btn big" id="tap">💜 ${t('tap')}</button></div>`;
-    const lane = $('#lane', box), BPM = 104, beat = 60 / BPM; const notes = [];
+    const lane = $('#lane', box), dc = TD('chant'), BPM = dc.bpm || 104, WIN = dc.win || .28, beat = 60 / BPM; const notes = [];
     const total = 24; for (let k = 0; k < total; k++) notes.push({ tb: 4 + k * 2, name: CHANT[k % 8], m: MEMBERS[k % 8] || null, el: null, done: false });
     let t0 = performance.now() / 1000 + .3, score = 0, combo = 0, run = true, lastBeat = -1;
     const travel = 2.2; // segundos de queda
@@ -152,7 +157,7 @@ Screens.chant = {
       if (!run) return; const now = performance.now() / 1000 - t0;
       let best = null; for (const n of notes) { if (n.done) continue; const d = Math.abs(n.tb * beat - now); if (!best || d < best.d) best = { n, d }; }
       lane.classList.add('hitfx'); setTimeout(() => lane.classList.remove('hitfx'), 80);
-      if (best && best.d < .28) { const n = best.n; n.done = true; const r = n.el?.getBoundingClientRect(); n.el?.remove(); n.el = null; combo++; score++; const pf = best.d < .1; judge(pf ? 'perfect' : 'good', n.name); Sfx.tone(pf ? 1320 : 990, .1, 'triangle', .1); if (r) FX.burst(r.left + 32, r.top + 32, pf ? 18 : 8, { colors: ['#8955F7', '#C4A8FF', '#fff', '#FFE500'] }); }
+      if (best && best.d < WIN) { const n = best.n; n.done = true; const r = n.el?.getBoundingClientRect(); n.el?.remove(); n.el = null; combo++; score++; const pf = best.d < .1; judge(pf ? 'perfect' : 'good', n.name); Sfx.tone(pf ? 1320 : 990, .1, 'triangle', .1); if (r) FX.burst(r.left + 32, r.top + 32, pf ? 18 : 8, { colors: ['#8955F7', '#C4A8FF', '#fff', '#FFE500'] }); }
       else { combo = 0; }
     };
     $('#tap', box).addEventListener('pointerdown', e => { e.preventDefault(); tap(); });
@@ -171,17 +176,17 @@ Screens.chant = {
 // ===== 5. MONTE O SETLIST (ordem de lançamento) =====
 Screens.setlist = {
   enter(el) {
-    const box = gameShell(el, 'setlist'); let round = 0, score = 0;
+    const box = gameShell(el, 'setlist'); let round = 0, score = 0; const N = TD('setlist').n || 5;
     const next = () => {
-      if (round >= 3) return showResult(el, { game: 'setlist', score, max: 15, win: score >= 10 });
-      MK.et('setlist', round + 1, 3); const ys = new Set(); const pickd = shuffle(TRACKS).filter(x => !ys.has(x.y) && ys.add(x.y)).slice(0, 5);
+      if (round >= 3) return showResult(el, { game: 'setlist', score, max: 3 * N, win: score >= Math.ceil(3 * N * .67) });
+      MK.et('setlist', round + 1, 3); const ys = new Set(); const pickd = shuffle(TRACKS).filter(x => !ys.has(x.y) && ys.add(x.y)).slice(0, N);
       const correct = pickd.slice().sort((a, b) => a.y - b.y); const chosen = [];
       box.innerHTML = `<div class="qbox"><div class="progress"><i style="width:${round / 3 * 100}%"></i></div><div class="qtext">🎼 ${t('setlist_q')}</div><div class="setl">${shuffle(pickd).map(x => `<button class="song" data-t="${esc(x.t)}"><span class="n"></span><span>${esc(x.t)}</span></button>`).join('')}</div><div class="row mt"><button class="btn small dark" id="undo">↶ ${t('undo')}</button></div></div>`;
       const paint = () => $$('.song', box).forEach(b => { const k = chosen.indexOf(b.dataset.t); b.classList.toggle('picked', k >= 0); b.querySelector('.n').textContent = k >= 0 ? k + 1 : ''; });
       $('#undo', box).onclick = () => { chosen.pop(); paint(); };
       $$('.song', box).forEach(b => b.onclick = () => {
         if (chosen.includes(b.dataset.t) || box.dataset.lock) return; chosen.push(b.dataset.t); paint(); Sfx.pop(); FX.at(b, 6);
-        if (chosen.length === 5) {
+        if (chosen.length === N) {
           box.dataset.lock = 1; let pts = 0;
           $$('.song', box).forEach(s => { const k = chosen.indexOf(s.dataset.t); const ok = correct[k].t === s.dataset.t || correct[k].y === TRACKS.find(z => z.t === s.dataset.t).y; if (ok) pts++; s.classList.add(ok ? 'ok' : 'bad'); s.querySelector('span:last-child').textContent += ' · ' + TRACKS.find(z => z.t === s.dataset.t).y; });
           score += pts; MK.q('setlist', { a: 'r' + (round + 1), n1: pts >= 3 ? 1 : 0, n2: pts }); pts === 5 ? (Sfx.fanfare(), FX.confetti(40)) : pts >= 3 ? Sfx.ok() : Sfx.bad();
@@ -197,7 +202,8 @@ Screens.setlist = {
 Screens.memory = {
   enter(el) {
     const box = gameShell(el, 'memory');
-    const ms = shuffle(MEMBERS).slice(0, 6); const deck = shuffle(ms.concat(ms));
+    const dm = TD('memory'), P = dm.pairs || 6, pool = P > MEMBERS.length ? MEMBERS.concat([{ id: 'ot7' }]) : MEMBERS;
+    const ms = shuffle(pool).slice(0, P); const deck = shuffle(ms.concat(ms));
     let open = [], found = 0, moves = 0; const t0 = Date.now();
     box.innerHTML = `<p class="sub" id="mv">${t('moves')}: 0</p><div class="mem">${deck.map((m, i) => `<div class="flip" data-m="${m.id}" data-i="${i}" style="animation:tilein .4s ${i * .03}s backwards"><div class="back">💜</div><div class="face"></div></div>`).join('')}</div>`;
     $$('.mem .flip', box).forEach(f => {
@@ -207,8 +213,8 @@ Screens.memory = {
         if (open.length === 2) {
           moves++; $('#mv', box).textContent = t('moves') + ': ' + moves;
           const [a, b] = open;
-          if (a.dataset.m === b.dataset.m) { found++; MK.et('memory', found + 1, 6); setTimeout(() => { a.classList.add('done'); b.classList.add('done'); FX.at(b, 24); Sfx.ok(); open = []; if (found === 6) { const sc = Math.max(1, 12 - Math.max(0, moves - 6)); showResult(el, { game: 'memory', score: sc, max: 12, win: true, extra: `<p>${t('moves')}: ${moves} · ${Math.round((Date.now() - t0) / 1000)}s</p>` }); } }, 400); }
-          else setTimeout(() => { a.classList.remove('open'); b.classList.remove('open'); open = []; }, 900);
+          if (a.dataset.m === b.dataset.m) { found++; MK.et('memory', found + 1, P); setTimeout(() => { a.classList.add('done'); b.classList.add('done'); FX.at(b, 24); Sfx.ok(); open = []; if (found === P) { const sc = Math.max(1, 2 * P - Math.max(0, moves - P)), secs = Math.round((Date.now() - t0) / 1000); showResult(el, { game: 'memory', score: sc, max: 2 * P, win: true, moves, secs, err: moves - P, extra: `<p>${t('moves')}: ${moves} · ${secs}s</p>` }); } }, 400); }
+          else setTimeout(() => { a.classList.remove('open'); b.classList.remove('open'); open = []; }, dm.flip || 900);
         }
       };
     });
@@ -255,7 +261,7 @@ Screens.booth = {
     $$('#bgs button', box).forEach(b => b.onclick = () => { bg = +b.dataset.b; draw(); });
     $$('#sts button', box).forEach(b => b.onclick = () => { selTool = b.dataset.s; $$('#sts button', box).forEach(x => x.classList.toggle('on', x === b)); });
     $('#cap', box).oninput = draw; $('#clr', box).onclick = () => { stk = []; draw(); };
-    $('#save', box).onclick = async () => { await draw(); finishGame(true, 10); shareCanvas(cv, 'megakpop-photobooth'); };
+    $('#save', box).onclick = async () => { await draw(); finishGame(true, 10); try { Trilha.booth(stk.map(x => x.s), box); } catch (e) { } shareCanvas(cv, 'megakpop-photobooth'); };
     draw();
   }
 };

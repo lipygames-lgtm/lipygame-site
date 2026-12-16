@@ -220,7 +220,10 @@
     }
     // carrossel: destaques primeiro, depois a classificação (a mesma regra do destaquesDaVitrine no gerador)
     d.querySelectorAll('.lj-trilho[data-lugar="destaque"]').forEach(function (tr) {
-      if (!ordena(tr, function (a, b) { return (DEST.indexOf(b) >= 0) - (DEST.indexOf(a) >= 0) || n(b) - n(a) || ix(a) - ix(b); },
+      // SITE VIVO (16/12/2026): o LÍDER DE HORAS JOGADAS abre o carrossel (data-lider vem do build; o plano do aparelho,
+      // window.__lipyVivo.lid, traz o do segmento idioma + aparelho). Como sempre, só muda o que ainda não foi visto.
+      var lid = (window.__lipyVivo && window.__lipyVivo.lid) || tr.getAttribute('data-lider') || '';
+      if (!ordena(tr, function (a, b) { return (b === lid) - (a === lid) || (DEST.indexOf(b) >= 0) - (DEST.indexOf(a) >= 0) || n(b) - n(a) || ix(a) - ix(b); },
         function (p) { return p === 2 || p === 5; }, cand, 1)) return;
       // os pontinhos levam o nome do jogo de cada posição
       var pts = tr.parentElement.querySelectorAll('[data-pontos] button');

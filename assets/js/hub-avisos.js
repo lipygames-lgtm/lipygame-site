@@ -81,6 +81,8 @@
   function desliga(el) {
     var resto = lista().filter(function (x) { return x !== chaveDe(el); });
     grava(resto); mostra(el, 'botao'); el.querySelector('[data-aviso-ligar]').focus();
+    // SITE VIVO: o que a pessoa desligou à mão nunca volta sozinho (o hub-vivo.js consulta esta lista)
+    try { var nao = JSON.parse(localStorage.getItem('lipy-avisos-nao') || '[]'); if (nao.indexOf(chaveDe(el)) < 0) { nao.push(chaveDe(el)); localStorage.setItem('lipy-avisos-nao', JSON.stringify(nao.slice(-60))); } } catch (e) {}
     registro().then(function (reg) { return reg.pushManager.getSubscription(); }).then(function (sub) {
       if (!sub) return;
       return rpc('push_sair', { p_endpoint: sub.endpoint, p_jogo: el.getAttribute('data-jogo'), p_tipo: el.getAttribute('data-push') })

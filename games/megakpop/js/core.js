@@ -54,7 +54,7 @@ async function setLang(l, how = 1) {
   if (current) go(current);
 }
 async function loadLang(l) {
-  const get = async x => { try { const r = await fetch('i18n/' + x + '.json?v=2'); return await r.json(); } catch (e) { return {}; } };
+  const get = async x => { try { const r = await fetch('i18n/' + x + '.json?v=3'); return await r.json(); } catch (e) { return {}; } };
   if (!Object.keys(I18N.en).length) I18N.en = await get('en');
   I18N.dict = l === 'en' ? I18N.en : await get(l);
   I18N.lang = l;

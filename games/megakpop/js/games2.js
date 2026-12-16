@@ -164,7 +164,7 @@ Screens.adivinhe = {
     $('#adstart', box).onclick = () => this.run(el, box, D, seed, ch);
   },
   run(el, box, D, seed, ch) {
-    const plan = AD.plan(D, seed), T = (k, v) => g2e(G2.tx(D, 'ui.' + k, v));
+    const plan = AD.plan(D, seed), T = (k, v) => g2e(G2.tx(D, 'ui.' + k, v)); AD.HINT_MS = TD('adivinhe').hint || 12000;   // tempo por dica: nível de mestria (Trilha)
     const st = { score: 0, streak: 0, bestCombo: 0, right: 0, hit: {}, log: [] }; let n = 0;
     G2.cur = { game: 'adivinhe', seed, plan, st };
     const round = () => {

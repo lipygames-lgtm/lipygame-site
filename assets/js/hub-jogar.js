@@ -163,6 +163,7 @@
   }
   function anotaJogado() {
     try {
+      if (localStorage.getItem('lipy-vivo-off') === '1') return;   // "Personalizar para mim" desligado: nada de lista de jogados
       var j = JSON.parse(localStorage.getItem('lipy-jogados') || '[]').filter(function (x) { return x !== slug; });
       j.unshift(slug); localStorage.setItem('lipy-jogados', JSON.stringify(j.slice(0, 12)));
     } catch (e) {}
@@ -365,10 +366,36 @@
     } catch (x) {}
     return (entradasVitrine[s.id] = e);
   }
-  setInterval(function () { if (S && S.carregou != null && document.visibilityState === 'visible') S.seg++; }, 1000);
+  /* ---------- SITE VIVO (16/12/2026): o tempo de jogo no PERFIL DO APARELHO ----------
+     'lipy-perfil' fica só neste navegador (nunca vai ao servidor): por jogo, segundos jogados, última vez, maior fase
+     vencida, em quantos dias jogou e o cartão do jogo neste idioma (data-cartao, posto pelo gerador) — é dele que a
+     vitrine monta o "Continue jogando" antes da 1ª pintura. Grava ao abrir o jogo, a cada 15 s jogados e ao sair.
+     Aos 60 s jogados avisa o hub-vivo.js ('lipy:jogou60': a visita virou partida). Desligado no rodapé = não grava. */
+  var perfilGravado = 0;
+  function perfilJogo() {
+    var cartao = tela.getAttribute('data-cartao');
+    if (!S || !cartao) return;
+    try {
+      if (localStorage.getItem('lipy-vivo-off') === '1') return;
+      var p = JSON.parse(localStorage.getItem('lipy-perfil') || 'null') || { v: 1, c: Date.now(), n: 1, u: Date.now(), j: {}, k: {}, h: {}, e: {} };
+      p.j = p.j || {};
+      var g = p.j[slug] || (p.j[slug] = { s: 0, p: 0 }), dt = new Date(), dia = dt.getFullYear() + '-' + (dt.getMonth() + 1) + '-' + dt.getDate();
+      g.s = (g.s || 0) + Math.max(0, S.seg - perfilGravado); perfilGravado = S.seg;
+      g.u = Date.now(); g.f = Math.max(g.f || 0, S.fase || 0);
+      if (g.d !== dia) { g.d = dia; g.p = (g.p || 0) + 1; }
+      g.l = html.getAttribute('data-lang'); g.c = JSON.parse(cartao);
+      localStorage.setItem('lipy-perfil', JSON.stringify(p));
+    } catch (e) {}
+  }
+  setInterval(function () {
+    if (!S || S.carregou == null || document.visibilityState !== 'visible') return;
+    S.seg++;
+    if (S.seg % 15 === 0) perfilJogo();
+    if (S.seg === 60) { window.lipyJogou60 = slug; try { document.dispatchEvent(new Event('lipy:jogou60')); } catch (e) {} }
+  }, 1000);
   setInterval(function () { envia(false); }, 30000);
-  addEventListener('pagehide', function () { envia(true, 'pagehide'); });
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') envia(true, 'escondeu'); });
+  addEventListener('pagehide', function () { perfilJogo(); envia(true, 'pagehide'); });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') { perfilJogo(); envia(true, 'escondeu'); } });
 
   /* ---------- nota do jogo (gostei / não gostei): um voto por aparelho, dá para trocar ou tirar tocando de novo ---------- */
   var lg = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
@@ -581,6 +608,7 @@
       // avisa o Pixel da Meta (hub.mjs): o jogo também abre sozinho no link de campanha, sem clique
       iniciaSessao();
       anotaJogado();
+      perfilJogo();       // SITE VIVO: o jogo entra no perfil do aparelho já ao abrir (como a lista de jogados)
       comecaPresenca();   // "jogando agora" e tempo de jogo na conta do Hub (só com login)
     }
     if (celular) cheia(true);
