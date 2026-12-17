@@ -158,9 +158,11 @@
     var pronto = false, ctl = W.AbortController ? new AbortController() : null;
     var fim = function (D) { if (pronto) return; pronto = true; clearTimeout(tm); if (D) ls.set('lipy-vivo-estado', JSON.stringify({ t: Date.now(), l: LANG, d: D })); cb(D || velho); };
     var tm = setTimeout(function () { if (ctl) ctl.abort(); fim(null); }, 1500);
-    fetch(API + '/rest/v1/rpc/vivo_estado?p_idioma=' + encodeURIComponent(LANG) + '&apikey=' + encodeURIComponent(CHAVE), ctl ? { signal: ctl.signal } : {})
+    // o hub-banner-video.js pede o mesmo estado: quem chegar primeiro faz o pedido, o outro espera por ele (W.__lipyEstadoP)
+    (W.__lipyEstadoP || (W.__lipyEstadoP = fetch(API + '/rest/v1/rpc/vivo_estado?p_idioma=' + encodeURIComponent(LANG) + '&apikey=' + encodeURIComponent(CHAVE), ctl ? { signal: ctl.signal } : {})
       .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (j) { fim(j && typeof j === 'object' && typeof j.ligado === 'boolean' ? j : null); }, function () { fim(null); });
+      .then(function (j) { return j && typeof j === 'object' && typeof j.ligado === 'boolean' ? j : null; }, function () { return null; })))
+      .then(fim);
   }
   function pedeCat(cb) {
     var c = json(ls, 'lipy-vivo-cat', null);

@@ -70,6 +70,26 @@ a.lj-tag:hover { color: #fff; box-shadow: inset 0 0 0 1px var(--a1); }
 .lj-heroi__gen { font-family: var(--f-display); font-weight: 700; font-size: clamp(1rem, 1.5vw, 1.2rem); letter-spacing: -.02em; line-height: 1.2; color: #fff; text-shadow: 0 2px 16px rgba(0, 0, 0, .6); }
 .lj-heroi__txt { max-width: 470px; color: #dfe9f2; text-shadow: 0 1px 8px rgba(0, 0, 0, .8); }
 .lj-heroi__bts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 6px; }
+/* banner com vídeo (17/12/2026; hub-banner-video.js): o gameplay entra por cima da capa depois do load. A capa (<img>) continua
+   no lugar, por baixo de um véu nas cores do jogo; deitado = vídeo inteiro encostado à direita; só em pé = moldura de celular */
+.lj-heroi.bv .lj-heroi__arte { z-index: -3; }
+.lj-heroi.bv::before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(145deg, color-mix(in srgb, var(--c1) 30%, #05070f), color-mix(in srgb, var(--c2) 22%, #05070f)); opacity: 0; transition: opacity .6s ease; }
+.lj-heroi.bv-on::before { opacity: .86; }
+.lj-heroi__video { position: absolute; z-index: -2; top: 0; right: 0; height: 100%; width: auto; max-width: 100%; aspect-ratio: var(--bv-ar, 16 / 9); object-fit: cover; opacity: 0; pointer-events: none; transition: opacity .6s ease; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 32%); mask-image: linear-gradient(90deg, transparent 0, #000 32%); }
+.lj-heroi:not(.bv) .lj-heroi__video { display: none; }
+[dir="rtl"] .lj-heroi__video { right: auto; left: 0; -webkit-mask-image: linear-gradient(270deg, transparent 0, #000 32%); mask-image: linear-gradient(270deg, transparent 0, #000 32%); }
+.lj-heroi.bv-on .lj-heroi__video { opacity: 1; }
+.lj-heroi.bv--moldura .lj-heroi__video { top: 50%; right: clamp(28px, 9%, 130px); height: 88%; transform: translateY(-50%); border-radius: 22px; border: 5px solid #0a0c15; box-shadow: 0 0 0 1px rgba(255, 255, 255, .22), 0 24px 50px -18px #000; background: #0a0c15; -webkit-mask-image: none; mask-image: none; }
+[dir="rtl"] .lj-heroi.bv--moldura .lj-heroi__video { right: auto; left: clamp(28px, 9%, 130px); }
+.lj-heroi__pausa { position: absolute; right: 14px; bottom: 14px; z-index: 1; width: 38px; height: 38px; display: grid; place-items: center; padding: 0; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .3); background: rgba(6, 8, 16, .62); color: #fff; cursor: pointer; }
+.lj-heroi__pausa[hidden] { display: none; }
+.lj-heroi__pausa svg { fill: currentColor; }
+.lj-heroi__pausa:hover { background: rgba(6, 8, 16, .85); }
+.lj-heroi__pausa:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+[dir="rtl"] .lj-heroi__pausa { right: auto; left: 14px; }
+.lj-heroi__ic-toca, .lj-heroi__pausa.is-pausado .lj-heroi__ic-pausa { display: none; }
+.lj-heroi__pausa.is-pausado .lj-heroi__ic-toca { display: block; }
+@media (prefers-reduced-motion: reduce) { .lj-heroi.bv::before, .lj-heroi__video { transition: none; } }
 
 /* ---------- trilhos (carrossel, categorias, galeria, similares) ---------- */
 .lj-faixa, .lj-carrossel { position: relative; }
@@ -279,6 +299,14 @@ a.lj-gal__item:hover img { opacity: .82; }
   .lj-heroi__in { min-height: 400px; justify-content: flex-end; gap: 8px; padding: 20px 18px 20px; }
   .lj-heroi::after, [dir="rtl"] .lj-heroi::after { background: linear-gradient(0deg, rgba(5, 7, 15, .97) 0%, rgba(5, 7, 15, .72) 46%, rgba(5, 7, 15, .05) 78%); }
   .lj-heroi__arte { object-position: 35% 30%; }
+  .lj-heroi__video, [dir="rtl"] .lj-heroi__video { top: 0; left: 0; right: 0; width: 100%; height: auto; -webkit-mask-image: linear-gradient(180deg, #000 58%, transparent 100%); mask-image: linear-gradient(180deg, #000 58%, transparent 100%); }
+  .lj-heroi.bv--empe .lj-heroi__video { height: 100%; aspect-ratio: auto; object-position: 50% 30%; -webkit-mask-image: none; mask-image: none; }
+  /* celular: o alto do banner (16:9 da largura) fica livre para o vídeo/capa; o texto começa no fim dele */
+  .lj-heroi--v { --bv-alto: calc((100vw - 32px) * .5625); }
+  .lj-heroi--v .lj-heroi__in { padding-top: calc(var(--bv-alto) - 40px); }
+  .lj-heroi--v.bv::after, [dir="rtl"] .lj-heroi--v.bv::after { background: linear-gradient(180deg, rgba(5, 7, 15, 0) 0, rgba(5, 7, 15, .1) calc(var(--bv-alto) * .52), rgba(5, 7, 15, .84) calc(var(--bv-alto) * .86), rgba(5, 7, 15, .95) var(--bv-alto), rgba(5, 7, 15, .97) 100%); }
+  .lj-heroi__pausa, [dir="rtl"] .lj-heroi__pausa { top: 12px; bottom: auto; right: 12px; left: auto; width: 40px; height: 40px; }
+  [dir="rtl"] .lj-heroi__pausa { right: auto; left: 12px; }
   .lj-heroi__logo img { width: min(280px, 72vw); }
   .lj-heroi__txt { font-size: 14px; }
   .lj-heroi__bts { width: 100%; }

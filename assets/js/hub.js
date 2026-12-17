@@ -471,7 +471,13 @@
     if (vivoPedido || !VIVO_V) return; vivoPedido = true;
     var s = d.createElement('script'); s.src = '/assets/js/hub-vivo.js?v=' + VIVO_V; s.async = true; d.head.appendChild(s);
   }
-  var osDois = function () { carregaApp(); carregaVivo(); };
+  // BANNER COM VÍDEO (17/12/2026): o gameplay do banner de destaque só entra depois do load (hub-banner-video.js)
+  function carregaBanner() {
+    var bv = d.querySelector('.lj-heroi__video[data-bv]');
+    if (!bv || bv.__pedido) return; bv.__pedido = 1;
+    var s = d.createElement('script'); s.src = '/assets/js/hub-banner-video.js?v=' + bv.getAttribute('data-bv'); s.async = true; d.head.appendChild(s);
+  }
+  var osDois = function () { carregaApp(); carregaVivo(); carregaBanner(); };
   var ocioso = function () { if (W.requestIdleCallback) W.requestIdleCallback(osDois, { timeout: 4000 }); else setTimeout(osDois, 1500); };
   if (d.readyState === 'complete') ocioso(); else W.addEventListener('load', ocioso);
 
