@@ -1,0 +1,175 @@
+/* ===== VITRINE DE DORAMAS (js/streaming.js): destaque no topo + fileiras de capas 16:9. Identidade MEGAKPOP. =====
+   A tela não rola: o destaque encolhe com a altura do quadro e só a área das fileiras rola (vertical) e cada fileira (horizontal). */
+#s-dorama{overflow:hidden}
+body.mp-on #s-dorama{padding-bottom:0}
+.dst{position:relative;z-index:2;flex:1 1 0;min-height:0;display:flex;flex-direction:column;--gut:clamp(12px,3vw,56px);--cw:clamp(150px,17.5vw,300px);font-size:clamp(13px,1.9vmin,19px)}
+.dst-pbar{display:block;height:6px;border-radius:99px;background:rgba(0,0,0,.6);overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
+.dst-pbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#FF007F,#FFE500)}
+.dst-tag{display:inline-block;background:#FFE500;color:#000;border:2px solid #000;border-radius:999px;padding:.15em .7em;font-weight:900;font-size:.78em;white-space:nowrap}
+
+/* ---- destaque ---- */
+.dst-bill{position:relative;flex:none;height:clamp(124px,40dvh,520px);overflow:hidden;isolation:isolate;background:radial-gradient(120% 120% at 80% 30%,var(--mc,#FF007F),#14063a 70%)}
+.dst-bill-art{position:absolute;inset:-2%;transform:translate(calc(var(--px,0)*-14px),calc(var(--py,0)*-8px));transition:transform .5s ease-out;z-index:-2}
+.dst-bill-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:82% 28%;animation:dstzoom 24s ease-in-out infinite alternate;transform-origin:78% 40%}
+@keyframes dstzoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+[dir=rtl] .dst-bill-art{scale:-1 1}
+.dst-bill::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,6,19,.97) 0%,rgba(13,6,19,.82) 30%,rgba(13,6,19,.25) 56%,transparent 70%),linear-gradient(0deg,#0d0613 0%,rgba(13,6,19,.3) 26%,transparent 48%)}
+[dir=rtl] .dst-bill::before{background:linear-gradient(270deg,rgba(13,6,19,.97) 0%,rgba(13,6,19,.82) 30%,rgba(13,6,19,.25) 56%,transparent 70%),linear-gradient(0deg,#0d0613 0%,rgba(13,6,19,.3) 26%,transparent 48%)}
+.dst-bill::after{content:"";position:absolute;inset:auto 0 0;height:4px;background:linear-gradient(90deg,#FF007F,#FFE500,#8955F7);z-index:1}
+.dst-bill-tx{position:absolute;inset-inline-start:var(--gut);bottom:clamp(10px,3.2dvh,40px);width:min(58%,680px);display:flex;flex-direction:column;align-items:flex-start;gap:clamp(2px,.9dvh,10px);text-align:start}
+.dst-bill-tx > *{margin:0}
+.dst-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dst-kick{font-weight:900;font-size:.82em;letter-spacing:.06em;text-transform:uppercase;color:#FF85C5;text-shadow:0 1px 0 #000}
+.dst-bill h2{font-size:clamp(20px,6.4dvh,58px);line-height:1.02}
+.dst-bt{font-weight:900;color:#FFE500;font-size:clamp(14px,3.1dvh,28px);line-height:1.15;text-shadow:0 2px 0 #000}
+.dst-bl{font-size:clamp(12px,2.1dvh,18px);line-height:1.4;opacity:.95;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 3px #000;max-width:46em}
+.dst-bp{display:flex;align-items:center;gap:8px;width:min(100%,320px)}
+.dst-bp .dst-pbar{flex:1}.dst-bp small{font-weight:900;white-space:nowrap}
+.dst-bbtn{display:flex;flex-wrap:wrap;gap:clamp(6px,1vw,12px);margin-top:clamp(2px,.8dvh,8px)!important}
+.dst-bbtn .btn{font-size:clamp(13px,2.5dvh,20px);min-height:clamp(36px,6.4dvh,54px);padding-block:0;white-space:nowrap}
+
+/* ---- fileiras ---- */
+.dst-rows{flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:clamp(6px,1.4dvh,14px) 0 calc(14px + var(--mp-h,0px));scrollbar-width:thin;scrollbar-color:#ff007f66 transparent;outline:0}
+.dst-row{margin:0 0 clamp(6px,1.6dvh,18px)}
+.dst-row h3{margin:0 var(--gut) 2px;font-size:clamp(15px,2.7vmin,25px);text-align:start}
+.dst-tw{position:relative}
+.dst-track{display:flex;gap:clamp(8px,1.1vw,16px);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scroll-padding-inline:var(--gut);padding:8px var(--gut) 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.dst-track::-webkit-scrollbar{display:none}
+.dst-track > div{flex:0 0 var(--cw);min-width:0;scroll-snap-align:start}
+.dst-card{display:block;width:100%;padding:0;border:0;background:none;color:#fff;font:inherit;text-align:start;cursor:pointer;transition:transform .2s cubic-bezier(.3,1.5,.5,1)}
+.dst-card:hover{transform:translateY(-4px)}
+.dst-card:focus-visible{outline:0}
+.dst-card:focus-visible .dst-cv{box-shadow:0 0 0 3px #FFE500,0 0 0 6px #000,0 6px 0 6px #000}
+.dst-cv{position:relative;display:block;aspect-ratio:16/9;border:3px solid #000;border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px #fff,0 5px 0 2px #000;background:linear-gradient(135deg,var(--mc,#FF007F),var(--mc2,#3b0f6e) 60%,#14063a)}
+.dst-cv img{display:block;width:100%;height:100%;object-fit:cover}
+.dst-cv .dst-pbar{position:absolute;inset:auto 6px 6px}
+.dst-badge{position:absolute;top:6px;inset-inline-start:6px;max-width:calc(100% - 12px);background:#000c;color:#fff;border:2px solid #fff;border-radius:999px;padding:1px 8px;font-size:.72em;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dst-badge.fav{background:#FFE500;color:#000;border-color:#000}
+.dst-badge.new{background:#FF007F;border-color:#000}
+.dst-badge.soon{background:#8955F7;border-color:#000}
+.dst-nm{display:block;padding:8px 2px 0;line-height:1.2}
+.dst-nm b{display:block;font-weight:900;font-size:1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dst-nm small{display:block;font-size:.82em;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dst-card.lock{cursor:default}
+.dst-card.lock:hover{transform:none}
+.dst-card.lock .dst-cv img{filter:blur(5px) brightness(.4) saturate(.55);transform:scale(1.12)}
+.dst-lock{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(22px,3.2vw,44px);filter:drop-shadow(0 2px 0 #000)}
+.dst-arr{position:absolute;top:8px;bottom:calc(12px + 2.6em);width:clamp(34px,3.6vw,56px);z-index:3;border:0;padding:0;color:#fff;font-size:clamp(26px,3vw,44px);font-weight:900;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s;background:linear-gradient(90deg,rgba(13,6,19,.92),transparent);text-shadow:0 2px 0 #000}
+.dst-arr.prev{inset-inline-start:0}
+.dst-arr.next{inset-inline-end:0;background:linear-gradient(270deg,rgba(13,6,19,.92),transparent)}
+[dir=rtl] .dst-arr{transform:scaleX(-1)}
+.dst-tw:hover .dst-arr:not([disabled]),.dst-arr:focus-visible{opacity:1}
+.dst-arr:hover{color:#FFE500}
+.dst-tw.noscroll .dst-arr{display:none}
+@media (hover:none){.dst-arr{display:none}}
+
+/* ---- pré-venda (cartão existente de js/preventa.js): entra como mais uma fileira, sem passar dos episódios ---- */
+.dst-plus{opacity:.96}
+.dst-pvslot{padding:6px var(--gut) 4px}
+.dst-pvslot .pv-card{width:min(100%,clamp(300px,46vw,560px));margin:0}
+
+/* ---- cartão expandido ---- */
+.dst-pop{position:absolute;z-index:20;background:#170a26;color:#fff;border:3px solid #000;border-radius:16px;overflow:hidden;box-shadow:0 0 0 2px #fff,0 8px 0 2px #000,0 20px 44px rgba(0,0,0,.7);transform-origin:50% 40%}
+.dst-pop.in{animation:dstpop .2s cubic-bezier(.3,1.4,.5,1) both}
+.dst-pop.kb{pointer-events:none}
+@keyframes dstpop{from{opacity:0;transform:scale(.82)}}
+.dst-pop-cv{position:relative;display:block;width:100%;padding:0;border:0;border-bottom:3px solid #000;aspect-ratio:16/9;cursor:pointer;background:#14063a}
+.dst-pop-cv img{display:block;width:100%;height:100%;object-fit:cover}
+.dst-pop-cv .dst-pbar{position:absolute;inset:auto 8px 8px}
+.dst-pop-go{position:absolute;inset-inline-end:10px;bottom:10px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#FFE500;color:#000;border:3px solid #000;font-size:16px;box-shadow:0 3px 0 #000}
+.dst-pop-cv .dst-pbar + .dst-pop-go,.dst-pop-cv .dst-pbar ~ .dst-pop-go{bottom:20px}
+.dst-pop-b{padding:10px 12px 12px;display:grid;gap:3px;text-align:start;font-size:clamp(13px,1.7vmin,16px)}
+.dst-pop-b b{font-weight:900;font-size:1.08em}
+.dst-pop-t{color:#FFE500;font-weight:900;line-height:1.2}
+.dst-meta{margin:2px 0;font-size:.84em;font-weight:700;color:#FF85C5}
+.dst-log{margin:0;font-size:.88em;line-height:1.35;opacity:.92;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.dst-pop-a{display:flex;gap:8px;margin-top:8px}
+.dst-pop-a .dst-pop-play{flex:1}
+.dst-pop-a .dst-pop-info{flex:none;min-width:44px}
+
+/* ---- detalhes do episódio ---- */
+.dst-modal{position:fixed;inset:0;z-index:9000;display:grid;place-items:center;padding:clamp(8px,2.6vmin,30px);background:rgba(8,3,14,.82);backdrop-filter:blur(4px);animation:dstfade .2s both}
+@keyframes dstfade{from{opacity:0}}
+.dst-sheet{position:relative;width:min(100%,880px);max-height:100%;display:flex;flex-direction:column;overflow:hidden;background:#170a26;color:#fff;border:4px solid #000;border-radius:22px;box-shadow:0 0 0 3px #fff,0 10px 0 3px #000;animation:dstpop .25s cubic-bezier(.3,1.4,.5,1) both;font-size:clamp(14px,2vmin,18px)}
+.dst-m-x{position:absolute;top:10px;inset-inline-end:10px;z-index:3;width:44px;height:44px;border-radius:50%;border:3px solid #000;background:#fff;color:#000;font-weight:900;font-size:18px;cursor:pointer;box-shadow:0 3px 0 #000}
+.dst-m-x:focus-visible,.dst-modal .btn:focus-visible,.dst-bbtn .btn:focus-visible{outline:3px solid #FFE500;outline-offset:3px}
+.dst-m-cv{position:relative;flex:none;height:min(36dvh,calc(min(100vw,880px)*.5));background:#14063a;border-bottom:4px solid #000}
+.dst-m-cv img{display:block;width:100%;height:100%;object-fit:cover;object-position:70% 28%}
+.dst-m-cv .dst-tag{position:absolute;inset-inline-start:14px;bottom:14px}
+.dst-m-cv .dst-pbar{position:absolute;inset:auto 0 0;border-radius:0;height:7px}
+.dst-m-b{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:clamp(12px,2.4vmin,22px) clamp(14px,3vmin,28px) clamp(14px,3vmin,26px);text-align:start;scrollbar-width:thin;scrollbar-color:#ff007f66 transparent}
+.dst-m-b h2{margin:0;font-size:clamp(22px,4.6vmin,40px);line-height:1.05}
+.dst-m-b .dst-bt{margin:2px 0 0;font-size:clamp(15px,2.8vmin,24px)}
+.dst-m-b h3{margin:16px 0 6px;font-size:1.06em;font-weight:900;color:#FF85C5}
+.dst-m-b h3 small{font-weight:700;color:#fff;opacity:.85}
+.dst-m-syn{margin:0;line-height:1.5}
+.dst-m-how{margin:6px 0 0;font-weight:900;color:#FFE500;font-size:.92em}
+.dst-m-act{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 2px}
+.dst-fin{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}
+.dst-fin li{display:flex;align-items:center;gap:10px;padding:8px 12px;border:3px solid #000;border-radius:14px;background:#2a0f44;box-shadow:0 3px 0 #000}
+.dst-fin li > span:first-child{font-size:1.5em;flex:none}
+.dst-fin li b{display:block;font-weight:900;line-height:1.2}
+.dst-fin li small{display:block;opacity:.8;font-size:.82em}
+.dst-fin li.ok{background:linear-gradient(110deg,var(--mc,#FF007F),#3b0f6e 85%)}
+.dst-fin li.no{border-style:dashed;opacity:.8}
+.dst-fin li.no b{letter-spacing:.2em}
+
+/* ---- cartão do dorama no hub com a capa do episódio ---- */
+.dcard .dc-cv{display:block;width:clamp(92px,17vw,170px);aspect-ratio:16/9;border:3px solid #000;border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px #fff;background:#14063a;flex:none}
+.dcard .dc-cv img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* ---- celular em pé ---- */
+@media (max-aspect-ratio:1/1){
+  .dst{--cw:clamp(140px,44vw,240px)}
+  .dst-bill{height:clamp(190px,40dvh,62vw)}
+  .dst-bill-art img{object-position:74% 20%}
+  .dst-bill::before{background:linear-gradient(0deg,#0d0613 4%,rgba(13,6,19,.88) 34%,rgba(13,6,19,.2) 62%,transparent 78%)}
+  [dir=rtl] .dst-bill::before{background:linear-gradient(0deg,#0d0613 4%,rgba(13,6,19,.88) 34%,rgba(13,6,19,.2) 62%,transparent 78%)}
+  .dst-bill-tx{width:calc(100% - var(--gut)*2);bottom:10px;gap:3px}
+  .dst-bill h2{font-size:clamp(22px,7vw,34px)}
+  .dst-bt{font-size:clamp(14px,4.2vw,20px)}
+  .dst-bl{font-size:13px;-webkit-line-clamp:2}
+  .dst-bbtn .btn{font-size:15px;min-height:42px}
+  .dst-m-cv{height:min(30dvh,56vw)}
+}
+/* ---- quadro baixo e largo (quadro do Hub no PC, celular deitado): o destaque encolhe e sobra altura para as fileiras ---- */
+@media (min-aspect-ratio:1/1) and (max-height:620px){
+  .dst{--cw:clamp(132px,19vw,230px)}
+  .dst-bill{height:clamp(112px,36dvh,230px)}
+  .dst-bl{-webkit-line-clamp:2}
+  .dst-kick{display:none}
+  .dst-nm{padding-top:6px}
+  .dst-sheet{flex-direction:row;width:min(100%,980px);height:100%}
+  .dst-m-cv{height:auto;width:44%;border-bottom:0;border-inline-end:4px solid #000}
+  .dst-m-b h3{margin-top:10px}
+}
+@media (min-aspect-ratio:1/1) and (max-height:430px){
+  .dst-bill{height:clamp(104px,33dvh,150px)}
+  .dst-bl,.dst-bp small{display:none}
+  .dst-bill h2{font-size:clamp(18px,5.6dvh,26px)}
+  .dst-bt{font-size:clamp(12px,3.4dvh,16px)}
+  .dst-bbtn .btn{min-height:32px;font-size:13px}
+  .dst-row h3{font-size:14px}
+}
+html.lite .dst-bill-art img{animation:none}
+@media (prefers-reduced-motion:reduce){.dst-bill-art img{animation:none!important}.dst-bill-art{transform:none!important;transition:none}.dst-card,.dst-pop.in,.dst-sheet,.dst-modal{transition:none;animation:none!important}}
+@media (min-aspect-ratio:1/1) and (max-height:520px){
+  .dst-bill{height:clamp(112px,40dvh,200px)}
+  .dst-bl{display:none}
+  .dst-bill-tx{bottom:8px;gap:2px}
+}
+/* cartão expandido em quadro baixo: capa à esquerda, texto à direita */
+.dst-pop{max-height:calc(100% - 12px)}
+.dst-pop.lado{display:grid;grid-template-columns:44% 1fr;align-items:stretch}
+.dst-pop.lado .dst-pop-cv{aspect-ratio:auto;height:100%;min-height:120px;border-bottom:0;border-inline-end:3px solid #000}
+.dst-pop.lado .dst-pop-b{padding:8px 10px;align-content:center}
+.dst-pop.lado .dst-log{-webkit-line-clamp:3}
+/* a pré-venda entra do tamanho de um cartão da vitrine (sem passar dos episódios grátis) */
+.dst-pvslot .pv-card{zoom:.6}
+@media (max-aspect-ratio:1/1){.dst-pvslot .pv-card{zoom:.74;width:100%}}
+@media (min-aspect-ratio:1/1) and (max-height:620px){
+  .dst-pvslot .pv-card{zoom:.5}
+  .dst-m-act .btn.big{font-size:16px;min-height:42px;padding:6px 22px}
+  .dst-m-act{margin:8px 0 0}
+  .dst-m-b h2{font-size:clamp(20px,6dvh,30px)}
+}

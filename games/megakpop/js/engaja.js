@@ -23,9 +23,8 @@ const Eng = {
   doramaCard(where) {
     const fav = this.fav(); if (!fav) return null;
     const id = this.epDone(fav) ? this.nextEp(fav) : fav, m = memberOf(id);
-    const el = h(`<button class="dcard" type="button" data-dcard="${where}" style="--mc:${m.color};--mc2:${m.color2}"><span class="dc-art"></span><span class="dc-tx"><b class="sticker">🎬 ${esc(t('dcard_title', { name: m.name }))}</b><small>${esc(t('dcard_sub'))}</small></span><span class="dc-go" aria-hidden="true">▶</span></button>`);
-    $('.dc-art', el).appendChild(memberEl(m.id, 'feliz', 84, false));
-    el.onclick = () => { this.ev('dorama_cartao_clic', { a: where, b: id }); go('play', id); };
+    const el = h(`<button class="dcard" type="button" data-dcard="${where}" style="--mc:${m.color};--mc2:${m.color2}"><span class="dc-cv"><img alt="" decoding="async" src="img/dorama/capas/${id}-480.webp?v=1" onerror="this.parentElement.classList.add('semcapa')"></span><span class="dc-tx"><b class="sticker">🎬 ${esc(t('dcard_title', { name: m.name }))}</b><small>${esc(t('dcard_sub'))}</small></span><span class="dc-go" aria-hidden="true">▶</span></button>`);
+    el.onclick = () => { this.ev('dorama_cartao_clic', { a: where, b: id }); try { Dorama.resumeNext = id; } catch (e) { } go('play', id); };   // retoma de onde parou, se parou no meio
     this.ev('dorama_cartao_visto', { a: where, b: id });
     return el;
   },
@@ -71,8 +70,10 @@ const Eng = {
   dn: 0,
   prog(el, sid, first) {
     const P = Screens.play; if (!P.byId || !P.byId[sid]) return;
-    this.dn = first ? 1 : this.dn + 1;
+    this.dn = first ? (Dorama.startN || 1) : this.dn + 1;
     const x = this.dn, y = x + this.remaining(P.byId, sid);
+    // guarda onde a jogadora está (fileira "Continuar jogando" da vitrine); o final apaga
+    try { if (!P.byId[sid].final) { const s = Store.get(); s.dprog = s.dprog || {}; s.dprog[Dorama.ep] = { sid, x, y, am: Dorama.vars.amizade || 0, t: Date.now() }; Store.save(); } } catch (e) { }
     let bar = $('.dprog', el);
     if (!bar) { bar = h(`<div class="dprog" role="progressbar" aria-valuemin="1"><i></i><span></span></div>`); const sc = $('#sc', el); sc.parentElement.insertBefore(bar, sc); }
     bar.setAttribute('aria-valuenow', x); bar.setAttribute('aria-valuemax', y);
@@ -147,19 +148,6 @@ const Eng = {
       const home = $('.topbar [data-go="open"]', el);
       if (home) home.addEventListener('click', () => { if ((s.plays || 0) > 0) setTimeout(() => toast(esc(t('tomorrow_card'))), 500); });
     } catch (e) { console.warn('hub eng', e); }
-    return r;
-  };
-}
-
-// ----- lista de doramas: episódio do favorito em destaque -----
-{
-  const od = Screens.dorama.enter;
-  Screens.dorama.enter = function (el) {
-    const r = od.apply(this, arguments);
-    try {
-      const fav = Eng.fav(), tile = fav && $(`.epgrid [data-arg="${fav}"]`, el);
-      if (tile) { tile.classList.add('favep'); $('b', tile)?.insertAdjacentHTML('beforebegin', `<span class="favtag">💜 ${esc(t('your_fav'))}</span>`); }
-    } catch (e) { }
     return r;
   };
 }

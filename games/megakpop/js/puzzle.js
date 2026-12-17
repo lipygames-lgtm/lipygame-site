@@ -14,7 +14,7 @@ const PZ_PAR = { 3: 60, 4: 150, 5: 300, 6: 540 };   // segundos para 3 estrelas
 const PZ = {
   st() { const s = Store.get(); s.puzzle = s.puzzle || { done: {}, best: {} }; s.puzzle.done = s.puzzle.done || {}; s.puzzle.best = s.puzzle.best || {}; return s.puzzle; },
   T(k, v) { const x = t(k, v); return x === k ? k : x; },
-  src(id, small) { return 'img/puzzle/' + id + (small ? '-s' : '') + '.webp?v=1'; },
+  src(id, small) { return 'img/puzzle/' + id + (small ? '-s' : '') + '.webp?v=2'; },
   big() { return Math.min(innerWidth, innerHeight * 1.5) > 560 && !LITE; },
   doneCount() { return Object.keys(this.st().done).length; },
   diamond() { try { return typeof Trilha !== 'undefined' && Trilha.D && Trilha.D.games.puzzle && Trilha.lv('puzzle') >= 4; } catch (e) { return false; } },

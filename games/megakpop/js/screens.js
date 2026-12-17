@@ -275,7 +275,7 @@ Screens.ocean = {
       <div class="row"><button class="btn purple big" id="light">💜 ${t('ocean_light')}</button><button class="btn" id="oshare">📤 ${t('share')}</button></div><p class="muted" style="font-size:12px">${t('ocean_note')}</p></div>`;
     const cv = $('#ocv', el), c = cv.getContext('2d'); let tt = 0, run = true, lit = Math.min(d.total, 600);
     const pts = Array.from({ length: LITE ? 260 : 600 }, (_, i) => ({ x: Math.random(), y: Math.random(), ph: Math.random() * 6 }));
-    const fit = () => { const r = cv.getBoundingClientRect(), k = Math.min(devicePixelRatio || 1, 2); cv.width = r.width * k; cv.height = r.height * k; }; fit();
+    const fit = () => { const r = cv.getBoundingClientRect(), k = Math.min(devicePixelRatio || 1, 2); cv.width = r.width * k; cv.height = r.height * k; }; fit(); this._rs = () => { if (current === 'ocean') fit(); }; addEventListener('mk:resize', this._rs);
     const loop = () => { if (!run) return; tt += .03; const W = cv.width, H = cv.height; c.clearRect(0, 0, W, H);
       for (let i = 0; i < pts.length; i++) { const p = pts[i]; const y = H * (.35 + p.y * .65) + Math.sin(tt * 2 + p.x * 12 + p.ph) * 8 * (1 - p.y * .5); const x = W * p.x; const on = i < lit; const a = on ? .5 + .5 * Math.sin(tt * 3 + p.ph) : .12; const r = (1.5 + p.y * 4) * (W / 900);
         c.fillStyle = on ? `rgba(${170 + 60 * Math.sin(p.ph)},120,255,${a})` : `rgba(255,255,255,${a})`; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); if (on && !LITE) { c.fillStyle = `rgba(137,85,247,${a * .25})`; c.beginPath(); c.arc(x, y, r * 3, 0, 7); c.fill(); } }
@@ -284,5 +284,5 @@ Screens.ocean = {
     $('#light', el).onclick = async e => { const s = Store.get(); if (s.lastLight === todayKey()) { toast(t('ocean_once')); return; } s.lastLight = todayKey(); const r = await OceanAPI.add(5); lit = Math.min(r.total, 600); $('#otot', el).textContent = r.total; FX.burst(e.clientX, e.clientY, 40, { colors: ['#8955F7', '#C4A8FF', '#fff'], shape: 'heart' }); Sfx.sparkle(); addStars(5); if (RM) loop(); };
     $('#oshare', el).onclick = async () => shareCanvas(await resultCard({ title: t('ocean'), big: String(Store.get().ocean), lines: [t('ocean_share_line')], color: '#8955F7' }), 'oceano-roxo');
   },
-  leave() { this.stop && this.stop(); }
+  leave() { this.stop && this.stop(); if (this._rs) removeEventListener('mk:resize', this._rs); }
 };

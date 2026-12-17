@@ -79,3 +79,83 @@ html.fit-list .screen.on .wrap{padding-bottom:24px}
   .result #rcomp{transform:scale(.8);margin:-10px 0}
   .result .sharebox{margin-top:8px;padding:10px}
 }
+/* player aberto em quadro deitado e baixo (quadro do Hub no PC, notebook): nada de rolar a tela inteira.
+   Esquerda = disco + controles; direita = a playlist ocupando a altura toda, com rolagem só nela. */
+@media (orientation:landscape) and (max-height:820px){
+  .mpfull{overflow:hidden}
+  .mpfull .mpf-in{height:100dvh;box-sizing:border-box;display:flex;flex-direction:column;padding:8px 16px 10px}
+  .mpfull .mpf-main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:repeat(7,auto) 1fr;column-gap:22px;row-gap:clamp(2px,.9dvh,8px);align-items:center}
+  .mpfull .mpf-left,.mpfull .mpf-right{display:contents}
+  .mpfull .mpf-main > * > *{grid-column:1;min-width:0}
+  .mpfull #mpviz{display:none}
+  .mpfull .mpf-disc{justify-self:center;width:clamp(84px,calc(100dvh - 350px),260px);height:clamp(84px,calc(100dvh - 350px),260px);aspect-ratio:auto}
+  .mpfull .mpf-disc .mp-disc{font-size:clamp(22px,7dvh,64px)}
+  .mpfull .mpf-right h2{margin:0;text-align:center;font-size:clamp(17px,4.6dvh,28px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mpfull .mpf-sub{margin:0;text-align:center;font-size:clamp(11px,2.8dvh,14px)}
+  .mpfull .mpf-seekrow,.mpfull .mpf-volrow,.mpfull .mpf-ctl{margin:0}
+  .mpfull .mpf-seekrow input,.mpfull .mpf-volrow input{height:clamp(18px,5dvh,28px)}
+  .mpfull .mpf-b{width:clamp(36px,9.5dvh,52px);height:clamp(36px,9.5dvh,52px);min-height:0;font-size:clamp(14px,4dvh,20px)}
+  .mpfull .mpf-b.big{width:clamp(46px,12.5dvh,72px);height:clamp(46px,12.5dvh,72px);min-height:0;font-size:clamp(18px,5.2dvh,28px)}
+  .mpfull #mpf-fav{justify-self:center;min-height:0;padding-block:clamp(4px,1.3dvh,10px)}
+  .mpfull .mpf-main > * > .mpf-lh{grid-column:2;grid-row:1;margin:0;align-self:start;line-height:30px}
+  .mpfull .mpf-main > * > .mpf-list{grid-column:2;grid-row:1 / -1;margin-top:36px;align-self:stretch;contain:size;max-height:none;min-height:0;overflow-y:auto;overscroll-behavior:contain;align-content:start}
+}
+/* player aberto no celular em pé: tela fixa, disco menor e a playlist ocupa o resto (rolagem só na lista) */
+@media (orientation:portrait){
+  .mpfull{overflow:hidden}
+  .mpfull .mpf-in{height:100dvh;box-sizing:border-box;display:flex;flex-direction:column;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+  .mpfull .mpf-main{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
+  .mpfull .mpf-left{gap:6px}
+  .mpfull .mpf-disc{width:min(46vw,24dvh);height:min(46vw,24dvh);aspect-ratio:auto}
+  .mpfull .mpf-disc .mp-disc{font-size:min(10vw,6dvh,56px)}
+  .mpfull #mpviz{width:100%;height:clamp(18px,4dvh,40px)}
+  .mpfull .mpf-right{flex:1;min-height:0;display:flex;flex-direction:column}
+  .mpfull .mpf-right h2{font-size:clamp(20px,5.5vw,28px)}
+  .mpfull .mpf-sub{margin-bottom:4px}
+  .mpfull .mpf-seekrow,.mpfull .mpf-volrow,.mpfull .mpf-ctl{margin:clamp(2px,.8dvh,8px) 0}
+  .mpfull .mpf-b{width:clamp(40px,6.4dvh,52px);height:clamp(40px,6.4dvh,52px);min-height:0}
+  .mpfull .mpf-b.big{width:clamp(54px,8.6dvh,72px);height:clamp(54px,8.6dvh,72px);min-height:0}
+  .mpfull #mpf-fav{align-self:flex-start}
+  .mpfull .mpf-lh{margin:8px 0 4px}
+  .mpfull .mpf-list{flex:1;min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain;align-content:start}
+}
+/* o modo compacto do mini-player (body.mp-cpt) não pode encolher o disco do player aberto */
+.mpfull .mpf-disc .mp-disc{width:100%;height:100%}
+/* hub em quadro deitado: desafio da semana e cartão do dorama lado a lado (sobra altura para os blocos crescerem) */
+@media (orientation:landscape) and (min-width:700px){
+  #s-hub .wrap{display:flex;flex-wrap:wrap;column-gap:14px;align-items:stretch;align-content:flex-start}
+  #s-hub .wrap > *{flex:0 0 100%;min-width:0;box-sizing:border-box}
+  #s-hub .wrap > .wkbox,#s-hub .wrap > .dcard{flex:1 1 340px;max-width:none;margin:0 0 12px}
+}
+/* hub deitado: a companheira ocupa a altura dos blocos (não empurra a tela para baixo nem obriga tudo a encolher) */
+@media (orientation:landscape) and (min-width:900px),(orientation:landscape) and (max-height:620px){
+  #s-hub .hubgrid{align-items:stretch}
+  #s-hub .hubtop{position:relative;top:auto;display:flex;flex-direction:column;align-items:center;gap:8px;min-height:230px;margin:0}
+  #s-hub #comp{flex:1 1 0;min-height:0;width:100%;display:grid;place-items:center;container-type:size}
+  #s-hub #comp .mbr{--sz:min(96cqw,72cqh)!important;height:calc(var(--sz)*4/3);grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+  #s-hub #comp .mbr img,#s-hub #comp .mbr svg{min-height:0;min-width:0;height:100%}
+  #s-hub .hubtop .bubble{flex:none;align-self:center}
+}
+@media (orientation:landscape) and (max-height:620px){
+  #s-hub .hubgrid{grid-template-columns:minmax(118px,17%) 1fr}
+  #s-hub .grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+  #s-hub .hubtop{min-height:170px}
+  #s-hub .hubtop .bubble{font-size:12px;padding:6px 10px}
+}
+/* quadro grande (monitor largo, tela cheia): o resultado também fica em 2 colunas, para crescer em vez de virar uma coluna comprida */
+@media (orientation:landscape) and (min-width:1100px) and (min-height:821px){
+  .result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 22px;align-items:start;max-width:1180px;margin:0 auto}
+  .result > *{grid-column:1}
+  .result > .sharebox,.result > .trbox,.result > .trday,.result > .dcard,.result > #rcomp{grid-column:2;grid-row:span 2}
+  .result .tmrw,.result .sh-cta{display:none}
+  .sharebox .sh-hint{display:none}
+  .sharebox{margin:4px 0}
+}
+/* quadro baixo: o cartão do dorama (com a capa do episódio) volta a aparecer, ao lado do desafio da semana */
+@media (orientation:landscape) and (min-width:700px) and (max-height:620px){
+  #s-hub .wrap > .dcard{display:grid;padding:4px 10px;margin:0 0 6px;border-width:3px;border-radius:16px}
+  #s-hub .wrap > .dcard b{font-size:15px}
+  #s-hub .wrap > .dcard .dc-cv{width:74px;border-width:2px;border-radius:8px}
+  #s-hub .wrap > .dcard .dc-go{transform:scale(.8)}
+  #s-hub .wrap > .wkbox{margin:0 0 6px}
+}

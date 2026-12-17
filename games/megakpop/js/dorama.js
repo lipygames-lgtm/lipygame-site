@@ -25,16 +25,7 @@ const Dorama = {
   fill(str) { return String(str || '').replace(/\{(\w+)\}/g, (_, k) => this.vars[k] ?? ''); },
   sceneBg(cen) { const m = SCENE_MAP.find(x => x[0].test(cen || '')); return { file: m[1], color: m[2], ico: m[3] }; }
 };
-Screens.dorama = {
-  enter(el) {
-    const s = Store.get();
-    el.innerHTML = `<div class="stagebg"><div class="dots"></div></div>${topbar(t('doramas'))}<div class="wrap"><h2 class="title sticker">🎬 ${t('doramas')}</h2><p class="sub">${t('doramas_sub')}</p>
-      <div class="grid epgrid">${MEMBERS.map((m, i) => { const d = s.doramas[m.id]; return `<button class="tile" style="--c1:${m.color};--c2:#14063a;animation-delay:${i * .05}s" data-go="play" data-arg="${m.id}"><span class="ico">${icoImg('claquete', '🎬')}</span><b>${esc(m.name)} · Ep.1</b><small>${d ? '🏅 ' + d.length + '/4 ' + t('endings') : t('new_ep')}</small></button>`; }).join('')}</div>
-      <p class="muted center mt" id="dlnote" style="font-size:12px" hidden>${t('dorama_lang_note')}</p></div>`;
-    Dorama.checkAll().then(ok => { const n = el.querySelector('#dlnote'); if (n) n.hidden = ok; });
-    const fav = el.querySelector(`[data-arg="${s.profile.member}"]`); if (fav) { fav.parentElement.prepend(fav); fav.appendChild(h(`<span class="badge">💜</span>`)); }
-  }
-};
+// A lista de episódios (Screens.dorama) é a vitrine de js/streaming.js.
 // ===== Cena imersiva (visual novel): corpo inteiro como adesivo, retrato em balão, reações, ociosidade, partículas =====
 // expressão -> animação de corpo (CSS .a-*); cada uma das 12 expressões atua diferente
 const MAR = { rm: .362, jin: .395, suga: .38, 'j-hope': .447, jimin: .384, v: .399, 'jung-kook': .406 }; // largura/altura do corpo inteiro
@@ -84,6 +75,9 @@ Screens.play = {
     this.byId = Object.fromEntries(d.cenas.map(c => [c.id, c])); this.order = d.cenas.map(c => c.id);
     const tap = () => { this.sk = true; }; $('#sc', el).addEventListener('pointerdown', tap); $('#st', el).addEventListener('pointerdown', tap);
     Hub.send('fase', Sess.done + 1);
+    // "Continuar" na vitrine: volta para a cena onde a jogadora parou (com a amizade que ela tinha)
+    const rs = Dorama.resumeNext === id ? ((Store.get().dprog || {})[id] || null) : null; Dorama.resumeNext = null; Dorama.startN = 0;
+    if (rs && this.byId[rs.sid] && !this.byId[rs.sid].final) { Dorama.vars.amizade = rs.am || 0; Dorama.startN = rs.x || 1; this.show(el, rs.sid, true); return; }
     this.show(el, d.inicio, true);
   },
   wait(ms) { return new Promise(r => { const t0 = performance.now(); const k = () => { if (this.sk || performance.now() - t0 >= ms) r(); else setTimeout(k, 30); }; k(); }); },
@@ -230,7 +224,7 @@ Screens.play = {
     node.textContent = txt; node.classList.remove('typing');
   },
   ending(el, c, cast) {
-    const s = Store.get(); const f = c.final; const list = s.doramas[Dorama.ep] || []; if (!list.includes(f.tipo)) list.push(f.tipo); s.doramas[Dorama.ep] = list; Store.save();
+    const s = Store.get(); const f = c.final; const list = s.doramas[Dorama.ep] || []; if (!list.includes(f.tipo)) list.push(f.tipo); s.doramas[Dorama.ep] = list; if (s.dprog) delete s.dprog[Dorama.ep]; Store.save();
     const medal = { melhor: '🏆', bom: '💜', neutro: '🌙', pior: '🌧️' }[f.tipo] || '💜';
     const st = $('#st', el);
     const ex = { melhor: 'comemorando', bom: 'feliz', neutro: 'tranquilo', pior: 'brincalhao' }[f.tipo] || 'feliz';
@@ -247,3 +241,11 @@ Screens.play = {
   },
   leave() { this.tok++; this.clearIdle(); clearInterval(this.endLoop); try { this.pl && this.pl.destroy(); } catch (e) { } this.pl = null; }
 };
+
+// o quadro mudou de tamanho no meio da cena (tela cheia <-> quadro do Hub, celular girou): a cena se re-arruma por CSS;
+// aqui só garantimos que o que a jogadora precisa tocar (escolhas / continuar / final) continua à vista na caixa de diálogo.
+addEventListener('mk:resize', () => {
+  if (current !== 'play') return; const el = document.getElementById('s-play'); if (!el) return;
+  const alvo = el.querySelector('.taphint') || el.querySelector('#ch:not(:empty)') || el.querySelector('.ending') || el.querySelector('#falas > :last-child');
+  if (alvo) alvo.scrollIntoView({ behavior: 'auto', block: 'nearest' });
+});

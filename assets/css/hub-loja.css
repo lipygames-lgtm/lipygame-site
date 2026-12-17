@@ -434,3 +434,16 @@ a.lj-gal__item:hover img { opacity: .82; }
 .lj-fatos h2 { margin-top: 0; }
 .lj-fatos ul { margin: 10px 0 0; padding-inline-start: 20px; display: grid; gap: 6px; }
 .lj-fatos .lj-aviso { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--txt-2); font-size: 14px; }
+
+/* ---------- FUNDO POR JOGO (17/12/2026): só nas fichas de jogo (body.pg-jogo) ----------
+   A página inteira (atrás do cabeçalho, do quadro do jogo, do texto e do rodapé) ganha as cores do jogo: --f1/--f2 são
+   o c1/c2 do arcade.json já escurecidos pelo gerador (luminância ≤ 0,026 = texto do corpo com contraste AA). Camada fixa,
+   só degradê: sem imagem (nada disputa o LCP, igual em "economia de dados"), sem filtro e sem animação. */
+body.pg-jogo { background: color-mix(in srgb, var(--f1) 50%, #04060c); --txt-2: rgba(226, 236, 255, .86); --txt-3: rgba(226, 236, 255, .7); }   /* texto do corpo e rótulos apagados ganham força: AA sobre o fundo colorido */
+body.pg-jogo .aurora { background:
+  radial-gradient(95% 60% at 8% 0%, var(--f1) 0%, transparent 72%),
+  radial-gradient(85% 55% at 100% 12%, var(--f2) 0%, transparent 70%),
+  radial-gradient(90% 50% at 85% 100%, color-mix(in srgb, var(--f1) 80%, transparent) 0%, transparent 72%),
+  radial-gradient(80% 45% at 0% 78%, color-mix(in srgb, var(--f2) 85%, transparent) 0%, transparent 70%),
+  linear-gradient(180deg, color-mix(in srgb, var(--f1) 62%, #04060c) 0%, color-mix(in srgb, var(--f2) 34%, #04060c) 52%, color-mix(in srgb, var(--f1) 50%, #03050a) 100%); }
+body.pg-jogo .aurora i { display: none; }

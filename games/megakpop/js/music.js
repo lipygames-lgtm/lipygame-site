@@ -181,7 +181,7 @@ const Music = {
     document.documentElement.style.setProperty('--mp-h', v + 'px');
     if (!this._ro && window.ResizeObserver && mp) { this._ro = new ResizeObserver(() => this.syncH()); this._ro.observe(mp); addEventListener('resize', () => this.syncH()); addEventListener('orientationchange', () => setTimeout(() => this.syncH(), 300)); }
   },
-  compactFor(scr) { const calm = ['open', 'group', 'profile', 'hub', 'dates', 'packs', 'album', 'room', 'ocean', 'dorama', 'trilha', '']; document.body.classList.toggle('mp-cpt', !calm.includes(scr) || innerHeight < 560); setTimeout(() => this.syncH(), 60); },
+  compactFor(scr) { const calm = ['open', 'group', 'profile', 'hub', 'dates', 'packs', 'album', 'room', 'ocean', 'trilha', '']; document.body.classList.toggle('mp-cpt', !calm.includes(scr) || innerHeight < 560); setTimeout(() => this.syncH(), 60); },
   ui(trackChanged) {
     const tr = this.cur(), pl = this.isPlaying();
     const bar = $('#mp'); if (bar) {

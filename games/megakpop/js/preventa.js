@@ -126,8 +126,8 @@ const Preventa = {
   const S = Screens.dorama, orig = S.enter;
   S.enter = function (el) {
     const r = orig.apply(this, arguments);
-    Preventa.load().then(() => {
-      const w = el.querySelector('.wrap'), sub = w && w.querySelector('.sub'); if (!w || w.querySelector('#pv-card')) return;
+    Promise.resolve(r).then(() => Preventa.load()).then(() => {   // a vitrine monta de forma assíncrona: espera a tela existir
+      const w = el.querySelector('.dst-pvslot') || el.querySelector('.wrap'), sub = w && w.querySelector('.sub'); if (!w || w.querySelector('#pv-card')) return;
       const c = h(Preventa.cardHTML()); if (sub) sub.insertAdjacentElement('afterend', c); else w.prepend(c);
       c.onclick = () => Preventa.open();
       if (!RM && !LITE) { const po = c.querySelector('.pv-poster'); c.addEventListener('pointermove', e => { const b = c.getBoundingClientRect(); po.style.setProperty('--px', ((e.clientX - b.left) / b.width - .5).toFixed(3)); }); c.addEventListener('pointerleave', () => po.style.setProperty('--px', 0)); }
