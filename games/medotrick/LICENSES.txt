@@ -1,0 +1,4 @@
+MedoTrick - (c) 2026 Lipy Games. All rights reserved.
+
+Fonts: IM Fell English SC (Igino Marini) and Alegreya (Juan Pablo del Peral, Huerta Tipografica) - SIL Open Font License 1.1.
+Sound effects: public-domain (CC0 1.0) recordings from freesound.org, edited and mixed for this game.
