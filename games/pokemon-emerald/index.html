@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Pokémon Emerald</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body{margin:0;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at center,#282740,#090c19);color:white;font:600 14px system-ui;--u:min(5.6vw,11dvh,74px);--r:calc(var(--u)*.25)}
+canvas{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:min(62vw,130dvh);image-rendering:pixelated;border-radius:4px;box-shadow:0 0 0 3px #03040a,0 5px 22px #0007;outline:none}
+button{cursor:pointer;background:linear-gradient(#404665,#242940);color:white;border:1px solid #707490;border-bottom:3px solid #101322;border-radius:var(--r);width:var(--u);height:var(--u);font:800 calc(var(--u)*.36) system-ui;padding:0;box-shadow:0 3px 5px #0006}
+button.down{background:#ffb42c!important;color:#231326;box-shadow:0 0 10px #ff752866;transform:translateY(2px)}
+div{position:absolute;display:flex;align-items:center;justify-content:center}
+#dir{display:grid;grid-template-columns:repeat(3,var(--u));left:1%;top:52%;transform:translateY(-50%)}
+#ab{right:1.3%;top:52%;transform:translateY(-50%);gap:var(--r)}
+#ab button{border-radius:50%;height:calc(1.34 * var(--u));width:calc(1.34 * var(--u));background:linear-gradient(#ff5741,#bd153a);border-color:#ff8f73;border-bottom-color:#680d24;font-size:calc(var(--u)*.53)}
+#ab button:last-child{margin-bottom:var(--u)}
+#lr{top:max(15%,46px);left:5%;right:5%;justify-content:space-between}
+#menu{bottom:2%;left:0;right:0;gap:calc(var(--u)*.35)}
+#menu button,#lr button{width:calc(var(--u)*1.87);height:calc(.73 * var(--u));font-size:calc(.26 * var(--u));letter-spacing:.04em;border-radius:30px}
+#menu button:last-child{background:#006260;border-color:#40c6b2}
+output{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);background:#101322;padding:12px 18px;border-radius:24px;white-space:nowrap}
+@media(max-aspect-ratio:11/10){
+body{--u:min(13vw,7.3dvh)}
+canvas{width:min(97vw,76dvh);top:27%}
+#lr{top:55%;left:6%;right:6%}#dir{left:5%;top:75%}#ab{right:6%;top:75%}#menu{bottom:max(4%,env(safe-area-inset-bottom))}output{top:27%}
+}
+@media (pointer:fine), (pointer:none){body{background:#000}#dir,#lr,#ab,#menu{display:none}canvas{top:50%;width:min(100vw,150dvh);border-radius:0;box-shadow:none}}
+</style>
+<canvas tabindex="0" width="240" height="160" aria-label="Pokémon Emerald"></canvas>
+<div id="lr"><button title="A">L</button><button title="S">R</button></div>
+<div id="dir"><i></i><button>▲</button><i></i><button>◀</button><i></i><button>▶</button><i></i><button>▼</button></div>
+<div id="ab"><button title="X">B</button><button title="Z">A</button></div>
+<div id="menu"><button title="Shift">SELECT</button><button title="Enter">START</button><button title="Space">» 4×</button></div>
+<output>Pokémon Emerald…</output><script src="/games/pokemon-firered/gba.js"></script>
+<script>
+const statusBox=document.querySelector('output'),canvas=document.querySelector('canvas');
+GameBoyAdvanceKeypad.prototype.registerHandlers=function(){};
+const gba=new GameBoyAdvance(),buttons=[...document.querySelectorAll('button')],held=new Map(),taps=new Set();
+const bits=[9,8,6,5,4,7,1,0,2,3],keyMap={KeyA:0,KeyS:1,ArrowUp:2,ArrowLeft:3,ArrowRight:4,ArrowDown:5,KeyX:6,Backspace:6,KeyZ:7,KeyC:7,ShiftLeft:8,ShiftRight:8,Enter:9,NumpadEnter:9,Space:10};
+let turbo=false,ready=false,frames=0;
+function sync(){
+ const active=new Set([...held.values(),...taps]);
+ gba.keypad.currentDown=1023;
+ buttons.forEach((b,i)=>{b.classList.toggle('down',active.has(i));if(i<10&&active.has(i))gba.keypad.currentDown&=~(1<<bits[i])});
+ turbo=active.has(10);
+ if(gba.audio.context)gba.audio.masterVolume=turbo?0:1;
+}
+function press(id,i){
+ if(i===undefined||i<0){held.delete(id)}else{
+  if(i!==10&&held.get(id)!==i)taps.add(i);
+  held.set(id,i)
+ }
+ sync()
+}
+function reset(){held.clear();taps.clear();sync()}
+function audioOn(){if(gba.audio.context?.state==='suspended')gba.audio.context.resume().catch(()=>{})}
+window.addEventListener('pointerdown',e=>{
+ audioOn();canvas.focus({preventScroll:true});
+ const i=buttons.indexOf(e.target);if(i<0)return;
+ e.preventDefault();e.target.setPointerCapture(e.pointerId);press(e.pointerId,i)
+});
+window.addEventListener('pointermove',e=>{
+ const i=held.get(e.pointerId);if(i>=2&&i<=5){let j=buttons.indexOf(document.elementFromPoint(e.clientX,e.clientY));if(j>=2&&j<=5&&j!==i)press(e.pointerId,j)}
+});
+for(const ev of ['pointerup','pointercancel','lostpointercapture'])window.addEventListener(ev,e=>press(e.pointerId,-1));
+function keyboard(e){
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ const i=keyMap[e.code];if(i===undefined)return;
+ e.preventDefault();if(e.repeat)return;
+ if(e.type==='keydown')audioOn();
+ press(e.code,e.type==='keydown'?i:-1)
+}
+for(const ev of ['keydown','keyup'])window.addEventListener(ev,keyboard,true);
+window.addEventListener('blur',reset);
+window.addEventListener("message",e=>{if(e.origin!==location.origin||e.source!==parent)return;const {pfr,code}=e.data||{};if(pfr==="focus")canvas.focus({preventScroll:true});else if(pfr==="keydown"||pfr==="keyup")keyboard({type:pfr,code,preventDefault(){}})});
+window.addEventListener('contextmenu',e=>e.preventDefault());
+let last=0,credit=0,skip=false;
+const render=gba.video.renderPath,draw=render.drawScanline;
+render.drawScanline=function(y){if(!skip)draw.call(this,y)};
+function tick(now){
+ if(!document.hidden){
+  credit=Math.min(credit+(last?Math.min(50,now-last):16.75)*.0597275*(turbo?4:1),turbo?10:3);
+  while(credit>=1){
+   skip=turbo&&credit>=2;gba.advanceFrame();credit--;frames++;
+   if(taps.size){taps.clear();sync()}
+  }
+ }
+ last=now;requestAnimationFrame(tick)
+}
+document.addEventListener('visibilitychange',()=>{reset();last=credit=0;if(ready)gba.audio.pause(document.hidden)});
+async function read(url){const r=await fetch(url);if(!r.ok)throw Error(url);return r.arrayBuffer()}
+(async()=>{
+ gba.setCanvasDirect(canvas);gba.setBios(await read('/games/pokemon-firered/bios.bin'));
+ const packed=await read('cart0.bin');
+ const rom=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ if(rom.byteLength!==16777216||!gba.setRom(rom))throw Error('ROM');
+ ready=true;statusBox.hidden=true;gba.paused=false;gba.audio.pause(false);canvas.focus({preventScroll:true});requestAnimationFrame(tick);
+ parent.postMessage({lipy:'carregou'},location.origin);
+})().catch(e=>{console.error(e);statusBox.textContent='↻ Reload / Recarregar';statusBox.onclick=()=>location.reload()})
+</script></html>
