@@ -1,6 +1,6 @@
 // Keep keyboard control inside the player when the browser changes fullscreen focus.
 (() => {
- const stage=document.querySelector('.jg__tela[data-slug="pokemon-firered"]');
+ const stage=document.querySelector('.jg__tela[data-slug^="pokemon-"]');
  if(!stage)return;
  const player=()=>stage.querySelector('iframe');
  const full=()=>document.fullscreenElement===stage||document.webkitFullscreenElement===stage||stage.classList.contains('is-cheia');
@@ -17,7 +17,7 @@
  window.addEventListener('focus',()=>{if(full())restore()});
  for(const type of ['keydown','keyup'])document.addEventListener(type,e=>{
   const frame=player();
-  if(!frame||!full()||e.altKey||e.metaKey||e.ctrlKey||! /^(Arrow(Up|Down|Left|Right)|Key[AZXSC]|Space|Enter|NumpadEnter|Backspace|Shift(Left|Right))$/.test(e.code))return;
+  if(!frame||!full()||e.altKey||e.metaKey||e.ctrlKey||! /^(Arrow(Up|Down|Left|Right)|Key[AZXSCQW]|Space|Enter|NumpadEnter|Backspace|Shift(Left|Right))$/.test(e.code))return;
   e.preventDefault();
   if(!e.repeat)frame.contentWindow.postMessage({pfr:type,code:e.code},location.origin);
   focusPlayer()

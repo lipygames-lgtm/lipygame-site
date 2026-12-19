@@ -20,6 +20,7 @@ body{--u:min(13vw,7.3dvh)}
 canvas{width:min(97vw,76dvh);top:27%}
 #lr{top:55%;left:6%;right:6%}#dir{left:5%;top:75%}#ab{right:6%;top:75%}#menu{bottom:max(4%,env(safe-area-inset-bottom))}output{top:27%}
 }
+@media (pointer:fine), (pointer:none){body{background:#000}#dir,#lr,#ab,#menu{display:none}canvas{top:50%;width:min(100vw,150dvh);border-radius:0;box-shadow:none}}
 </style>
 <canvas tabindex="0" width="240" height="160" aria-label="Pokémon FireRed"></canvas>
 <div id="lr"><button title="A">L</button><button title="S">R</button></div>
