@@ -1,0 +1,61 @@
+/* MOSAICO "TODOS OS JOGOS" (19/12/2026) — só no catálogo (…/jogos-gratis/, /hub/free-games/…, 8 idiomas).
+   Grade densa de ícones quadrados (1x1) com alguns 2x2; o nome e o selo aparecem só ao passar o mouse (ou no foco do
+   teclado) e o gameplay toca dentro do cartão (hub-mosaico.js). Cores, fontes, cantos e sombras = os do Hub.
+   Interruptor: hub/dados/mosaico.json (ligado: false = layout antigo). */
+.mos-pag, .lj--mos > .lj-pag { width: 100%; max-width: 2560px; margin-inline: auto; padding-inline: clamp(12px, 2.2vw, 32px); }
+.mos-cab { display: grid; justify-items: start; gap: 6px; padding: clamp(14px, 2vw, 22px) 0 0; }
+.mos-cab .olho { font-size: 10.5px; }
+.mos-cab h1 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); padding-bottom: .06em; background: linear-gradient(115deg, #fff 0%, #a8f1ff 28%, #2ad8ff 52%, #ffb627 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mos-cab__txt { max-width: 640px; margin: 0; color: var(--txt-2); font-size: 14.5px; line-height: 1.5; }
+.mos-sec { margin-top: clamp(12px, 1.6vw, 18px); }
+.mos-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-bottom: clamp(10px, 1.2vw, 14px); }
+.mos-barra .lj-sec__t { flex: none; margin: 0; }
+.mos-barra .lj-filtro { flex: 1 1 0; min-width: 0; margin: 0; }
+
+/* a grade: colunas de ~100 px no celular, ~130 no tablet, ~150 no PC; os 2x2 ocupam 2 colunas e 2 linhas
+   e o "dense" preenche os buracos com os 1x1 seguintes */
+.mos { --mc: 100px; --mg: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--mc), 1fr)); grid-auto-flow: dense; gap: var(--mg); }
+@media (min-width: 600px) { .mos { --mc: 124px; --mg: 12px; } }
+@media (min-width: 1100px) { .mos { --mc: 146px; --mg: 14px; } }
+@media (min-width: 2200px) { .mos { --mc: 158px; --mg: 16px; } }
+
+.lj-mt { position: relative; z-index: 0; display: block; min-width: 0; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 18px;
+  background: linear-gradient(145deg, var(--c1, #2170ff), var(--c2, #8a5cff));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08), 0 14px 30px -22px rgba(0, 0, 0, .9);
+  transition: transform .28s var(--ease-out), box-shadow .28s; -webkit-tap-highlight-color: transparent; }
+.lj-mt--g { grid-column: span 2; grid-row: span 2; border-radius: var(--r, 22px); }
+.lj-mt[hidden] { display: none; }
+.lj-mt > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* vídeo da prévia: entra por cima da imagem só quando já está tocando (classe is-tocando) */
+.lj-mt__v { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; transition: opacity .3s ease; pointer-events: none; background: transparent; }
+.lj-mt.is-tocando > .lj-mt__v { opacity: 1; }
+/* nome + selo: escondidos; aparecem no hover (mouse) e no foco do teclado */
+.lj-mt__info { position: absolute; inset: auto 0 0; z-index: 2; display: grid; justify-items: start; gap: 5px; padding: 30px 10px 9px;
+  background: linear-gradient(to bottom, transparent, rgba(2, 4, 10, .55) 40%, rgba(2, 4, 10, .9));
+  opacity: 0; transform: translateY(8px); transition: opacity .2s ease, transform .25s var(--ease-out); pointer-events: none; }
+.lj-mt__nome { max-width: 100%; font-family: var(--f-display); font-weight: 700; font-size: 13px; line-height: 1.15; letter-spacing: -.01em; color: #fff; text-wrap: balance; overflow-wrap: anywhere; }
+.lj-mt--g .lj-mt__nome { font-size: 17px; }
+.lj-mt--g .lj-mt__info { padding: 44px 14px 13px; gap: 7px; }
+.lj-mt__info .lj-selo { height: 20px; padding: 0 8px; font-size: 10.5px; }
+.lj-mt__etq { padding: 2px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 700; color: #02040a; background: linear-gradient(115deg, #ffe07a, var(--amber)); }
+.lj-mt:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; z-index: 3; transform: scale(1.045); }
+.lj-mt:focus-visible .lj-mt__info { opacity: 1; transform: none; }
+@media (hover: hover) and (pointer: fine) {
+  .lj-mt:hover { z-index: 3; transform: scale(1.045); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--c1, #2ad8ff) 70%, #fff), 0 24px 44px -20px rgba(0, 0, 0, .95), 0 0 28px -8px color-mix(in srgb, var(--c1, #2ad8ff) 60%, transparent); }
+  .lj-mt--g:hover { transform: scale(1.025); }
+  .lj-mt:hover .lj-mt__info { opacity: 1; transform: none; }
+}
+@media (max-width: 599px) {
+  .lj-mt { border-radius: 14px; }
+  .lj-mt--g { border-radius: 18px; }
+  .mos-barra { gap: 6px 12px; }
+  .mos-barra .lj-filtro { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lj-mt, .lj-mt__info, .lj-mt__v { transition: none; }
+  .lj-mt:hover, .lj-mt--g:hover, .lj-mt:focus-visible { transform: none; }
+}
+/* depois da grade: banner, faixas do SITE VIVO, carrossel, abas e categorias (o mesmo conteúdo do layout antigo) */
+.mos-depois { margin-top: clamp(30px, 4vw, 48px); }
+/* sem o SITE VIVO, o "Continue jogando" do hub-jogar.js copia cartões da grade para a fila */
+.lj-fila > .lj-mt { flex: none; width: 132px; }

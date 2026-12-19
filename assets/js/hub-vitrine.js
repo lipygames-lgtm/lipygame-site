@@ -23,7 +23,7 @@
   var IDX = {}, WEB = {}, NOVOS = {};
   BASE.forEach(function (b, i) { var s = b.replace(/^~/, ''); IDX[s] = i; WEB[s] = b.charAt(0) !== '~'; });
   at('data-novos').split(',').forEach(function (x) { var p = x.split(':'); if (p[1]) NOVOS[p[0]] = Date.parse(p[1] + 'T12:00:00Z'); });
-  var CARTAO = '.lj-cap, .lj-slide, .lj-mini, .lj-linha, .lj-heroi';
+  var CARTAO = '.lj-cap, .lj-mt, .lj-slide, .lj-mini, .lj-linha, .lj-heroi';   // .lj-mt = cartão do MOSAICO (catálogo, 19/12/2026)
   var celular = matchMedia('(pointer: coarse)').matches || innerWidth < 760;   // mesma regra do hub-jogar.js
   var aba = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } };
   function uuid() { try { return crypto.randomUUID(); } catch (e) { var h = Array.prototype.map.call(crypto.getRandomValues(new Uint8Array(16)), function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); return h.slice(0, 8) + '-' + h.slice(8, 12) + '-4' + h.slice(13, 16) + '-a' + h.slice(17, 20) + '-' + h.slice(20, 32); } }
@@ -236,7 +236,7 @@
       // selo "🔥 Em alta" (catálogo): vai para o novo 1º com nota, se a grade inteira ainda não foi vista
       var topo = final && final.filter(function (s) { return n(s) > 0; })[0], novo = topo && g.querySelector('[data-slug="' + topo + '"]');
       if (antes && novo && novo !== antes && !antes.__visto && !novo.__visto && cartoesDe(g).indexOf(antes) >= 0) {
-        var selo = antes.querySelector('.lj-cap__etq'), arte = novo.querySelector('.lj-cap__arte');
+        var selo = antes.querySelector('.lj-cap__etq, .lj-mt__etq'), arte = novo.querySelector('.lj-cap__arte, .lj-mt__info');
         if (selo && arte) { arte.insertBefore(selo, arte.firstChild); antes.removeAttribute('data-alta'); novo.setAttribute('data-alta', ''); }
       }
     });
