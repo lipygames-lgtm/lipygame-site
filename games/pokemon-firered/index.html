@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Pokémon FireRed</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body{margin:0;background:#070912;color:white;display:grid;place-items:center;height:100dvh;overflow:hidden;font:600 14px system-ui}
+canvas{width:min(100vw,150dvh);image-rendering:pixelated}
+#pad{position:absolute;inset:0;pointer-events:none;display:none;--u:min(6.4vw,14vh)}
+button{pointer-events:auto;border:1px solid #ffffff52;border-radius:50%;width:var(--u);height:var(--u);background:#22263be6;color:white;box-shadow:0 3px #07081285;font:bold calc(var(--u)*.34) system-ui;padding:0}
+button.down{background:#ff732b;transform:translateY(2px)}
+div{position:absolute;display:flex;gap:6px;align-items:center}
+#dir{display:grid;grid-template-columns:repeat(3,var(--u));gap:0;left:2vw;bottom:6vh}
+#dir button{border-radius:25%}
+#ab{right:3vw;bottom:9vh;gap:2vw}#ab button{width:calc(1.22 * var(--u));height:calc(1.22 * var(--u));background:#bf213cde}
+#ab button.down{background:#ff8020}#ab button:last-child{margin-bottom:var(--u)}
+#menu{left:50%;transform:translateX(-50%);bottom:2vh}
+#menu button,#lr button{border-radius:20px;width:calc(1.6 * var(--u));height:calc(.64 * var(--u));font-size:calc(.23 * var(--u))}
+#lr{top:3vh;left:3vw;right:3vw;justify-content:space-between}
+output{position:absolute;background:#101322;padding:12px 18px;border-radius:24px}
+@media(pointer:coarse),(max-width:700px){#pad{display:block}canvas{width:min(77vw,132dvh)}}
+@media(orientation:portrait){body{align-content:start;padding-top:4dvh}canvas{width:min(100vw,78dvh)}#pad{display:block;--u:min(12vw,7vh);top:55dvh}#lr{top:0}#dir,#ab{bottom:12vh}#menu{bottom:5vh}}
+</style>
+<canvas width="240" height="160"></canvas>
+<section id="pad"><div id="lr"><button>L</button><button>R</button></div>
+<div id="dir"><i></i><button>▲</button><i></i><button>◀</button><i></i><button>▶</button><i></i><button>▼</button></div>
+<div id="ab"><button>B</button><button>A</button></div>
+<div id="menu"><button>SELECT</button><button>START</button></div></section>
+<output>Pokémon FireRed…</output><script src="gba.js"></script>
+<script>
+const statusBox=document.querySelector('output'),gba=new GameBoyAdvance(),buttons=[...document.querySelectorAll('button')],held=new Map();
+const bits=[9,8,6,5,4,7,1,0,2,3],keys=['KeyA','KeyS','ArrowUp','ArrowLeft','ArrowRight','ArrowDown','KeyX','KeyZ','ShiftRight','Enter'];
+function sync(){
+ gba.keypad.currentDown=1023;
+ const active=new Set(held.values());
+ buttons.forEach((b,i)=>{b.classList.toggle('down',active.has(i));if(active.has(i))gba.keypad.currentDown&=~(1<<bits[i])})
+}
+function audioOn(){if(gba.audio.context?.state==='suspended')gba.audio.context.resume()}
+onpointerdown=e=>{audioOn();const i=buttons.indexOf(e.target);if(i>=0){e.target.setPointerCapture(e.pointerId);held.set(e.pointerId,i);sync()}};
+onpointerup=onpointercancel=e=>{held.delete(e.pointerId);sync()};
+onkeydown=onkeyup=e=>{const i=keys.indexOf(e.code==='ShiftLeft'?'ShiftRight':e.code);if(i<0)return;e.preventDefault();audioOn();if(e.type==='keydown')held.set(e.code,i);else held.delete(e.code);sync()};
+onblur=()=>{held.clear();sync()};
+oncontextmenu=e=>e.preventDefault();
+async function read(url){const r=await fetch(url);if(!r.ok)throw Error(url);return r.arrayBuffer()}
+(async()=>{
+ gba.setCanvasDirect(document.querySelector('canvas'));gba.setBios(await read('bios.bin'));
+ const rom=new Uint8Array(16777216);let n=0;
+ await Promise.all(Array.from({length:6},async()=>{while(n<32){const i=n++,part=await read('cart/'+i+'.bin');if(part.byteLength!==524288)throw Error('ROM');rom.set(new Uint8Array(part),i*524288)}}));
+ if(!gba.setRom(rom.buffer))throw Error('ROM');
+ statusBox.hidden=true;gba.runStable();parent.postMessage({lipy:'carregou'},location.origin);window.focus();
+ document.onvisibilitychange=()=>document.hidden?gba.pause():gba.runStable()
+})().catch(e=>{console.error(e);statusBox.textContent='↻ Reload / Recarregar';statusBox.onclick=()=>location.reload()})
+</script></html>
