@@ -26,7 +26,7 @@ canvas{width:min(97vw,76dvh);top:27%}
 <div id="lr"><button title="A">L</button><button title="S">R</button></div>
 <div id="dir"><i></i><button>▲</button><i></i><button>◀</button><i></i><button>▶</button><i></i><button>▼</button></div>
 <div id="ab"><button title="X">B</button><button title="Z">A</button></div>
-<div id="menu"><button title="Shift">SELECT</button><button title="Enter">START</button><button title="Space">» 4×</button></div>
+<div id="menu"><button title="Shift">SELECT</button><button title="Enter">START</button><button title="Space">» 10×</button></div>
 <output>Pokémon FireRed…</output><script src="gba.js"></script>
 <script>
 const statusBox=document.querySelector('output'),canvas=document.querySelector('canvas');
@@ -75,7 +75,7 @@ const render=gba.video.renderPath,draw=render.drawScanline;
 render.drawScanline=function(y){if(!skip)draw.call(this,y)};
 function tick(now){
  if(!document.hidden){
-  credit=Math.min(credit+(last?Math.min(50,now-last):16.75)*.0597275*(turbo?4:1),turbo?10:3);
+  credit=Math.min(credit+(last?Math.min(50,now-last):16.75)*.0597275*(turbo?10:1),turbo?25:3);
   while(credit>=1){
    skip=turbo&&credit>=2;gba.advanceFrame();credit--;frames++;
    if(taps.size){taps.clear();sync()}
